@@ -1,0 +1,27 @@
+{
+  "description": "Independent 54/52 mm leg IK crouch with constant nominal foot pitch; neck/head targets are separate from source FOLD. Pitch balance commands ankles through unchanged BAM torque actuation. See final reports for validation scope.",
+  "fold_targets_by_name": {
+    "left_hip_yaw": 0.0,
+    "left_hip_roll": -0.0872664600610733,
+    "left_hip_pitch": 0.012071437233427728,
+    "left_knee": 0.9,
+    "left_ankle": 0.8879285627665723,
+    "neck_pitch": -0.15,
+    "head_pitch": 0.65,
+    "head_yaw": 0.0,
+    "head_roll": 0.0,
+    "right_hip_yaw": 0.0,
+    "right_hip_roll": 0.0872664600610733,
+    "right_hip_pitch": -0.012071437233427728,
+    "right_knee": -0.9,
+    "right_ankle": -0.8879285627665723
+  },
+  "kinematic_root_height_m": 0.10519650371152434,
+  "status": "Experimental mechanical candidate; see final_motion and trajectory_clearance reports.",
+  "ankle_balance": {
+    "kp": 2.5,
+    "kd": 0.16,
+    "correction_limit_rad": 0.3,
+    "description": "Equal/opposite ankle position corrections from measured trunk pitch and angular velocity. BAM torque limits unchanged; no root-state or external-force actuation."
+  }
+}

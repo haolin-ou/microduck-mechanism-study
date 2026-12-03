@@ -1,0 +1,1772 @@
+{
+  "model_sha256": "ec18d52f8ce09b845775400343ffc2480d7c546c846ea691e4ca4066d1eb75ef",
+  "mass_kg": 0.7493128823643742,
+  "component_mass_kg": 0.7493128823643742,
+  "minimum_inertia_eigenvalue": 2.423104975698204e-07,
+  "hardware_dimensions": {
+    "elec_rpi_robot_hat_pcb": {
+      "compiled_extents_mm": [
+        0.8399999737739563,
+        31.455062866210938,
+        65.55050659179688
+      ],
+      "identical_compiled_vertices": true
+    },
+    "m12_lens_holder": {
+      "compiled_extents_mm": [
+        14.80000114440918,
+        16.0,
+        24.0
+      ],
+      "identical_compiled_vertices": true
+    },
+    "xl330": {
+      "compiled_extents_mm": [
+        20.0,
+        29.042497634887695,
+        34.061119079589844
+      ],
+      "identical_compiled_vertices": true
+    },
+    "speaker": {
+      "compiled_extents_mm": [
+        7.0,
+        25.0,
+        35.0
+      ],
+      "identical_compiled_vertices": true
+    },
+    "pcb__raspberry_pi_zero_2_w": {
+      "compiled_extents_mm": [
+        1.5999999046325684,
+        30.0,
+        65.0
+      ],
+      "identical_compiled_vertices": true
+    },
+    "lens": {
+      "compiled_extents_mm": [
+        16.939998626708984,
+        16.939998626708984,
+        18.919998168945312
+      ],
+      "identical_compiled_vertices": true
+    },
+    "seeed_bearing__configuration_default": {
+      "compiled_extents_mm": [
+        3.0,
+        15.0,
+        15.0
+      ],
+      "identical_compiled_vertices": true
+    },
+    "np_f970": {
+      "compiled_extents_mm": [
+        20.616161346435547,
+        38.62057876586914,
+        70.80844116210938
+      ],
+      "identical_compiled_vertices": true
+    },
+    "seeed_bearing__configuration__22x16x4": {
+      "compiled_extents_mm": [
+        4.0,
+        22.0,
+        22.0
+      ],
+      "identical_compiled_vertices": true
+    }
+  },
+  "motor_mount_gaps": [
+    {
+      "motor": "hw_trunk_base_1",
+      "body": "trunk_base",
+      "nearest_structural_parts": [
+        [
+          0.3957599401473999,
+          "v2_battery_tray_end_-0.020095759877530754"
+        ],
+        [
+          1.0000001639127731,
+          "v2_pelvis_cross_-0.019"
+        ]
+      ]
+    },
+    {
+      "motor": "hw_trunk_base_3",
+      "body": "trunk_base",
+      "nearest_structural_parts": [
+        [
+          0.3957599401473999,
+          "v2_battery_tray_end_-0.020095759877530754"
+        ],
+        [
+          1.0000001639127731,
+          "v2_pelvis_cross_-0.019"
+        ]
+      ]
+    },
+    {
+      "motor": "hw_yaw2roll_5",
+      "body": "yaw2roll",
+      "nearest_structural_parts": [
+        [
+          0.0,
+          "v2_hip_left_yaw_cross"
+        ],
+        [
+          0.29999762773513794,
+          "v2_hip_left_yaw_rail_0.011"
+        ]
+      ]
+    },
+    {
+      "motor": "hw_upper_leg_left_8",
+      "body": "upper_leg_left",
+      "nearest_structural_parts": [
+        [
+          1.800541533130211,
+          "v2_thigh_left_motor_cheek"
+        ],
+        [
+          3.300295939529694,
+          "v2_thigh_left_bearing_cheek"
+        ]
+      ]
+    },
+    {
+      "motor": "hw_upper_leg_left_10",
+      "body": "upper_leg_left",
+      "nearest_structural_parts": [
+        [
+          1.8005426453396411,
+          "v2_thigh_left_motor_cheek"
+        ],
+        [
+          3.300295922784406,
+          "v2_thigh_left_bearing_cheek"
+        ]
+      ]
+    },
+    {
+      "motor": "hw_leg_11",
+      "body": "leg",
+      "nearest_structural_parts": [
+        [
+          0.0,
+          "v2_shin_motor_mount_left-1"
+        ],
+        [
+          0.0,
+          "v2_shin_motor_mount_left1"
+        ]
+      ]
+    },
+    {
+      "motor": "hw_neck_13",
+      "body": "neck",
+      "nearest_structural_parts": [
+        [
+          0.5000020970109728,
+          "v2_neck_distal_axial_extension"
+        ],
+        [
+          1.2499980408502989,
+          "v2_neck_fork_spacer_-0.0125"
+        ]
+      ]
+    },
+    {
+      "motor": "hw_neck_14",
+      "body": "neck",
+      "nearest_structural_parts": [
+        [
+          0.49998817413372276,
+          "v2_neck_base_axial_extension"
+        ],
+        [
+          1.2499983856576744,
+          "v2_neck_fork_spacer_0.0125"
+        ]
+      ]
+    },
+    {
+      "motor": "hw_yaw_roll_motion_16",
+      "body": "yaw_roll_motion",
+      "nearest_structural_parts": [
+        [
+          0.7500005885958672,
+          "v2_head_yaw_motor_rail_-0.012"
+        ],
+        [
+          0.7500005885958672,
+          "v2_head_yaw_motor_rail_0.012"
+        ]
+      ]
+    },
+    {
+      "motor": "hw_jaw_soft_20",
+      "body": "jaw_soft",
+      "nearest_structural_parts": [
+        [
+          1.2500006705522537,
+          "v2_head_internal_cross_-0.045"
+        ],
+        [
+          1.7499998211860657,
+          "v2_head_internal_rail_0.043"
+        ]
+      ]
+    },
+    {
+      "motor": "hw_jaw_soft_21",
+      "body": "jaw_soft",
+      "nearest_structural_parts": [
+        [
+          1.7499998211860657,
+          "v2_head_internal_cross_0.032"
+        ],
+        [
+          2.250000834465027,
+          "v2_head_internal_rail_-0.028"
+        ]
+      ]
+    },
+    {
+      "motor": "hw_bearing_roll_27",
+      "body": "bearing_roll",
+      "nearest_structural_parts": [
+        [
+          0.0,
+          "v2_hip_right_yaw_cross"
+        ],
+        [
+          0.29999762773513794,
+          "v2_hip_right_yaw_rail_-0.011"
+        ]
+      ]
+    },
+    {
+      "motor": "hw_upper_leg_right_30",
+      "body": "upper_leg_right",
+      "nearest_structural_parts": [
+        [
+          1.800541533130211,
+          "v2_thigh_right_motor_cheek"
+        ],
+        [
+          3.300295939529694,
+          "v2_thigh_right_bearing_cheek"
+        ]
+      ]
+    },
+    {
+      "motor": "hw_upper_leg_right_32",
+      "body": "upper_leg_right",
+      "nearest_structural_parts": [
+        [
+          1.8005426453396411,
+          "v2_thigh_right_motor_cheek"
+        ],
+        [
+          3.300295922784406,
+          "v2_thigh_right_bearing_cheek"
+        ]
+      ]
+    },
+    {
+      "motor": "hw_leg_2_33",
+      "body": "leg_2",
+      "nearest_structural_parts": [
+        [
+          0.0,
+          "v2_shin_motor_mount_right-1"
+        ],
+        [
+          0.0,
+          "v2_shin_motor_mount_right1"
+        ]
+      ]
+    }
+  ],
+  "joint_changes": [
+    {
+      "body": "yaw2roll",
+      "joint": "left_hip_yaw",
+      "old_local_pos_m": [
+        0.006,
+        0.0175,
+        -0.005
+      ],
+      "new_local_pos_m": [
+        0.006,
+        0.022,
+        -0.005
+      ]
+    },
+    {
+      "body": "bearing_roll",
+      "joint": "right_hip_yaw",
+      "old_local_pos_m": [
+        0.006,
+        -0.0175,
+        -0.005
+      ],
+      "new_local_pos_m": [
+        0.006,
+        -0.022,
+        -0.005
+      ]
+    },
+    {
+      "body": "upper_leg_left",
+      "joint": "left_hip_pitch",
+      "old_local_pos_m": [
+        0.025,
+        0.0,
+        -0.0185
+      ],
+      "new_local_pos_m": [
+        0.03,
+        0.0,
+        -0.014
+      ]
+    },
+    {
+      "body": "leg",
+      "joint": "left_knee",
+      "old_local_pos_m": [
+        0.022,
+        0.0357771,
+        -0.004
+      ],
+      "new_local_pos_m": [
+        0.028285707194966217,
+        0.04599911704022845,
+        -0.004
+      ]
+    },
+    {
+      "body": "ankle_left",
+      "joint": "left_ankle",
+      "old_local_pos_m": [
+        -0.0,
+        0.042,
+        -0.026
+      ],
+      "new_local_pos_m": [
+        -0.0,
+        0.052,
+        -0.026
+      ]
+    },
+    {
+      "body": "upper_leg_right",
+      "joint": "right_hip_pitch",
+      "old_local_pos_m": [
+        0.025,
+        0.0,
+        -0.0185
+      ],
+      "new_local_pos_m": [
+        0.03,
+        0.0,
+        -0.014
+      ]
+    },
+    {
+      "body": "leg_2",
+      "joint": "right_knee",
+      "old_local_pos_m": [
+        -0.022,
+        0.0357771,
+        -0.004
+      ],
+      "new_local_pos_m": [
+        -0.028285707194966217,
+        0.04599911704022845,
+        -0.004
+      ]
+    },
+    {
+      "body": "ankle_right",
+      "joint": "right_ankle",
+      "old_local_pos_m": [
+        -0.042,
+        0.0,
+        -0.026
+      ],
+      "new_local_pos_m": [
+        -0.052,
+        0.0,
+        -0.026
+      ]
+    },
+    {
+      "body": "neck",
+      "joint": "neck_pitch",
+      "old_local_pos_m": [
+        0.026,
+        0.0145,
+        0.0324215
+      ],
+      "new_local_pos_m": [
+        0.014,
+        0.0145,
+        0.0414215
+      ]
+    },
+    {
+      "body": "neck_pitch",
+      "joint": "head_pitch",
+      "old_local_pos_m": [
+        -0.0,
+        -0.05,
+        0.0
+      ],
+      "new_local_pos_m": [
+        -0.0,
+        -0.028,
+        0.0
+      ]
+    }
+  ],
+  "standing_mujoco_contacts": 0,
+  "gravity_bias_at_suspended_root_Nm": {
+    "left_hip_yaw": 0.0,
+    "left_hip_roll": 0.03808029942398197,
+    "left_hip_pitch": 0.009596303120281197,
+    "left_knee": 0.018400869652757234,
+    "left_ankle": -0.004947442739281105,
+    "neck_pitch": -0.009484966143155159,
+    "head_pitch": -0.011273391057797472,
+    "head_yaw": 9.414593855692886e-20,
+    "head_roll": -0.004362730131920108,
+    "right_hip_yaw": 0.0,
+    "right_hip_roll": -0.038080750045917586,
+    "right_hip_pitch": -0.009596303725466823,
+    "right_knee": -0.018400876263342844,
+    "right_ankle": 0.00494744363906141
+  },
+  "cad_overlaps": [
+    {
+      "a": "v2_sole_right",
+      "b": "v2_foot_toe_right",
+      "a_body": "ankle_right",
+      "b_body": "ankle_right",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 968.8736864440019
+    },
+    {
+      "a": "v2_sole_left",
+      "b": "v2_foot_toe_left",
+      "a_body": "ankle_left",
+      "b_body": "ankle_left",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 968.8720553707907
+    },
+    {
+      "a": "v2_head_internal_cross_0.032",
+      "b": "v2_head_shell",
+      "a_body": "jaw_soft",
+      "b_body": "jaw_soft",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 639.6561091888525
+    },
+    {
+      "a": "v2_sole_right",
+      "b": "v2_foot_rim_right-1",
+      "a_body": "ankle_right",
+      "b_body": "ankle_right",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 274.31815310801744
+    },
+    {
+      "a": "v2_sole_left",
+      "b": "v2_foot_rim_left1",
+      "a_body": "ankle_left",
+      "b_body": "ankle_left",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 274.3177846032617
+    },
+    {
+      "a": "v2_sole_right",
+      "b": "v2_foot_rim_right1",
+      "a_body": "ankle_right",
+      "b_body": "ankle_right",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 274.3175674947377
+    },
+    {
+      "a": "v2_sole_left",
+      "b": "v2_foot_rim_left-1",
+      "a_body": "ankle_left",
+      "b_body": "ankle_left",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 274.31728923728383
+    },
+    {
+      "a": "v2_head_shell",
+      "b": "v2_chin_pad",
+      "a_body": "jaw_soft",
+      "b_body": "jaw_soft",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 201.9350554595886
+    },
+    {
+      "a": "v2_head_shell",
+      "b": "v2_eye_left",
+      "a_body": "jaw_soft",
+      "b_body": "jaw_soft",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 186.05388743986566
+    },
+    {
+      "a": "v2_head_shell",
+      "b": "v2_eye_right",
+      "a_body": "jaw_soft",
+      "b_body": "jaw_soft",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 186.05387502489398
+    },
+    {
+      "a": "v2_foot_toe_right",
+      "b": "v2_ankle_boot_strut_right1",
+      "a_body": "ankle_right",
+      "b_body": "ankle_right",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 182.45672187867044
+    },
+    {
+      "a": "v2_foot_toe_left",
+      "b": "v2_ankle_boot_strut_left1",
+      "a_body": "ankle_left",
+      "b_body": "ankle_left",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 182.450437929344
+    },
+    {
+      "a": "v2_head_internal_rail_-0.028",
+      "b": "v2_head_internal_cross_0.032",
+      "a_body": "jaw_soft",
+      "b_body": "jaw_soft",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 175.0001326203396
+    },
+    {
+      "a": "v2_neck_fork_cheek_0.0485",
+      "b": "v2_neck_distal_adapter_flange",
+      "a_body": "neck",
+      "b_body": "neck",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 169.06661335851533
+    },
+    {
+      "a": "v2_neck_fork_cheek_-0.0195",
+      "b": "v2_neck_base_adapter_flange",
+      "a_body": "neck",
+      "b_body": "neck",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 169.06629580329138
+    },
+    {
+      "a": "v2_pelvis_side_-0.037",
+      "b": "v2_battery_tray_lip_-1",
+      "a_body": "trunk_base",
+      "b_body": "trunk_base",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 167.90524921509834
+    },
+    {
+      "a": "v2_pelvis_side_0.037",
+      "b": "v2_battery_tray_lip_1",
+      "a_body": "trunk_base",
+      "b_body": "trunk_base",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 167.9052492150983
+    },
+    {
+      "a": "v2_head_internal_rail_0.043",
+      "b": "v2_head_internal_cross_0.032",
+      "a_body": "jaw_soft",
+      "b_body": "jaw_soft",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 157.50021062800616
+    },
+    {
+      "a": "v2_pelvis_side_-0.037",
+      "b": "v2_battery_tray_floor",
+      "a_body": "trunk_base",
+      "b_body": "trunk_base",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 120.57817258595378
+    },
+    {
+      "a": "v2_pelvis_side_0.037",
+      "b": "v2_battery_tray_floor",
+      "a_body": "trunk_base",
+      "b_body": "trunk_base",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 120.5781725859537
+    },
+    {
+      "a": "v2_neck_fork_cheek_0.0485",
+      "b": "v2_neck_spacer_tab_-0.0125_0.0485",
+      "a_body": "neck",
+      "b_body": "neck",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 104.78053170860075
+    },
+    {
+      "a": "v2_neck_fork_cheek_-0.0195",
+      "b": "v2_neck_spacer_tab_-0.0125_-0.0195",
+      "a_body": "neck",
+      "b_body": "neck",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 104.78053170860068
+    },
+    {
+      "a": "v2_neck_fork_cheek_-0.0195",
+      "b": "v2_neck_spacer_tab_0.0125_-0.0195",
+      "a_body": "neck",
+      "b_body": "neck",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 104.78041748126472
+    },
+    {
+      "a": "v2_neck_fork_cheek_0.0485",
+      "b": "v2_neck_spacer_tab_0.0125_0.0485",
+      "a_body": "neck",
+      "b_body": "neck",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 104.78041748126462
+    },
+    {
+      "a": "v2_head_internal_rail_0.043",
+      "b": "v2_head_shell",
+      "a_body": "jaw_soft",
+      "b_body": "jaw_soft",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 86.93477937342979
+    },
+    {
+      "a": "v2_head_internal_rail_-0.028",
+      "b": "v2_head_internal_cross_-0.045",
+      "a_body": "jaw_soft",
+      "b_body": "jaw_soft",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 52.50024840240477
+    },
+    {
+      "a": "v2_head_internal_rail_0.043",
+      "b": "v2_head_internal_cross_-0.045",
+      "a_body": "jaw_soft",
+      "b_body": "jaw_soft",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 47.250250943183254
+    },
+    {
+      "a": "v2_battery_tray_floor",
+      "b": "v2_battery_tray_lip_1",
+      "a_body": "trunk_base",
+      "b_body": "trunk_base",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 46.60132251140844
+    },
+    {
+      "a": "v2_battery_tray_floor",
+      "b": "v2_battery_tray_lip_-1",
+      "a_body": "trunk_base",
+      "b_body": "trunk_base",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 46.601322511408355
+    },
+    {
+      "a": "v2_head_internal_rail_-0.028",
+      "b": "v2_head_shell",
+      "a_body": "jaw_soft",
+      "b_body": "jaw_soft",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 39.53036333822585
+    },
+    {
+      "a": "v2_neck_spacer_tab_-0.0125_-0.0195",
+      "b": "v2_neck_spacer_tab_0.0125_-0.0195",
+      "a_body": "neck",
+      "b_body": "neck",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 35.99997531404229
+    },
+    {
+      "a": "v2_neck_spacer_tab_-0.0125_0.0485",
+      "b": "v2_neck_spacer_tab_0.0125_0.0485",
+      "a_body": "neck",
+      "b_body": "neck",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 35.99997531404226
+    },
+    {
+      "a": "v2_hip_left_pitch_return_0.006",
+      "b": "v2_hip_left_pitch_seat",
+      "a_body": "hip_l",
+      "b_body": "hip_l",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 35.14732621084808
+    },
+    {
+      "a": "v2_hip_right_pitch_return_-0.006",
+      "b": "v2_hip_right_pitch_seat",
+      "a_body": "hip_l_2",
+      "b_body": "hip_l_2",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 35.147326021041664
+    },
+    {
+      "a": "v2_hip_right_pitch_return_0.006",
+      "b": "v2_hip_right_pitch_seat",
+      "a_body": "hip_l_2",
+      "b_body": "hip_l_2",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 35.1473002671943
+    },
+    {
+      "a": "v2_hip_left_pitch_return_-0.006",
+      "b": "v2_hip_left_pitch_seat",
+      "a_body": "hip_l",
+      "b_body": "hip_l",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 35.1472901308427
+    },
+    {
+      "a": "v2_head_pitch_bridge",
+      "b": "v2_head_yaw_seat",
+      "a_body": "neck_pitch",
+      "b_body": "neck_pitch",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 33.16354931561127
+    },
+    {
+      "a": "v2_pelvis_side_-0.037",
+      "b": "v2_pelvis_cross_-0.019",
+      "a_body": "trunk_base",
+      "b_body": "trunk_base",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 27.000046804529244
+    },
+    {
+      "a": "v2_pelvis_side_0.037",
+      "b": "v2_pelvis_cross_-0.019",
+      "a_body": "trunk_base",
+      "b_body": "trunk_base",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 27.000046804529244
+    },
+    {
+      "a": "v2_head_yaw_motor_rail_0.012",
+      "b": "v2_head_yaw_crossbar",
+      "a_body": "yaw_roll_motion",
+      "b_body": "yaw_roll_motion",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 26.99991129714047
+    },
+    {
+      "a": "v2_head_yaw_motor_rail_-0.012",
+      "b": "v2_head_yaw_crossbar",
+      "a_body": "yaw_roll_motion",
+      "b_body": "yaw_roll_motion",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 26.999911297140457
+    },
+    {
+      "a": "v2_head_yaw_motor_rail_0.012",
+      "b": "v2_head_roll_tie_0.016",
+      "a_body": "yaw_roll_motion",
+      "b_body": "yaw_roll_motion",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 22.808078732906363
+    },
+    {
+      "a": "v2_head_yaw_motor_rail_-0.012",
+      "b": "v2_head_roll_tie_-0.018",
+      "a_body": "yaw_roll_motion",
+      "b_body": "yaw_roll_motion",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 22.808069292163857
+    },
+    {
+      "a": "v2_neck_fork_spacer_0.0125",
+      "b": "v2_neck_spacer_tab_0.0125_0.0485",
+      "a_body": "neck",
+      "b_body": "neck",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 18.000019837177685
+    },
+    {
+      "a": "v2_neck_fork_spacer_0.0125",
+      "b": "v2_neck_spacer_tab_0.0125_-0.0195",
+      "a_body": "neck",
+      "b_body": "neck",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 18.00001983717767
+    },
+    {
+      "a": "v2_neck_fork_spacer_-0.0125",
+      "b": "v2_neck_spacer_tab_-0.0125_-0.0195",
+      "a_body": "neck",
+      "b_body": "neck",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 17.99999104686973
+    },
+    {
+      "a": "v2_neck_fork_spacer_-0.0125",
+      "b": "v2_neck_spacer_tab_-0.0125_0.0485",
+      "a_body": "neck",
+      "b_body": "neck",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 17.999991046869702
+    },
+    {
+      "a": "v2_shin_left_outside_cheek",
+      "b": "v2_shin_left_spacer_1",
+      "a_body": "leg",
+      "b_body": "leg",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 17.885861364012097
+    },
+    {
+      "a": "v2_shin_left_outside_cheek",
+      "b": "v2_shin_left_spacer_0",
+      "a_body": "leg",
+      "b_body": "leg",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 17.885856542431306
+    },
+    {
+      "a": "v2_shin_right_outside_cheek",
+      "b": "v2_shin_right_spacer_1",
+      "a_body": "leg_2",
+      "b_body": "leg_2",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 17.885848358236842
+    },
+    {
+      "a": "v2_shin_right_outside_cheek",
+      "b": "v2_shin_right_spacer_0",
+      "a_body": "leg_2",
+      "b_body": "leg_2",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 17.885847942955017
+    },
+    {
+      "a": "v2_shin_left_inside_cheek",
+      "b": "v2_shin_left_spacer_0",
+      "a_body": "leg",
+      "b_body": "leg",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 17.88584217967046
+    },
+    {
+      "a": "v2_shin_right_inside_cheek",
+      "b": "v2_shin_right_spacer_1",
+      "a_body": "leg_2",
+      "b_body": "leg_2",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 17.885841726202305
+    },
+    {
+      "a": "v2_shin_left_inside_cheek",
+      "b": "v2_shin_left_spacer_1",
+      "a_body": "leg",
+      "b_body": "leg",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 17.885821560539284
+    },
+    {
+      "a": "v2_shin_right_inside_cheek",
+      "b": "v2_shin_right_spacer_0",
+      "a_body": "leg_2",
+      "b_body": "leg_2",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 17.885808975428098
+    },
+    {
+      "a": "v2_thigh_left_motor_cheek",
+      "b": "v2_thigh_left_spacer_0",
+      "a_body": "upper_leg_left",
+      "b_body": "upper_leg_left",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 17.885254378765417
+    },
+    {
+      "a": "v2_thigh_left_bearing_cheek",
+      "b": "v2_thigh_left_spacer_1",
+      "a_body": "upper_leg_left",
+      "b_body": "upper_leg_left",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 17.885230537742675
+    },
+    {
+      "a": "v2_thigh_right_bearing_cheek",
+      "b": "v2_thigh_right_spacer_1",
+      "a_body": "upper_leg_right",
+      "b_body": "upper_leg_right",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 17.88522124774683
+    },
+    {
+      "a": "v2_thigh_right_bearing_cheek",
+      "b": "v2_thigh_right_spacer_0",
+      "a_body": "upper_leg_right",
+      "b_body": "upper_leg_right",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 17.885207940578393
+    },
+    {
+      "a": "v2_thigh_right_motor_cheek",
+      "b": "v2_thigh_right_spacer_1",
+      "a_body": "upper_leg_right",
+      "b_body": "upper_leg_right",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 17.88520404359213
+    },
+    {
+      "a": "v2_thigh_left_motor_cheek",
+      "b": "v2_thigh_left_spacer_1",
+      "a_body": "upper_leg_left",
+      "b_body": "upper_leg_left",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 17.88520363893752
+    },
+    {
+      "a": "v2_thigh_left_bearing_cheek",
+      "b": "v2_thigh_left_spacer_0",
+      "a_body": "upper_leg_left",
+      "b_body": "upper_leg_left",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 17.885203152687154
+    },
+    {
+      "a": "v2_thigh_right_motor_cheek",
+      "b": "v2_thigh_right_spacer_0",
+      "a_body": "upper_leg_right",
+      "b_body": "upper_leg_right",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 17.885170130196528
+    },
+    {
+      "a": "v2_battery_tray_lip_-1",
+      "b": "v2_battery_tray_end_-0.06190424012240571",
+      "a_body": "trunk_base",
+      "b_body": "trunk_base",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 17.600020426517688
+    },
+    {
+      "a": "v2_battery_tray_lip_1",
+      "b": "v2_battery_tray_end_-0.06190424012240571",
+      "a_body": "trunk_base",
+      "b_body": "trunk_base",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 17.60002042651768
+    },
+    {
+      "a": "v2_battery_tray_lip_-1",
+      "b": "v2_battery_tray_end_-0.020095759877530754",
+      "a_body": "trunk_base",
+      "b_body": "trunk_base",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 17.60002042651765
+    },
+    {
+      "a": "v2_battery_tray_lip_1",
+      "b": "v2_battery_tray_end_-0.020095759877530754",
+      "a_body": "trunk_base",
+      "b_body": "trunk_base",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 17.60002042651765
+    },
+    {
+      "a": "v2_head_roll_seat_0.016",
+      "b": "v2_head_roll_tie_0.016",
+      "a_body": "yaw_roll_motion",
+      "b_body": "yaw_roll_motion",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 13.304110946540648
+    },
+    {
+      "a": "v2_head_roll_seat_-0.018",
+      "b": "v2_head_roll_tie_-0.018",
+      "a_body": "yaw_roll_motion",
+      "b_body": "yaw_roll_motion",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 13.30410268626274
+    },
+    {
+      "a": "v2_shin_left_outside_cheek",
+      "b": "v2_shin_motor_mount_left-1",
+      "a_body": "leg",
+      "b_body": "leg",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 12.00001374716054
+    },
+    {
+      "a": "v2_shin_right_outside_cheek",
+      "b": "v2_shin_motor_mount_right-1",
+      "a_body": "leg_2",
+      "b_body": "leg_2",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 12.000007083002314
+    },
+    {
+      "a": "v2_shin_left_outside_cheek",
+      "b": "v2_shin_motor_mount_left1",
+      "a_body": "leg",
+      "b_body": "leg",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 12.000003995342714
+    },
+    {
+      "a": "v2_shin_right_outside_cheek",
+      "b": "v2_shin_motor_mount_right1",
+      "a_body": "leg_2",
+      "b_body": "leg_2",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 12.000002219296011
+    },
+    {
+      "a": "v2_ankle_boot_outrigger_left-1",
+      "b": "v2_ankle_boot_strut_left-1",
+      "a_body": "ankle_left",
+      "b_body": "ankle_left",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 10.585378098175806
+    },
+    {
+      "a": "v2_ankle_boot_outrigger_right-1",
+      "b": "v2_ankle_boot_strut_right-1",
+      "a_body": "ankle_right",
+      "b_body": "ankle_right",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 10.585284876390366
+    },
+    {
+      "a": "v2_hip_left_pitch_fork_0.006",
+      "b": "v2_hip_left_pitch_cross",
+      "a_body": "hip_l",
+      "b_body": "hip_l",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 9.000022093800618
+    },
+    {
+      "a": "v2_hip_right_pitch_fork_-0.006",
+      "b": "v2_hip_right_pitch_cross",
+      "a_body": "hip_l_2",
+      "b_body": "hip_l_2",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 9.000022093800602
+    },
+    {
+      "a": "v2_pelvis_side_0.037",
+      "b": "v2_pelvis_cross_0.029",
+      "a_body": "trunk_base",
+      "b_body": "trunk_base",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 9.000015601509789
+    },
+    {
+      "a": "v2_pelvis_side_-0.037",
+      "b": "v2_pelvis_cross_0.029",
+      "a_body": "trunk_base",
+      "b_body": "trunk_base",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 9.000015601509784
+    },
+    {
+      "a": "v2_hip_right_pitch_fork_0.006",
+      "b": "v2_hip_right_pitch_cross",
+      "a_body": "hip_l_2",
+      "b_body": "hip_l_2",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 8.999999886268096
+    },
+    {
+      "a": "v2_hip_left_pitch_fork_-0.006",
+      "b": "v2_hip_left_pitch_cross",
+      "a_body": "hip_l",
+      "b_body": "hip_l",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 8.999999886268082
+    },
+    {
+      "a": "v2_ankle_left_bearing_seat",
+      "b": "v2_ankle_boot_outrigger_left-1",
+      "a_body": "ankle_left",
+      "b_body": "ankle_left",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 8.827170990986543
+    },
+    {
+      "a": "v2_ankle_right_bearing_seat",
+      "b": "v2_ankle_boot_outrigger_right-1",
+      "a_body": "ankle_right",
+      "b_body": "ankle_right",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 8.827170877723029
+    },
+    {
+      "a": "v2_ankle_right_bearing_seat",
+      "b": "v2_ankle_boot_outrigger_right1",
+      "a_body": "ankle_right",
+      "b_body": "ankle_right",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 8.827167140636739
+    },
+    {
+      "a": "v2_ankle_left_bearing_seat",
+      "b": "v2_ankle_boot_outrigger_left1",
+      "a_body": "ankle_left",
+      "b_body": "ankle_left",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 8.827167027373315
+    },
+    {
+      "a": "v2_neck_base_axial_extension",
+      "b": "v2_neck_base_adapter_flange",
+      "a_body": "neck",
+      "b_body": "neck",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 8.265952207098813
+    },
+    {
+      "a": "v2_neck_distal_axial_extension",
+      "b": "v2_neck_distal_adapter_flange",
+      "a_body": "neck",
+      "b_body": "neck",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 8.265938254285006
+    },
+    {
+      "a": "v2_sole_right",
+      "b": "v2_ankle_boot_strut_right1",
+      "a_body": "ankle_right",
+      "b_body": "ankle_right",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 8.079826689127408
+    },
+    {
+      "a": "v2_sole_right",
+      "b": "v2_ankle_boot_strut_right-1",
+      "a_body": "ankle_right",
+      "b_body": "ankle_right",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 8.079824871645286
+    },
+    {
+      "a": "v2_sole_left",
+      "b": "v2_ankle_boot_strut_left-1",
+      "a_body": "ankle_left",
+      "b_body": "ankle_left",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 8.079226535671248
+    },
+    {
+      "a": "v2_sole_left",
+      "b": "v2_ankle_boot_strut_left1",
+      "a_body": "ankle_left",
+      "b_body": "ankle_left",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 8.079222492928931
+    },
+    {
+      "a": "v2_hip_left_pitch_fork_0.006",
+      "b": "v2_hip_left_pitch_return_0.006",
+      "a_body": "hip_l",
+      "b_body": "hip_l",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 7.199990324821502
+    },
+    {
+      "a": "v2_hip_right_pitch_fork_-0.006",
+      "b": "v2_hip_right_pitch_return_-0.006",
+      "a_body": "hip_l_2",
+      "b_body": "hip_l_2",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 7.199990324821495
+    },
+    {
+      "a": "v2_hip_right_pitch_fork_0.006",
+      "b": "v2_hip_right_pitch_return_0.006",
+      "a_body": "hip_l_2",
+      "b_body": "hip_l_2",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 7.199988587894742
+    },
+    {
+      "a": "v2_hip_left_pitch_fork_-0.006",
+      "b": "v2_hip_left_pitch_return_-0.006",
+      "a_body": "hip_l",
+      "b_body": "hip_l",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 7.199988587894732
+    },
+    {
+      "a": "v2_pelvis_side_0.037",
+      "b": "v2_pelvis_yaw_tie_1",
+      "a_body": "trunk_base",
+      "b_body": "trunk_base",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 6.000010401006506
+    },
+    {
+      "a": "v2_pelvis_side_-0.037",
+      "b": "v2_pelvis_yaw_tie_-1",
+      "a_body": "trunk_base",
+      "b_body": "trunk_base",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 6.0000104010065
+    },
+    {
+      "a": "v2_ankle_boot_outrigger_right1",
+      "b": "v2_ankle_boot_strut_right1",
+      "a_body": "ankle_right",
+      "b_body": "ankle_right",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 5.606126790199993
+    },
+    {
+      "a": "v2_ankle_boot_outrigger_left1",
+      "b": "v2_ankle_boot_strut_left1",
+      "a_body": "ankle_left",
+      "b_body": "ankle_left",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 5.606020871896088
+    },
+    {
+      "a": "v2_hip_left_roll_seat",
+      "b": "v2_hip_left_roll_seat_bridge_-0.011",
+      "a_body": "yaw2roll",
+      "b_body": "yaw2roll",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 2.792042786838288
+    },
+    {
+      "a": "v2_hip_right_roll_seat",
+      "b": "v2_hip_right_roll_seat_bridge_0.011",
+      "a_body": "bearing_roll",
+      "b_body": "bearing_roll",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 2.7920427868382878
+    },
+    {
+      "a": "v2_hip_left_roll_seat",
+      "b": "v2_hip_left_roll_seat_bridge_0.011",
+      "a_body": "yaw2roll",
+      "b_body": "yaw2roll",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 2.7920391070850124
+    },
+    {
+      "a": "v2_hip_right_roll_seat",
+      "b": "v2_hip_right_roll_seat_bridge_-0.011",
+      "a_body": "bearing_roll",
+      "b_body": "bearing_roll",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 2.792039107085011
+    },
+    {
+      "a": "v2_pelvis_yaw_pillar_1",
+      "b": "v2_pelvis_yaw_tie_1",
+      "a_body": "trunk_base",
+      "b_body": "trunk_base",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 2.00000843406677
+    },
+    {
+      "a": "v2_pelvis_yaw_pillar_-1",
+      "b": "v2_pelvis_yaw_tie_-1",
+      "a_body": "trunk_base",
+      "b_body": "trunk_base",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 2.000008434066769
+    },
+    {
+      "a": "v2_hip_right_yaw_rail_0.011",
+      "b": "v2_hip_right_roll_seat_bridge_0.011",
+      "a_body": "bearing_roll",
+      "b_body": "bearing_roll",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 1.439997578859255
+    },
+    {
+      "a": "v2_hip_left_yaw_rail_-0.011",
+      "b": "v2_hip_left_roll_seat_bridge_-0.011",
+      "a_body": "yaw2roll",
+      "b_body": "yaw2roll",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 1.4399975788592514
+    },
+    {
+      "a": "v2_hip_left_yaw_rail_0.011",
+      "b": "v2_hip_left_roll_seat_bridge_0.011",
+      "a_body": "yaw2roll",
+      "b_body": "yaw2roll",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 1.439995343688513
+    },
+    {
+      "a": "v2_hip_right_yaw_rail_-0.011",
+      "b": "v2_hip_right_roll_seat_bridge_-0.011",
+      "a_body": "bearing_roll",
+      "b_body": "bearing_roll",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 1.439995343688512
+    },
+    {
+      "a": "v2_eye_right",
+      "b": "v2_eye_glint_right",
+      "a_body": "jaw_soft",
+      "b_body": "jaw_soft",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 1.2155536023077256
+    },
+    {
+      "a": "v2_eye_left",
+      "b": "v2_eye_glint_left",
+      "a_body": "jaw_soft",
+      "b_body": "jaw_soft",
+      "same_body": true,
+      "hardware_pair": false,
+      "motor_pair": false,
+      "volume_mm3": 1.2155534088374986
+    }
+  ],
+  "unknown_pairs": [],
+  "assembly_components_at_0_05mm_tolerance": {
+    "trunk_base": [
+      {
+        "parts": [
+          "v2_pelvis_side_-0.037",
+          "v2_pelvis_side_0.037",
+          "v2_pelvis_cross_-0.019",
+          "v2_pelvis_cross_0.029",
+          "v2_pelvis_yaw_seat_-0.022",
+          "v2_pelvis_yaw_seat_0.022",
+          "v2_pelvis_yaw_pillar_-1",
+          "v2_pelvis_yaw_tie_-1",
+          "v2_pelvis_yaw_pillar_1",
+          "v2_pelvis_yaw_tie_1",
+          "v2_battery_tray_floor",
+          "v2_battery_tray_lip_-1",
+          "v2_battery_tray_lip_1",
+          "v2_battery_tray_end_-0.06190424012240571",
+          "v2_battery_tray_end_-0.020095759877530754"
+        ],
+        "nearest_other": null
+      }
+    ],
+    "yaw2roll": [
+      {
+        "parts": [
+          "v2_hip_left_yaw_rail_-0.011",
+          "v2_hip_left_yaw_rail_0.011",
+          "v2_hip_left_yaw_cross",
+          "v2_hip_left_roll_seat",
+          "v2_hip_left_roll_seat_bridge_-0.011",
+          "v2_hip_left_roll_seat_bridge_0.011"
+        ],
+        "nearest_other": null
+      }
+    ],
+    "hip_l": [
+      {
+        "parts": [
+          "v2_hip_left_pitch_fork_-0.006",
+          "v2_hip_left_pitch_return_-0.006",
+          "v2_hip_left_pitch_fork_0.006",
+          "v2_hip_left_pitch_return_0.006",
+          "v2_hip_left_pitch_seat",
+          "v2_hip_left_pitch_cross"
+        ],
+        "nearest_other": null
+      }
+    ],
+    "upper_leg_left": [
+      {
+        "parts": [
+          "v2_thigh_left_bearing_cheek",
+          "v2_thigh_left_motor_cheek",
+          "v2_thigh_left_spacer_0",
+          "v2_thigh_left_spacer_1"
+        ],
+        "nearest_other": null
+      }
+    ],
+    "leg": [
+      {
+        "parts": [
+          "v2_shin_left_inside_cheek",
+          "v2_shin_left_outside_cheek",
+          "v2_shin_left_spacer_0",
+          "v2_shin_left_spacer_1",
+          "v2_shin_motor_mount_left-1",
+          "v2_shin_motor_mount_left1"
+        ],
+        "nearest_other": null
+      }
+    ],
+    "ankle_left": [
+      {
+        "parts": [
+          "v2_ankle_left_bearing_seat",
+          "v2_sole_left",
+          "v2_ankle_boot_outrigger_left-1",
+          "v2_ankle_boot_strut_left-1",
+          "v2_ankle_boot_outrigger_left1",
+          "v2_ankle_boot_strut_left1"
+        ],
+        "nearest_other": null
+      }
+    ],
+    "neck": [
+      {
+        "parts": [
+          "v2_neck_fork_cheek_-0.0195",
+          "v2_neck_fork_cheek_0.0485",
+          "v2_neck_fork_spacer_-0.0125",
+          "v2_neck_spacer_tab_-0.0125_-0.0195",
+          "v2_neck_spacer_tab_-0.0125_0.0485",
+          "v2_neck_fork_spacer_0.0125",
+          "v2_neck_spacer_tab_0.0125_-0.0195",
+          "v2_neck_spacer_tab_0.0125_0.0485",
+          "v2_neck_base_axial_extension",
+          "v2_neck_distal_axial_extension",
+          "v2_neck_base_adapter_flange",
+          "v2_neck_distal_adapter_flange"
+        ],
+        "nearest_other": null
+      }
+    ],
+    "neck_pitch": [
+      {
+        "parts": [
+          "v2_head_pitch_bridge",
+          "v2_head_yaw_seat"
+        ],
+        "nearest_other": null
+      }
+    ],
+    "yaw_roll_motion": [
+      {
+        "parts": [
+          "v2_head_yaw_motor_rail_-0.012",
+          "v2_head_yaw_motor_rail_0.012",
+          "v2_head_roll_seat_-0.018",
+          "v2_head_roll_tie_-0.018",
+          "v2_head_roll_seat_0.016",
+          "v2_head_roll_tie_0.016",
+          "v2_head_yaw_crossbar"
+        ],
+        "nearest_other": null
+      }
+    ],
+    "jaw_soft": [
+      {
+        "parts": [
+          "v2_head_internal_rail_-0.028",
+          "v2_head_internal_rail_0.043",
+          "v2_head_internal_cross_-0.045",
+          "v2_head_internal_cross_0.032"
+        ],
+        "nearest_other": null
+      }
+    ],
+    "bearing_roll": [
+      {
+        "parts": [
+          "v2_hip_right_yaw_rail_-0.011",
+          "v2_hip_right_yaw_rail_0.011",
+          "v2_hip_right_yaw_cross",
+          "v2_hip_right_roll_seat",
+          "v2_hip_right_roll_seat_bridge_-0.011",
+          "v2_hip_right_roll_seat_bridge_0.011"
+        ],
+        "nearest_other": null
+      }
+    ],
+    "hip_l_2": [
+      {
+        "parts": [
+          "v2_hip_right_pitch_fork_-0.006",
+          "v2_hip_right_pitch_return_-0.006",
+          "v2_hip_right_pitch_fork_0.006",
+          "v2_hip_right_pitch_return_0.006",
+          "v2_hip_right_pitch_seat",
+          "v2_hip_right_pitch_cross"
+        ],
+        "nearest_other": null
+      }
+    ],
+    "upper_leg_right": [
+      {
+        "parts": [
+          "v2_thigh_right_bearing_cheek",
+          "v2_thigh_right_motor_cheek",
+          "v2_thigh_right_spacer_0",
+          "v2_thigh_right_spacer_1"
+        ],
+        "nearest_other": null
+      }
+    ],
+    "leg_2": [
+      {
+        "parts": [
+          "v2_shin_right_inside_cheek",
+          "v2_shin_right_outside_cheek",
+          "v2_shin_right_spacer_0",
+          "v2_shin_right_spacer_1",
+          "v2_shin_motor_mount_right-1",
+          "v2_shin_motor_mount_right1"
+        ],
+        "nearest_other": null
+      }
+    ],
+    "ankle_right": [
+      {
+        "parts": [
+          "v2_ankle_right_bearing_seat",
+          "v2_sole_right",
+          "v2_ankle_boot_outrigger_right-1",
+          "v2_ankle_boot_strut_right-1",
+          "v2_ankle_boot_outrigger_right1",
+          "v2_ankle_boot_strut_right1"
+        ],
+        "nearest_other": null
+      }
+    ]
+  },
+  "limitations": [
+    "Connectivity covers new structural solids only, using a 0.05 mm touching tolerance; it does not validate fasteners or bearing fits.",
+    "Same-body new-to-new intersections may intentionally join parts; adjacent moving-part intersections remain obstructions.",
+    "Suspended-root gravity bias is not ground-supported actuator loading."
+  ]
+}

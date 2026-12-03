@@ -1,0 +1,19 @@
+{
+  "source_hashes_passed": 21,
+  "python_ast_passed": 17,
+  "stored_mass_accounting_matches": true,
+  "stored_mass_kg": 0.7493128823643742,
+  "finite_joint_targets": 14,
+  "finite_21_coordinate_regression_samples": 19,
+  "historical_cad_overlap_records": 111,
+  "historical_hardware_or_moving_overlap_records_above_10_mm3": 0,
+  "static_model_sha256": "ec18d52f8ce09b845775400343ffc2480d7c546c846ea691e4ca4066d1eb75ef",
+  "regression_source_sha256": "6c3f32b4132dd33dc353b09700bb7de280709d25794b27d528c3938c8ffd04d7",
+  "hashes_identical": false,
+  "scope": "Stored evidence consistency only; no new geometry, physics or hardware validation",
+  "unresolved": [
+    "Different static and regression source hashes: do not combine them as one verified model version.",
+    "Referenced generated scene and final motion/trajectory reports are missing.",
+    "Target limit compliance requires the missing model; finite numbers alone do not establish it."
+  ]
+}

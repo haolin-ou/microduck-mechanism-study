@@ -1,0 +1,18 @@
+from pathlib import Path
+import json,csv,hashlib
+import numpy as np,mujoco
+from runtime import MechanicalSimulation,DESIGN,ORIGINAL_SCENE
+from clearance import world_mesh
+s=MechanicalSimulation();out=DESIGN/'artifacts';r=json.loads((out/'final_motion.json').read_text());c=json.loads((out/'trajectory_clearance.json').read_text());cfg=s.layout['config']
+with (out/'joint-location-comparison.csv').open('w',newline='',encoding='utf-8-sig') as f:
+ writer=csv.writer(f);writer.writerow(['关节','原局部X毫米','原局部Y毫米','原局部Z毫米','新局部X毫米','新局部Y毫米','新局部Z毫米'])
+ for row in s.layout['joint_changes']:writer.writerow([row['joint']]+[round(x*1000,4) for x in row['old_local_pos_m']+row['new_local_pos_m']])
+pts=np.vstack([world_mesh(s.model,s.data,i).vertices for i in range(s.model.ngeom) if s.model.geom_group[i] in (1,2) and s.model.geom_type[i]==mujoco.mjtGeom.mjGEOM_MESH]);dims=np.ptp(pts,axis=0)*1000
+names={'standing':'站立','walking':'行走','start_stop':'启停','roll_3s':'整圈前滚翻','fold':'收拢','unfold':'起立'}
+lines=['# 第二版机械机构与测试记录','','这是实际修改关节位置、连杆和承力件的机械仿真候选。原硬件CAD保持尺寸，作者资源及上一版保留。','','## 机械变化','','| 项目 | 原版 | 第二版 |','|---|---:|---:|',f"| 大腿两轴距离 | 42 mm | {cfg['thigh_axis_distance_mm']} mm |",f"| 小腿两轴距离 | 42 mm | {cfg['shin_axis_distance_mm']} mm |",f"| 颈部双 pitch 轴距 | 50 mm | {cfg['neck_axis_distance_mm']} mm |",'| 左右髋 yaw 基距 | 35 mm | 44 mm |','| 髋 roll→pitch 局部 X 偏置 | 25 mm | 30 mm |','| 髋 pitch 局部 Z 偏置 | −18.5 mm | −14 mm |','| 颈部基轴局部 X / Z | 26 / 32.4215 mm | 14 / 41.4215 mm |','| 电池 | 后部竖放 | 横向托盘，原CAD尺寸 |','',f'当前外接尺寸（前后×左右×高）：{dims[0]:.1f} × {dims[1]:.1f} × {dims[2]:.1f} mm。原主体高约271.6 mm。质量估计{s.model.body_mass.sum()*1000:.1f} g。保留14个主动关节、15个源CAD舵机实体；实体数量不等同于独立驱动数量。','', '新承力件包括双侧腿板、轴承环座、连接柱、髋部叉架、短颈错层叉架、头部框架与横向电池托盘。原塑料腿/颈支架已替换。材料密度、18g舵机及110g电池等质量假设详见生成清单，未实测整机质量。','','## 动态与实体间隙分开验收','','| 动作 | 动力学 | 时长 | 实体离散采样 |','|---|---|---:|---|']
+for name,v in r['scenarios'].items():
+ samples=[x for x in c['samples'] if x['scenario']==('roll' if name.startswith('roll_') else name)];clear=f"{sum(x['passed'] for x in samples)}/{len(samples)} 无大于1mm³交叠" if samples else '未在该报告采样'
+ lines.append(f"| {names.get(name,name)} | {'通过' if v['passed'] else '未通过'} | {v['duration_s']:.1f}s | {clear} |")
+roll=r['scenarios']['roll_3s'];lines += ['',f"3秒翻滚策略加3秒恢复观察：机身累计前转{np.degrees(roll['net_forward_rotation_rad']):.1f}°。整圈及稳定站回的联合验收{'通过' if roll['passed'] else '未通过'}，不得描述为已经能完整滚翻。未满足名义动作整体验收，所以未运行20次滚翻扰动通过性检查。",'', '原策略仅作迁移试验。新的收拢目标由54/52mm连杆几何确定，并用机身俯仰反馈调整两侧踝关节目标。所有动作经BAM电机力矩和自由根动力学积分；只有复位写入姿态，没有搬动机身完成动作。', '', '实体检查使用封闭CAD布尔交集，包括默认物理碰撞会忽略的相邻刚体。0.4秒离散采样通过不等同于连续扫掠间隙、公差或真机认证。接触面、轴承配合、舵盘连接、螺钉、走线与强度仍需加工设计。','', '## 使用','','双击上级目录的 `打开第二版机械仿真.cmd`。W/S行走，A/D转向，松键或空格停止；F收拢/起立；T滚翻试验；R复位；C隐藏/显示外壳；P暂停。鼠标拖动旋转视角，滚轮缩放。','', '仿真沿用作者BAM的7.4V假设及约0.96Nm峰值上限。它不是实际XL330供电或持续力矩的确认；真实能力需根据电机具体子型号、减压供电与热负载验证。官方参数参考：[ROBOTIS XL330](https://emanual.robotis.com/docs/en/dxl/x/xl330-m288/)。','', '## 可追溯结果','','- `build_model.py` / `config.json`：参数化机构与零件生成。','- `runtime.py` / `motion_config.json`：新收拢目标及平衡控制。','- `test_model.py`：实际轴距、硬件尺寸、实体干涉和连接检查。','- `review_static.json`：独立机械复核。','- `D:/Microduck/designs/mechanical_robot/artifacts/final_motion.json`：完整动力学记录。','- `D:/Microduck/designs/mechanical_robot/artifacts/trajectory_clearance.json`：动作采样实体检查。','- `D:/Microduck/designs/mechanical_robot/artifacts/joint-location-comparison.csv`：全部修改关节的局部坐标。','',f"模型SHA256：`{hashlib.sha256((DESIGN/'robot.xml').read_bytes()).hexdigest()}`。",f"动力学报告模型SHA256：`{r['source_xml_hashes'][str(DESIGN/'robot.xml').replace('/',chr(92))]}`。"]
+Path(__file__).with_name('README.md').write_text('\n'.join(lines)+'\n',encoding='utf-8')
+print('Wrote mechanical_robot/README.md and joint comparison')
