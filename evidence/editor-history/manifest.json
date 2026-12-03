@@ -1,0 +1,101 @@
+[
+  {
+    "path": "check_editor_layout.py",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/check_editor_layout.py",
+    "source_sha256": "9f9996a507a659e41215b5b0de20dbb11ec97990cfef8d5897391f93c94726f1",
+    "published_sha256": "9f9996a507a659e41215b5b0de20dbb11ec97990cfef8d5897391f93c94726f1",
+    "bytes": 1873,
+    "changed_path_fields": []
+  },
+  {
+    "path": "editor-apply-all/deployment.json",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/editor-apply-all/deployment.json",
+    "source_sha256": "a0d6e9baff850b3fd47f75e8f693d43973552fef644ae003668d19aeb261f1f3",
+    "published_sha256": "486aa16d275aacf2538ce38934d7e7695aee434f2200bc1d7c66f968bc98779b",
+    "bytes": 471,
+    "changed_path_fields": [
+      "$.backup"
+    ]
+  },
+  {
+    "path": "editor-apply-all/verification.json",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/editor-apply-all/verification.json",
+    "source_sha256": "d7e22ea9db86f7b5917e5d76fc62780efd62c18dd22db32185a5d7661c4e28d1",
+    "published_sha256": "5ae9b1b359bb2856c14a928a7288eab49443f65a6e7246178f9c7d80aaa2dda6",
+    "bytes": 147,
+    "changed_path_fields": []
+  },
+  {
+    "path": "editor-colors-layout.json",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/editor-colors-layout.json",
+    "source_sha256": "ce2d39a7cfbd9b380fc21ad9537e14e850aabb187d777e406d36fa21737b3220",
+    "published_sha256": "f760b49fd81d98e0d16f9aa20321b4518a0adc3669d1233492f7d85b62edd938",
+    "bytes": 327,
+    "changed_path_fields": []
+  },
+  {
+    "path": "editor-feetech/comparison.json",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/editor-feetech/comparison.json",
+    "source_sha256": "56c4a2a4bfa638cdb07aee146b48895760c6652a37dca8030e32e808ada33959",
+    "published_sha256": "1f7acea3ff056b1e8216798f42c69c0947f6f9ebe9afd4dcb285ea6037d952f4",
+    "bytes": 365,
+    "changed_path_fields": []
+  },
+  {
+    "path": "editor-feetech/deployment.json",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/editor-feetech/deployment.json",
+    "source_sha256": "e4440f5e6c1068f62e62409715367ca8f68b217a77a1469159485198c33bf7f7",
+    "published_sha256": "bcae5ca0dffaaa8e54e2a10a86be74a1f88be860d8425006b459cb9fc1fdd86c",
+    "bytes": 780,
+    "changed_path_fields": [
+      "$.backup"
+    ]
+  },
+  {
+    "path": "editor-feetech/verification.json",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/editor-feetech/verification.json",
+    "source_sha256": "6dd5432950029d6493c27cd76bf8e3124d34c2568078f30c647ce5f0ce4e737f",
+    "published_sha256": "62b814830faaec98409254d3b5d4886e0c1a956750e6430f15cb1a17a3f5373a",
+    "bytes": 495,
+    "changed_path_fields": [
+      "$.working_directory",
+      "$.command"
+    ]
+  },
+  {
+    "path": "editor-grasp/deployment.json",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/editor-grasp/deployment.json",
+    "source_sha256": "0674b22d799e6660ec496770d27ff8ce5afb7ef6668de1614e9654c574ea98ce",
+    "published_sha256": "0b4d73bd2f6f8e7f1f1cfe3b2dd1a6704e4a1c8f05f1a0ef8dbcfa4a4db25eb8",
+    "bytes": 1595,
+    "changed_path_fields": [
+      "$.backup"
+    ]
+  },
+  {
+    "path": "editor-layout.json",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/editor-layout.json",
+    "source_sha256": "96eec6d1b7d74fea99e58acad34b04f4dd749d8f181f1b4890011a389025284c",
+    "published_sha256": "30413e3b30049745ffe234037492df964eeee7314c9507704e0e0793fc4b5a3b",
+    "bytes": 227,
+    "changed_path_fields": []
+  },
+  {
+    "path": "editor-overall-servos/deployment.json",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/editor-overall-servos/deployment.json",
+    "source_sha256": "69c5436b5b666710dfa08ca1a3976bc0802d70b802a00bb0d8899b860e19ccba",
+    "published_sha256": "d779c2782606a817cdfd87073b17d700efb47c5d69b390a32be8512c704ae428",
+    "bytes": 1087,
+    "changed_path_fields": [
+      "$.backup"
+    ]
+  },
+  {
+    "path": "editor-parts-layout.json",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/editor-parts-layout.json",
+    "source_sha256": "6aaaa31f80ad76c90bff5b93142499e121dcf37d2f5887505ab28613396e85a0",
+    "published_sha256": "08c1e44496495d0ab7b9877aafeb78ca430567c57a2799d23bba65dd14b12433",
+    "bytes": 1675,
+    "changed_path_fields": []
+  }
+]

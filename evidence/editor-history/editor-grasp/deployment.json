@@ -1,0 +1,24 @@
+{
+  "backup": "<original-project>\\model_editor\\backups\\before-grasp-20261014-134019",
+  "files": {
+    "model.py": "86bb3799babce2168f695c7a4ce03c3c8f6b3a50735d2d0afea45cef080df4eb",
+    "runtime.py": "2e16a62f60e3bf78495ce7433d71747185926e3c62a44b7b3aab3424b17c8fff",
+    "editor.py": "4d1ecdcc2ca1c66cef823ab0b2f9611d2e85941ad95decfc781518dff93c4612",
+    "measurements.py": "05d22dac4535e229ac79076b0ea55c7a4dde8057c1e905cd1b0dc1e253bc85e2",
+    "README.md": "7b348947b6f8c797692356ed4185c273b815c523334ef67a15162d79e88f9377",
+    "test_model.py": "8376cf14601c8d32134ce5ac65086cff326a865383bcaf2c3ca77bb6c34af709",
+    "test_assembly.py": "2ef6adc3fa559b2f0f40bc9fa1d9ed2a7f16e8c6cfec4ef870a428b35257b132",
+    "test_overall_servos.py": "efff0764702583027e6c1fabd7953f54909013fd1fadfc0e6d0ed40664128d1f",
+    "grasp_config.py": "1a3d00904c52f6e12562b7af4fa5151a53e6b5671fedf90ea3a526856a657efa",
+    "grasp.py": "35203accece95d5a99f057bc93dc63ccbe70ec992837862855594bdf156435fb",
+    "grasp_panel.py": "61897dc7ffdaf80b56bfe4ef6ef32cf1c83392b8302c39831aea76b6fb1ca75b",
+    "test_grasp.py": "ff2fa821e2482c4a5dd124bdf0932e002872f2e0a703f8c7b3956887d28f0f0f",
+    "test_grasp_editor.py": "52c8bd4594a023c81237af731f38e36bfabb3314d4d4b7380908e114d2cd7dd5",
+    "test_grasp_panel.py": "24ec4e10d4b5802c94ea77acb3a3cd82f20c9c8d6812ab672e0dd75ca541d4a6",
+    "presets/mouth-grasp-demo.json": "1ede41a2eec58c3a0cf62ac315fb3cf15d8020060b529ea9c8b130d6371199c6"
+  },
+  "tests_passed": 70,
+  "test_seconds": 51.091,
+  "live_pid": 31040,
+  "review": "Both collision findings fixed and rechecked"
+}

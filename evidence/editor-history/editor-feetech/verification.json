@@ -1,0 +1,17 @@
+{
+  "tests": 49,
+  "failures": 0,
+  "errors": 0,
+  "duration_seconds": 44.092,
+  "tk_teardown_errors": false,
+  "working_directory": "<original-project>",
+  "command": "<original-project>/.venv/Scripts/python.exe -B -m unittest discover -s model_editor -p test_*.py -v",
+  "window_pid": 30456,
+  "window_responding": true,
+  "loaded_preset": "presets/feetech-sc0018-c001-all14.json",
+  "independent_review": "No substantive findings",
+  "screenshots": [
+    "sc0018.png",
+    "sc0017.png"
+  ]
+}

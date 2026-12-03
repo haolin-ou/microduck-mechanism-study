@@ -1,0 +1,12 @@
+{
+  "backup": "<original-project>\\model_editor\\backups\\before-feetech-20261013-200005",
+  "files": {
+    "servo_panel.py": "8bb3ec32ddf8985d73548c16f100395cd36d37aa5947cb804bd9e121a0c9dbad",
+    "editor.py": "4f6f8b515fa262ca58d25f6c6c0fc037fb8aa3d6b6fd2098aff9764b3e1b0113",
+    "README.md": "8dfaf17dc8a383b7a8c839320af6eb62fd50167fab7da27e8a58d04c874d1f3b",
+    "servo_catalog.py": "dbdde91bc7d11aee85027a9c9ae7878c23f1aefd5b2fc4dbf086fb34922e2e68",
+    "test_feetech.py": "4e4657831aa59e1c1c00c504cac09c91c7ae7d7d9a58d70aecc642796a59cd89",
+    "presets/feetech-sc0018-c001-all14.json": "b88b56414afa518c83f2f0c33896b655c908d8fba0ecbaa8dfc07da90b6424e4",
+    "presets/feetech-sc0017-c001-all14.json": "3c40af18837cfe2548a74837b1024e2b363bfba262f8f75bbcac73dbc2da6ed2"
+  }
+}

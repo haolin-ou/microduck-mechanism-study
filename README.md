@@ -62,3 +62,9 @@ The other recovered tests are preserved but were not run: many require the absen
 ![Accessory mass and collision settings](gallery/editor-parts-physics-layout.png)
 
 The [nine-image gallery](gallery/README.md) preserves original interface screenshots showing geometry, color, accessory mass, servo settings and a 20 g simulated holding state. All nine PNGs decoded successfully and their source/published SHA-256 values match. These are historical UI evidence, not new GUI or hardware validation; displayed parameters and a single holding frame do not establish physical payload capacity or sustained walking.
+
+## Historical editor deployment evidence
+
+These recovered files extend the historical evidence archive. Their checks verify preserved artifacts; they do not establish new hardware, training or full-scene simulation results. Existing failures and reproduction limits remain applicable.
+
+- [Editor layout and deployment records](evidence/editor-history/README.md)

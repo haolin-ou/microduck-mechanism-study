@@ -1,0 +1,9 @@
+{
+  "backup": "<original-project>\\model_editor\\backups\\before-apply-all-20261013-201107",
+  "files": {
+    "servo_panel.py": "83dd6797dbe8aff4b75959421daad1f9d7b629a3cf617ae666d21a5c1de4b13b",
+    "editor.py": "00c9004f2f2a44c1f47c818dfa47de4a65b9c6d672ab9044a9bf908cefa8c8d8",
+    "README.md": "3b2d2f98a43d1ee401b87e7672bfee9891642befc9dfc527d0b7fdfe2594b680",
+    "test_apply_all_servos.py": "00067ade6d1c00e0fc35722c8540786956200d3bc4505a66bf3c60e0682e27cc"
+  }
+}

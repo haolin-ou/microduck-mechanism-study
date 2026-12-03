@@ -1,0 +1,71 @@
+[
+  {
+    "record": "editor-apply-all/deployment.json",
+    "matches_current_source": [
+      "servo_panel.py",
+      "test_apply_all_servos.py"
+    ],
+    "different_revision": [
+      "editor.py",
+      "README.md"
+    ],
+    "not_in_current_release": []
+  },
+  {
+    "record": "editor-feetech/deployment.json",
+    "matches_current_source": [
+      "servo_catalog.py",
+      "test_feetech.py",
+      "presets/feetech-sc0018-c001-all14.json",
+      "presets/feetech-sc0017-c001-all14.json"
+    ],
+    "different_revision": [
+      "servo_panel.py",
+      "editor.py",
+      "README.md"
+    ],
+    "not_in_current_release": []
+  },
+  {
+    "record": "editor-grasp/deployment.json",
+    "matches_current_source": [
+      "model.py",
+      "runtime.py",
+      "measurements.py",
+      "test_model.py",
+      "test_assembly.py",
+      "test_overall_servos.py",
+      "grasp_config.py",
+      "grasp_panel.py",
+      "test_grasp.py",
+      "test_grasp_editor.py",
+      "test_grasp_panel.py",
+      "presets/mouth-grasp-demo.json"
+    ],
+    "different_revision": [
+      "editor.py",
+      "README.md",
+      "grasp.py"
+    ],
+    "not_in_current_release": []
+  },
+  {
+    "record": "editor-overall-servos/deployment.json",
+    "matches_current_source": [
+      "overall.py"
+    ],
+    "different_revision": [
+      "model.py",
+      "runtime.py",
+      "editor.py",
+      "README.md",
+      "test_model.py",
+      "test_assembly.py",
+      "measurements.py",
+      "servos.py",
+      "servo_panel.py",
+      "test_overall_servos.py"
+    ],
+    "not_in_current_release": []
+  }
+]

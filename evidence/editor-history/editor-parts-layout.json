@@ -1,0 +1,104 @@
+{
+  "window": [
+    86,
+    109,
+    1400,
+    900
+  ],
+  "screen": [
+    2560,
+    1440
+  ],
+  "viewport": [
+    924,
+    528
+  ],
+  "apply_button": [
+    1094,
+    838,
+    350,
+    37
+  ],
+  "render_std": 32.86862984824074,
+  "parts": [
+    {
+      "id": "ff0ef4e5f31b4d8aaf138965db9c64f2",
+      "name": "左机翼",
+      "kind": "wing",
+      "parent": "trunk_base",
+      "pos_mm": [
+        0.0,
+        55.0,
+        0.0
+      ],
+      "rot_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size_mm": [
+        55.0,
+        12.0,
+        80.0
+      ],
+      "mass_g": 10.0,
+      "thickness_mm": 2.0,
+      "color": "#F2C84B",
+      "collision": true,
+      "mesh_file": ""
+    },
+    {
+      "id": "53824c491caa4dd6983f5360179de3dd",
+      "name": "右机翼",
+      "kind": "wing",
+      "parent": "trunk_base",
+      "pos_mm": [
+        0.0,
+        -55.0,
+        0.0
+      ],
+      "rot_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size_mm": [
+        55.0,
+        12.0,
+        80.0
+      ],
+      "mass_g": 10.0,
+      "thickness_mm": 2.0,
+      "color": "#F2C84B",
+      "collision": true,
+      "mesh_file": ""
+    },
+    {
+      "id": "13beb431471a4130b7b9119c5db3c069",
+      "name": "开底外壳",
+      "kind": "shell",
+      "parent": "trunk_base",
+      "pos_mm": [
+        -6.0,
+        0.0,
+        14.0
+      ],
+      "rot_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size_mm": [
+        88.0,
+        88.0,
+        66.0
+      ],
+      "mass_g": 20.0,
+      "thickness_mm": 2.0,
+      "color": "#E9E7DB",
+      "collision": true,
+      "mesh_file": ""
+    }
+  ],
+  "mass_grams": 777.2431799999999
+}

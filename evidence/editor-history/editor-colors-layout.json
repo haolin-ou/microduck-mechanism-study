@@ -1,0 +1,31 @@
+{
+  "window": [
+    216,
+    239,
+    1400,
+    900
+  ],
+  "screen": [
+    2560,
+    1440
+  ],
+  "viewport": [
+    924,
+    528
+  ],
+  "apply_button": [
+    1224,
+    968,
+    350,
+    37
+  ],
+  "render_std": 31.06270374400082,
+  "color_groups": [
+    "head",
+    "torso",
+    "legs",
+    "feet",
+    "mouth",
+    "eyes"
+  ]
+}
