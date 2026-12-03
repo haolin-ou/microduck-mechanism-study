@@ -1,0 +1,161 @@
+{
+  "method": "XL330 visual convex hull expanded by world-axis cube +/- margin, then CAD Boolean. Envelope contains Euclidean margin ball; no overlap is a conservative clearance lower bound up to Boolean tolerance (0.01 mm3). Same-body pairs excluded; all cross-body new part / XL330 pairs included.",
+  "limitation": "Sampled static motor clearance only; bearings/electronics must separately pass check_clearance.py. Does not check gravity, motion tracking error, parts against parts, cables or fasteners.",
+  "model_mass_kg": 0.727715292154876,
+  "robot_xml_sha256": "bf7a261e8f9343cf07787dc8eb33963f6d4f67dc78a8fb8c7ed1f041bb70e47b",
+  "results": [
+    {
+      "ratio": 0.75,
+      "margin_mm": 1.0,
+      "joint_targets_rad": {
+        "left_hip_yaw": 0.0,
+        "left_hip_roll": -0.021825000643730164,
+        "left_hip_pitch": 1.0630250030755999,
+        "left_knee": 1.1762749999854714,
+        "left_ankle": 0.1132500022649765,
+        "neck_pitch": 0.8372749984264374,
+        "head_pitch": 0.8372749984264374,
+        "head_yaw": 0.0,
+        "head_roll": 0.0,
+        "right_hip_yaw": 0.0,
+        "right_hip_roll": 0.021825000643730164,
+        "right_hip_pitch": -1.0630250030755999,
+        "right_knee": -1.1762749999854714,
+        "right_ankle": -0.1132500022649765
+      },
+      "violations": []
+    },
+    {
+      "ratio": 0.76,
+      "margin_mm": 1.0,
+      "joint_targets_rad": {
+        "left_hip_yaw": 0.0,
+        "left_hip_roll": -0.020952000617980956,
+        "left_hip_pitch": 1.083304002952576,
+        "left_knee": 1.1920239999860527,
+        "left_ankle": 0.10872000217437744,
+        "neck_pitch": 0.8437839984893799,
+        "head_pitch": 0.8437839984893799,
+        "head_yaw": 0.0,
+        "head_roll": 0.0,
+        "right_hip_yaw": 0.0,
+        "right_hip_roll": 0.020952000617980956,
+        "right_hip_pitch": -1.083304002952576,
+        "right_knee": -1.1920239999860527,
+        "right_ankle": -0.10872000217437744
+      },
+      "violations": []
+    },
+    {
+      "ratio": 0.78,
+      "margin_mm": 1.0,
+      "joint_targets_rad": {
+        "left_hip_yaw": 0.0,
+        "left_hip_roll": -0.019206000566482542,
+        "left_hip_pitch": 1.123862002706528,
+        "left_knee": 1.223521999987215,
+        "left_ankle": 0.09966000199317931,
+        "neck_pitch": 0.856801998615265,
+        "head_pitch": 0.856801998615265,
+        "head_yaw": 0.0,
+        "head_roll": 0.0,
+        "right_hip_yaw": 0.0,
+        "right_hip_roll": 0.019206000566482542,
+        "right_hip_pitch": -1.123862002706528,
+        "right_knee": -1.223521999987215,
+        "right_ankle": -0.09966000199317931
+      },
+      "violations": []
+    },
+    {
+      "ratio": 0.79,
+      "margin_mm": 1.0,
+      "joint_targets_rad": {
+        "left_hip_yaw": 0.0,
+        "left_hip_roll": -0.018333000540733335,
+        "left_hip_pitch": 1.144141002583504,
+        "left_knee": 1.239270999987796,
+        "left_ankle": 0.09513000190258025,
+        "neck_pitch": 0.8633109986782074,
+        "head_pitch": 0.8633109986782074,
+        "head_yaw": 0.0,
+        "head_roll": 0.0,
+        "right_hip_yaw": 0.0,
+        "right_hip_roll": 0.018333000540733335,
+        "right_hip_pitch": -1.144141002583504,
+        "right_knee": -1.239270999987796,
+        "right_ankle": -0.09513000190258025
+      },
+      "violations": []
+    },
+    {
+      "ratio": 0.8,
+      "margin_mm": 1.0,
+      "joint_targets_rad": {
+        "left_hip_yaw": 0.0,
+        "left_hip_roll": -0.017460000514984128,
+        "left_hip_pitch": 1.16442000246048,
+        "left_knee": 1.2550199999883773,
+        "left_ankle": 0.09060000181198119,
+        "neck_pitch": 0.8698199987411499,
+        "head_pitch": 0.8698199987411499,
+        "head_yaw": 0.0,
+        "head_roll": 0.0,
+        "right_hip_yaw": 0.0,
+        "right_hip_roll": 0.017460000514984128,
+        "right_hip_pitch": -1.16442000246048,
+        "right_knee": -1.2550199999883773,
+        "right_ankle": -0.09060000181198119
+      },
+      "violations": [
+        {
+          "part": {
+            "geom_id": 11,
+            "geom_name": "ref_torso_shell",
+            "geom_label": "ref_torso_shell",
+            "mesh_name": "ref_torso_shell",
+            "body_id": 1,
+            "body_name": "trunk_base",
+            "world_aabb_m": [
+              [
+                -0.05150000059260907,
+                -0.03799999975068086,
+                0.11949999913072322
+              ],
+              [
+                0.0395000027572213,
+                0.037999998432985745,
+                0.16850001038455148
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 24331.32034498373
+          },
+          "hardware": {
+            "geom_id": 66,
+            "geom_name": null,
+            "geom_label": "unnamed_geom_66",
+            "mesh_name": "xl330",
+            "body_id": 7,
+            "body_name": "neck",
+            "world_aabb_m": [
+              [
+                -0.025920305748632043,
+                -0.014500000046224384,
+                0.16622595676807944
+              ],
+              [
+                0.012962213025837263,
+                0.014500000040072375,
+                0.20343899321033304
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 15676.03806085802
+          },
+          "expanded_envelope_intersection_mm3": 1.065174149378754
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "files_verified": 32,
+  "new_dynamics_run": false,
+  "scenarios": {
+    "fold": {
+      "sample_count": 26,
+      "historical_all_passed": true,
+      "failures": [],
+      "estimated_model_mass_kg": 0.7056335187597528
+    },
+    "roll": {
+      "sample_count": 26,
+      "historical_all_passed": false,
+      "failures": [
+        {
+          "time_s": 0.4,
+          "part": "ref_head_shell",
+          "hardware": "xl330",
+          "intersection_mm3": 157.4243298050814
+        }
+      ],
+      "estimated_model_mass_kg": 0.7056335187597528
+    }
+  },
+  "historical_model_sha256": "1ba01f4ce38507b6f79cb2935f7fcc9e772e0d80521fa22c50bd46deca3a11fd"
+}

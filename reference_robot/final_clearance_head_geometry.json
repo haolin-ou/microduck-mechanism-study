@@ -1,0 +1,60 @@
+{
+  "model_mass_kg": 0.710674099020714,
+  "robot_xml_sha256": "5f4e91155c3799e1da0b4cc73627fbd190db974ab5c2779f9bb85dab809da846",
+  "head_contact_count": 1260,
+  "visual_world_aabb_m": [
+    [
+      -0.04750261256390885,
+      -0.05964592057369294,
+      0.22015098748410866
+    ],
+    [
+      0.07518740846542037,
+      0.05964600912825256,
+      0.2794334372241757
+    ]
+  ],
+  "contact_world_aabb_m": [
+    [
+      -0.0475026112038762,
+      -0.05964592102742987,
+      0.22015098735886768
+    ],
+    [
+      0.07518740724924945,
+      0.059646010445056526,
+      0.27943342635233226
+    ]
+  ],
+  "maximum_contact_vertex_outside_visual_outer_hull_mm": 2.1179000664339753e-05,
+  "maximum_outer_support_difference_mm": 1.9691613839523114e-05,
+  "visual_shell_volume_mm3": 39009.11049522322,
+  "contact_union_volume_mm3": 34629.8184572407,
+  "contact_volume_outside_visual_mm3": 10.763410921540796,
+  "visual_volume_without_contact_mm3": 4757.298944604197,
+  "extra_contact_bounds_m": [
+    [
+      -0.04694046452641487,
+      -0.059629350900650024,
+      0.22015099227428436
+    ],
+    [
+      0.07518740743398666,
+      0.059646010398864746,
+      0.2794334292411804
+    ]
+  ],
+  "missing_contact_bounds_m": [
+    [
+      -0.047502610832452774,
+      -0.05964592099189758,
+      0.22015099227428436
+    ],
+    [
+      0.07518740743398666,
+      0.059646010398864746,
+      0.2794334292411804
+    ]
+  ],
+  "note": "Outer hull agreement checks visible external rolling envelope; Boolean shell differences include approximate neck-aperture patch selection and numerical seams."
+}

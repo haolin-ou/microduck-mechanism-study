@@ -1,0 +1,2585 @@
+{
+  "method": "Static CAD pose interpolation only; no motion or gravity integration. Root held at reset transform.",
+  "caution": "A collision-free final pose does not prove a collision-free swept motion or dynamic folding.",
+  "model_mass_kg": 0.7289928852528957,
+  "robot_xml_sha256": "7ec1301d39759bcf4d77159f083b2688996a98156d8aaaa11acd88eb2eef57de",
+  "ignored_baseline_rule": "Only preexisting bearing overlaps, with at most 2 mm3 extra volume.",
+  "source_stand_targets_rad": {
+    "left_hip_yaw": 0.0,
+    "left_hip_roll": -0.08730000257492065,
+    "left_hip_pitch": -0.4578999876976013,
+    "left_knee": -0.004900000058114529,
+    "left_ankle": 0.453000009059906,
+    "neck_pitch": 0.3490999937057495,
+    "head_pitch": 0.3490999937057495,
+    "head_yaw": 0.0,
+    "head_roll": 0.0,
+    "right_hip_yaw": 0.0,
+    "right_hip_roll": 0.08730000257492065,
+    "right_hip_pitch": 0.4578999876976013,
+    "right_knee": 0.004900000058114529,
+    "right_ankle": -0.453000009059906
+  },
+  "source_fold_targets_rad": {
+    "left_hip_yaw": 0.0,
+    "left_hip_roll": 0.0,
+    "left_hip_pitch": 1.57,
+    "left_knee": 1.57,
+    "left_ankle": 0.0,
+    "neck_pitch": 1.0,
+    "head_pitch": 1.0,
+    "head_yaw": 0.0,
+    "head_roll": 0.0,
+    "right_hip_yaw": 0.0,
+    "right_hip_roll": 0.0,
+    "right_hip_pitch": -1.57,
+    "right_knee": -1.57,
+    "right_ankle": 0.0
+  },
+  "results": [
+    {
+      "ratio": 0.0,
+      "joint_targets_rad": {
+        "left_hip_yaw": 0.0,
+        "left_hip_roll": -0.08730000257492065,
+        "left_hip_pitch": -0.4578999876976013,
+        "left_knee": -0.004900000058114529,
+        "left_ankle": 0.453000009059906,
+        "neck_pitch": 0.3490999937057495,
+        "head_pitch": 0.3490999937057495,
+        "head_yaw": 0.0,
+        "head_roll": 0.0,
+        "right_hip_yaw": 0.0,
+        "right_hip_roll": 0.08730000257492065,
+        "right_hip_pitch": 0.4578999876976013,
+        "right_knee": 0.004900000058114529,
+        "right_ankle": -0.453000009059906
+      },
+      "new_intersections": [],
+      "ignored_baseline_bearing_intersections": [
+        {
+          "part": {
+            "geom_id": 11,
+            "geom_name": "ref_torso_shell",
+            "geom_label": "ref_torso_shell",
+            "mesh_name": "ref_torso_shell",
+            "body_id": 1,
+            "body_name": "trunk_base",
+            "world_aabb_m": [
+              [
+                -0.051500001245751346,
+                -0.03800000014457349,
+                0.11949999938593811
+              ],
+              [
+                0.03950000321589279,
+                0.037999999618092736,
+                0.16850001066963427
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 24429.876446706356
+          },
+          "hardware": {
+            "geom_id": 29,
+            "geom_name": null,
+            "geom_label": "unnamed_geom_29",
+            "mesh_name": "bearing_roll",
+            "body_id": 2,
+            "body_name": "yaw2roll",
+            "world_aabb_m": [
+              [
+                0.015500000063158267,
+                0.005999999666449244,
+                0.0830000001348171
+              ],
+              [
+                0.018499999565366354,
+                0.028999998779830186,
+                0.12299999924074749
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 625.2823563795487
+          },
+          "intersection_mm3": 11.312818937837404
+        },
+        {
+          "part": {
+            "geom_id": 11,
+            "geom_name": "ref_torso_shell",
+            "geom_label": "ref_torso_shell",
+            "mesh_name": "ref_torso_shell",
+            "body_id": 1,
+            "body_name": "trunk_base",
+            "world_aabb_m": [
+              [
+                -0.051500001245751346,
+                -0.03800000014457349,
+                0.11949999938593811
+              ],
+              [
+                0.03950000321589279,
+                0.037999999618092736,
+                0.16850001066963427
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 24429.876446706356
+          },
+          "hardware": {
+            "geom_id": 420,
+            "geom_name": null,
+            "geom_label": "unnamed_geom_420",
+            "mesh_name": "bearing_roll",
+            "body_id": 12,
+            "body_name": "bearing_roll",
+            "world_aabb_m": [
+              [
+                0.015500000063158267,
+                -0.02900000033355076,
+                0.0830000001348171
+              ],
+              [
+                0.018499999565366354,
+                -0.0060000012201698195,
+                0.12299999924074749
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 625.2823563795487
+          },
+          "intersection_mm3": 11.312819390962055
+        },
+        {
+          "part": {
+            "geom_id": 57,
+            "geom_name": "ref_foot_cap_left",
+            "geom_label": "ref_foot_cap_left",
+            "mesh_name": "ref_foot_cap_left",
+            "body_id": 6,
+            "body_name": "ankle_left",
+            "world_aabb_m": [
+              [
+                -0.023000249128476993,
+                0.017997119657418004,
+                0.019499196708933124
+              ],
+              [
+                0.03699975043482777,
+                0.06599712229917472,
+                0.031500399717338604
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 5692.139399576695
+          },
+          "hardware": {
+            "geom_id": 51,
+            "geom_name": null,
+            "geom_label": "unnamed_geom_51",
+            "mesh_name": "seeed_bearing__configuration_default",
+            "body_id": 6,
+            "body_name": "ankle_left",
+            "world_aabb_m": [
+              [
+                -0.0074840787372113604,
+                0.025223756659837313,
+                0.025468701861699066
+              ],
+              [
+                0.007515920927512544,
+                0.029467855819872987,
+                0.040620832124694216
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 189.47610184562367
+          },
+          "intersection_mm3": 44.250723253941786
+        },
+        {
+          "part": {
+            "geom_id": 449,
+            "geom_name": "ref_foot_cap_right",
+            "geom_label": "ref_foot_cap_right",
+            "mesh_name": "ref_foot_cap_right",
+            "body_id": 16,
+            "body_name": "ankle_right",
+            "world_aabb_m": [
+              [
+                -0.023000249216411646,
+                -0.06599712219539,
+                0.0194991968194353
+              ],
+              [
+                0.036999749030609444,
+                -0.01799711923209472,
+                0.03150039941794791
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 5692.13894912566
+          },
+          "hardware": {
+            "geom_id": 444,
+            "geom_name": null,
+            "geom_label": "unnamed_geom_444",
+            "mesh_name": "seeed_bearing__configuration_default",
+            "body_id": 16,
+            "body_name": "ankle_right",
+            "world_aabb_m": [
+              [
+                -0.00748407873721135,
+                -0.029467855735664197,
+                0.025468701869069223
+              ],
+              [
+                0.007515920927512551,
+                -0.025223756575628524,
+                0.04062083213206437
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 189.47610184562348
+          },
+          "intersection_mm3": 44.218306685982604
+        }
+      ],
+      "unknown_pairs": 0,
+      "static_clearance_passed": true
+    },
+    {
+      "ratio": 0.4,
+      "joint_targets_rad": {
+        "left_hip_yaw": 0.0,
+        "left_hip_roll": -0.05238000154495239,
+        "left_hip_pitch": 0.35326000738143937,
+        "left_knee": 0.6250599999651314,
+        "left_ankle": 0.2718000054359436,
+        "neck_pitch": 0.6094599962234497,
+        "head_pitch": 0.6094599962234497,
+        "head_yaw": 0.0,
+        "head_roll": 0.0,
+        "right_hip_yaw": 0.0,
+        "right_hip_roll": 0.05238000154495239,
+        "right_hip_pitch": -0.35326000738143937,
+        "right_knee": -0.6250599999651314,
+        "right_ankle": -0.2718000054359436
+      },
+      "new_intersections": [],
+      "ignored_baseline_bearing_intersections": [
+        {
+          "part": {
+            "geom_id": 11,
+            "geom_name": "ref_torso_shell",
+            "geom_label": "ref_torso_shell",
+            "mesh_name": "ref_torso_shell",
+            "body_id": 1,
+            "body_name": "trunk_base",
+            "world_aabb_m": [
+              [
+                -0.051500001245751346,
+                -0.03800000014457349,
+                0.11949999938593811
+              ],
+              [
+                0.03950000321589279,
+                0.037999999618092736,
+                0.16850001066963427
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 24429.876446706356
+          },
+          "hardware": {
+            "geom_id": 29,
+            "geom_name": null,
+            "geom_label": "unnamed_geom_29",
+            "mesh_name": "bearing_roll",
+            "body_id": 2,
+            "body_name": "yaw2roll",
+            "world_aabb_m": [
+              [
+                0.015500000063158267,
+                0.005999999666449244,
+                0.0830000001348171
+              ],
+              [
+                0.018499999565366354,
+                0.028999998779830186,
+                0.12299999924074749
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 625.2823563795487
+          },
+          "intersection_mm3": 11.312818937837404
+        },
+        {
+          "part": {
+            "geom_id": 11,
+            "geom_name": "ref_torso_shell",
+            "geom_label": "ref_torso_shell",
+            "mesh_name": "ref_torso_shell",
+            "body_id": 1,
+            "body_name": "trunk_base",
+            "world_aabb_m": [
+              [
+                -0.051500001245751346,
+                -0.03800000014457349,
+                0.11949999938593811
+              ],
+              [
+                0.03950000321589279,
+                0.037999999618092736,
+                0.16850001066963427
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 24429.876446706356
+          },
+          "hardware": {
+            "geom_id": 420,
+            "geom_name": null,
+            "geom_label": "unnamed_geom_420",
+            "mesh_name": "bearing_roll",
+            "body_id": 12,
+            "body_name": "bearing_roll",
+            "world_aabb_m": [
+              [
+                0.015500000063158267,
+                -0.02900000033355076,
+                0.0830000001348171
+              ],
+              [
+                0.018499999565366354,
+                -0.0060000012201698195,
+                0.12299999924074749
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 625.2823563795487
+          },
+          "intersection_mm3": 11.312819390962055
+        },
+        {
+          "part": {
+            "geom_id": 57,
+            "geom_name": "ref_foot_cap_left",
+            "geom_label": "ref_foot_cap_left",
+            "mesh_name": "ref_foot_cap_left",
+            "body_id": 6,
+            "body_name": "ankle_left",
+            "world_aabb_m": [
+              [
+                -0.0489195501139421,
+                0.022356610730193033,
+                0.04412907385520085
+              ],
+              [
+                0.011080449449362664,
+                0.07032740699007417,
+                0.05737300563733452
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 5692.13939957669
+          },
+          "hardware": {
+            "geom_id": 51,
+            "geom_name": null,
+            "geom_label": "unnamed_geom_51",
+            "mesh_name": "seeed_bearing__configuration_default",
+            "body_id": 6,
+            "body_name": "ankle_left",
+            "world_aabb_m": [
+              [
+                -0.03340337982734297,
+                0.02935183285598368,
+                0.0504386207337986
+              ],
+              [
+                -0.018403380162619064,
+                0.03310164547109802,
+                0.0655437021514478
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 189.47610184562384
+          },
+          "intersection_mm3": 44.25073044714741
+        },
+        {
+          "part": {
+            "geom_id": 449,
+            "geom_name": "ref_foot_cap_right",
+            "geom_label": "ref_foot_cap_right",
+            "mesh_name": "ref_foot_cap_right",
+            "body_id": 16,
+            "body_name": "ankle_right",
+            "world_aabb_m": [
+              [
+                -0.04891955020187678,
+                -0.0703274068824948,
+                0.04412907399387702
+              ],
+              [
+                0.011080448045144357,
+                -0.022356610299765746,
+                0.057373005802492646
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 5692.138949125668
+          },
+          "hardware": {
+            "geom_id": 444,
+            "geom_name": null,
+            "geom_label": "unnamed_geom_444",
+            "mesh_name": "seeed_bearing__configuration_default",
+            "body_id": 16,
+            "body_name": "ankle_right",
+            "world_aabb_m": [
+              [
+                -0.03340337982734297,
+                -0.03310164538668324,
+                0.05043862073822429
+              ],
+              [
+                -0.01840338016261906,
+                -0.029351832771568907,
+                0.06554370215587348
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 189.47610184562367
+          },
+          "intersection_mm3": 44.218303090111455
+        }
+      ],
+      "unknown_pairs": 0,
+      "static_clearance_passed": true
+    },
+    {
+      "ratio": 0.5,
+      "joint_targets_rad": {
+        "left_hip_yaw": 0.0,
+        "left_hip_roll": -0.04365000128746033,
+        "left_hip_pitch": 0.5560500061511995,
+        "left_knee": 0.7825499999709428,
+        "left_ankle": 0.226500004529953,
+        "neck_pitch": 0.6745499968528748,
+        "head_pitch": 0.6745499968528748,
+        "head_yaw": 0.0,
+        "head_roll": 0.0,
+        "right_hip_yaw": 0.0,
+        "right_hip_roll": 0.04365000128746033,
+        "right_hip_pitch": -0.5560500061511995,
+        "right_knee": -0.7825499999709428,
+        "right_ankle": -0.226500004529953
+      },
+      "new_intersections": [],
+      "ignored_baseline_bearing_intersections": [
+        {
+          "part": {
+            "geom_id": 11,
+            "geom_name": "ref_torso_shell",
+            "geom_label": "ref_torso_shell",
+            "mesh_name": "ref_torso_shell",
+            "body_id": 1,
+            "body_name": "trunk_base",
+            "world_aabb_m": [
+              [
+                -0.051500001245751346,
+                -0.03800000014457349,
+                0.11949999938593811
+              ],
+              [
+                0.03950000321589279,
+                0.037999999618092736,
+                0.16850001066963427
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 24429.876446706356
+          },
+          "hardware": {
+            "geom_id": 29,
+            "geom_name": null,
+            "geom_label": "unnamed_geom_29",
+            "mesh_name": "bearing_roll",
+            "body_id": 2,
+            "body_name": "yaw2roll",
+            "world_aabb_m": [
+              [
+                0.015500000063158267,
+                0.005999999666449244,
+                0.0830000001348171
+              ],
+              [
+                0.018499999565366354,
+                0.028999998779830186,
+                0.12299999924074749
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 625.2823563795487
+          },
+          "intersection_mm3": 11.312818937837404
+        },
+        {
+          "part": {
+            "geom_id": 11,
+            "geom_name": "ref_torso_shell",
+            "geom_label": "ref_torso_shell",
+            "mesh_name": "ref_torso_shell",
+            "body_id": 1,
+            "body_name": "trunk_base",
+            "world_aabb_m": [
+              [
+                -0.051500001245751346,
+                -0.03800000014457349,
+                0.11949999938593811
+              ],
+              [
+                0.03950000321589279,
+                0.037999999618092736,
+                0.16850001066963427
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 24429.876446706356
+          },
+          "hardware": {
+            "geom_id": 420,
+            "geom_name": null,
+            "geom_label": "unnamed_geom_420",
+            "mesh_name": "bearing_roll",
+            "body_id": 12,
+            "body_name": "bearing_roll",
+            "world_aabb_m": [
+              [
+                0.015500000063158267,
+                -0.02900000033355076,
+                0.0830000001348171
+              ],
+              [
+                0.018499999565366354,
+                -0.0060000012201698195,
+                0.12299999924074749
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 625.2823563795487
+          },
+          "intersection_mm3": 11.312819390962055
+        },
+        {
+          "part": {
+            "geom_id": 57,
+            "geom_name": "ref_foot_cap_left",
+            "geom_label": "ref_foot_cap_left",
+            "mesh_name": "ref_foot_cap_left",
+            "body_id": 6,
+            "body_name": "ankle_left",
+            "world_aabb_m": [
+              [
+                -0.05158384158298601,
+                0.023258465461670843,
+                0.05216007302992807
+              ],
+              [
+                0.008416157980318768,
+                0.07121281811179853,
+                0.0657128247963969
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 5692.139399576696
+          },
+          "hardware": {
+            "geom_id": 51,
+            "geom_name": null,
+            "geom_label": "unnamed_geom_51",
+            "mesh_name": "seeed_bearing__configuration_default",
+            "body_id": 6,
+            "body_name": "ankle_left",
+            "world_aabb_m": [
+              [
+                -0.03606767132255351,
+                0.03019448993581549,
+                0.05855384823142817
+              ],
+              [
+                -0.021067671657829603,
+                0.033819992856859334,
+                0.07364428698994271
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 189.47610184562345
+          },
+          "intersection_mm3": 44.25072239252567
+        },
+        {
+          "part": {
+            "geom_id": 449,
+            "geom_name": "ref_foot_cap_right",
+            "geom_label": "ref_foot_cap_right",
+            "mesh_name": "ref_foot_cap_right",
+            "body_id": 16,
+            "body_name": "ankle_right",
+            "world_aabb_m": [
+              [
+                -0.051583841670920685,
+                -0.0712128180032908,
+                0.05216007316484139
+              ],
+              [
+                0.008416156576100457,
+                -0.023258465030049327,
+                0.06571282496302012
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 5692.138949125672
+          },
+          "hardware": {
+            "geom_id": 444,
+            "geom_name": null,
+            "geom_label": "unnamed_geom_444",
+            "mesh_name": "seeed_bearing__configuration_default",
+            "body_id": 16,
+            "body_name": "ankle_right",
+            "world_aabb_m": [
+              [
+                -0.03606767132255351,
+                -0.033819992772409144,
+                0.05855384823511677
+              ],
+              [
+                -0.021067671657829596,
+                -0.030194489851365292,
+                0.07364428699363132
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 189.47610184562387
+          },
+          "intersection_mm3": 44.2182948719072
+        }
+      ],
+      "unknown_pairs": 0,
+      "static_clearance_passed": true
+    },
+    {
+      "ratio": 0.6,
+      "joint_targets_rad": {
+        "left_hip_yaw": 0.0,
+        "left_hip_roll": -0.03492000102996826,
+        "left_hip_pitch": 0.7588400049209596,
+        "left_knee": 0.9400399999767541,
+        "left_ankle": 0.18120000362396244,
+        "neck_pitch": 0.7396399974822998,
+        "head_pitch": 0.7396399974822998,
+        "head_yaw": 0.0,
+        "head_roll": 0.0,
+        "right_hip_yaw": 0.0,
+        "right_hip_roll": 0.03492000102996826,
+        "right_hip_pitch": -0.7588400049209596,
+        "right_knee": -0.9400399999767541,
+        "right_ankle": -0.18120000362396244
+      },
+      "new_intersections": [],
+      "ignored_baseline_bearing_intersections": [
+        {
+          "part": {
+            "geom_id": 11,
+            "geom_name": "ref_torso_shell",
+            "geom_label": "ref_torso_shell",
+            "mesh_name": "ref_torso_shell",
+            "body_id": 1,
+            "body_name": "trunk_base",
+            "world_aabb_m": [
+              [
+                -0.051500001245751346,
+                -0.03800000014457349,
+                0.11949999938593811
+              ],
+              [
+                0.03950000321589279,
+                0.037999999618092736,
+                0.16850001066963427
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 24429.876446706356
+          },
+          "hardware": {
+            "geom_id": 29,
+            "geom_name": null,
+            "geom_label": "unnamed_geom_29",
+            "mesh_name": "bearing_roll",
+            "body_id": 2,
+            "body_name": "yaw2roll",
+            "world_aabb_m": [
+              [
+                0.015500000063158267,
+                0.005999999666449244,
+                0.0830000001348171
+              ],
+              [
+                0.018499999565366354,
+                0.028999998779830186,
+                0.12299999924074749
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 625.2823563795487
+          },
+          "intersection_mm3": 11.312818937837404
+        },
+        {
+          "part": {
+            "geom_id": 11,
+            "geom_name": "ref_torso_shell",
+            "geom_label": "ref_torso_shell",
+            "mesh_name": "ref_torso_shell",
+            "body_id": 1,
+            "body_name": "trunk_base",
+            "world_aabb_m": [
+              [
+                -0.051500001245751346,
+                -0.03800000014457349,
+                0.11949999938593811
+              ],
+              [
+                0.03950000321589279,
+                0.037999999618092736,
+                0.16850001066963427
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 24429.876446706356
+          },
+          "hardware": {
+            "geom_id": 420,
+            "geom_name": null,
+            "geom_label": "unnamed_geom_420",
+            "mesh_name": "bearing_roll",
+            "body_id": 12,
+            "body_name": "bearing_roll",
+            "world_aabb_m": [
+              [
+                0.015500000063158267,
+                -0.02900000033355076,
+                0.0830000001348171
+              ],
+              [
+                0.018499999565366354,
+                -0.0060000012201698195,
+                0.12299999924074749
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 625.2823563795487
+          },
+          "intersection_mm3": 11.312819390962055
+        },
+        {
+          "part": {
+            "geom_id": 57,
+            "geom_name": "ref_foot_cap_left",
+            "geom_label": "ref_foot_cap_left",
+            "mesh_name": "ref_foot_cap_left",
+            "body_id": 6,
+            "body_name": "ankle_left",
+            "world_aabb_m": [
+              [
+                -0.05254621569417518,
+                0.024023091541058892,
+                0.06027715874415154
+              ],
+              [
+                0.007453783869129576,
+                0.07195734586414589,
+                0.07413769760695116
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 5692.139399576689
+          },
+          "hardware": {
+            "geom_id": 51,
+            "geom_name": null,
+            "geom_label": "unnamed_geom_51",
+            "mesh_name": "seeed_bearing__configuration_default",
+            "body_id": 6,
+            "body_name": "ankle_left",
+            "world_aabb_m": [
+              [
+                -0.03703004545990931,
+                0.030899389752604912,
+                0.06675467498345858
+              ],
+              [
+                -0.02203004579518541,
+                0.03440030667122526,
+                0.08182932100397483
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 189.4761018456238
+          },
+          "intersection_mm3": 44.25069551695733
+        },
+        {
+          "part": {
+            "geom_id": 449,
+            "geom_name": "ref_foot_cap_right",
+            "geom_label": "ref_foot_cap_right",
+            "mesh_name": "ref_foot_cap_right",
+            "body_id": 16,
+            "body_name": "ankle_right",
+            "world_aabb_m": [
+              [
+                -0.052546215782109856,
+                -0.07195734575471804,
+                0.060277158875291705
+              ],
+              [
+                0.007453782464911258,
+                -0.02402309110827603,
+                0.07413769777502677
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 5692.138949125658
+          },
+          "hardware": {
+            "geom_id": 444,
+            "geom_name": null,
+            "geom_label": "unnamed_geom_444",
+            "mesh_name": "seeed_bearing__configuration_default",
+            "body_id": 16,
+            "body_name": "ankle_right",
+            "world_aabb_m": [
+              [
+                -0.03703004545990931,
+                -0.03440030658674606,
+                0.06675467498640979
+              ],
+              [
+                -0.02203004579518541,
+                -0.030899389668125714,
+                0.08182932100692604
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 189.4761018456236
+          },
+          "intersection_mm3": 44.21826567359116
+        }
+      ],
+      "unknown_pairs": 0,
+      "static_clearance_passed": true
+    },
+    {
+      "ratio": 0.7,
+      "joint_targets_rad": {
+        "left_hip_yaw": 0.0,
+        "left_hip_roll": -0.0261900007724762,
+        "left_hip_pitch": 0.9616300036907197,
+        "left_knee": 1.0975299999825656,
+        "left_ankle": 0.1359000027179718,
+        "neck_pitch": 0.8047299981117249,
+        "head_pitch": 0.8047299981117249,
+        "head_yaw": 0.0,
+        "head_roll": 0.0,
+        "right_hip_yaw": 0.0,
+        "right_hip_roll": 0.0261900007724762,
+        "right_hip_pitch": -0.9616300036907197,
+        "right_knee": -1.0975299999825656,
+        "right_ankle": -0.1359000027179718
+      },
+      "new_intersections": [],
+      "ignored_baseline_bearing_intersections": [
+        {
+          "part": {
+            "geom_id": 11,
+            "geom_name": "ref_torso_shell",
+            "geom_label": "ref_torso_shell",
+            "mesh_name": "ref_torso_shell",
+            "body_id": 1,
+            "body_name": "trunk_base",
+            "world_aabb_m": [
+              [
+                -0.051500001245751346,
+                -0.03800000014457349,
+                0.11949999938593811
+              ],
+              [
+                0.03950000321589279,
+                0.037999999618092736,
+                0.16850001066963427
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 24429.876446706356
+          },
+          "hardware": {
+            "geom_id": 29,
+            "geom_name": null,
+            "geom_label": "unnamed_geom_29",
+            "mesh_name": "bearing_roll",
+            "body_id": 2,
+            "body_name": "yaw2roll",
+            "world_aabb_m": [
+              [
+                0.015500000063158267,
+                0.005999999666449244,
+                0.0830000001348171
+              ],
+              [
+                0.018499999565366354,
+                0.028999998779830186,
+                0.12299999924074749
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 625.2823563795487
+          },
+          "intersection_mm3": 11.312818937837404
+        },
+        {
+          "part": {
+            "geom_id": 11,
+            "geom_name": "ref_torso_shell",
+            "geom_label": "ref_torso_shell",
+            "mesh_name": "ref_torso_shell",
+            "body_id": 1,
+            "body_name": "trunk_base",
+            "world_aabb_m": [
+              [
+                -0.051500001245751346,
+                -0.03800000014457349,
+                0.11949999938593811
+              ],
+              [
+                0.03950000321589279,
+                0.037999999618092736,
+                0.16850001066963427
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 24429.876446706356
+          },
+          "hardware": {
+            "geom_id": 420,
+            "geom_name": null,
+            "geom_label": "unnamed_geom_420",
+            "mesh_name": "bearing_roll",
+            "body_id": 12,
+            "body_name": "bearing_roll",
+            "world_aabb_m": [
+              [
+                0.015500000063158267,
+                -0.02900000033355076,
+                0.0830000001348171
+              ],
+              [
+                0.018499999565366354,
+                -0.0060000012201698195,
+                0.12299999924074749
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 625.2823563795487
+          },
+          "intersection_mm3": 11.312819390962055
+        },
+        {
+          "part": {
+            "geom_id": 57,
+            "geom_name": "ref_foot_cap_left",
+            "geom_label": "ref_foot_cap_left",
+            "mesh_name": "ref_foot_cap_left",
+            "body_id": 6,
+            "body_name": "ankle_left",
+            "world_aabb_m": [
+              [
+                -0.051839762249453726,
+                0.0246393449716587,
+                0.06813296835833718
+              ],
+              [
+                0.00816023731385103,
+                0.07254984778215995,
+                0.08230023797226127
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 5692.139399576688
+          },
+          "hardware": {
+            "geom_id": 51,
+            "geom_name": null,
+            "geom_label": "unnamed_geom_51",
+            "mesh_name": "seeed_bearing__configuration_default",
+            "body_id": 6,
+            "body_name": "ankle_left",
+            "world_aabb_m": [
+              [
+                -0.03632359204135448,
+                0.0314553928615366,
+                0.07469373196825084
+              ],
+              [
+                -0.021323592376630573,
+                0.03483145696438124,
+                0.08975143637550796
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 189.4761018456236
+          },
+          "intersection_mm3": 44.250747881172295
+        },
+        {
+          "part": {
+            "geom_id": 449,
+            "geom_name": "ref_foot_cap_right",
+            "geom_label": "ref_foot_cap_right",
+            "mesh_name": "ref_foot_cap_right",
+            "body_id": 16,
+            "body_name": "ankle_right",
+            "world_aabb_m": [
+              [
+                -0.051839762337388386,
+                -0.07254984767182042,
+                0.0681329684856942
+              ],
+              [
+                0.008160235909632729,
+                -0.02463934453774753,
+                0.08230023814177648
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 5692.138949125662
+          },
+          "hardware": {
+            "geom_id": 444,
+            "geom_name": null,
+            "geom_label": "unnamed_geom_444",
+            "mesh_name": "seeed_bearing__configuration_default",
+            "body_id": 16,
+            "body_name": "ankle_right",
+            "world_aabb_m": [
+              [
+                -0.03632359204135447,
+                -0.03483145687987954,
+                0.07469373197046444
+              ],
+              [
+                -0.021323592376630566,
+                -0.0314553927770349,
+                0.08975143637772157
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 189.47610184562336
+          },
+          "intersection_mm3": 44.21833158864678
+        }
+      ],
+      "unknown_pairs": 0,
+      "static_clearance_passed": true
+    },
+    {
+      "ratio": 0.8,
+      "joint_targets_rad": {
+        "left_hip_yaw": 0.0,
+        "left_hip_roll": -0.017460000514984128,
+        "left_hip_pitch": 1.16442000246048,
+        "left_knee": 1.2550199999883773,
+        "left_ankle": 0.09060000181198119,
+        "neck_pitch": 0.8698199987411499,
+        "head_pitch": 0.8698199987411499,
+        "head_yaw": 0.0,
+        "head_roll": 0.0,
+        "right_hip_yaw": 0.0,
+        "right_hip_roll": 0.017460000514984128,
+        "right_hip_pitch": -1.16442000246048,
+        "right_knee": -1.2550199999883773,
+        "right_ankle": -0.09060000181198119
+      },
+      "new_intersections": [],
+      "ignored_baseline_bearing_intersections": [
+        {
+          "part": {
+            "geom_id": 11,
+            "geom_name": "ref_torso_shell",
+            "geom_label": "ref_torso_shell",
+            "mesh_name": "ref_torso_shell",
+            "body_id": 1,
+            "body_name": "trunk_base",
+            "world_aabb_m": [
+              [
+                -0.051500001245751346,
+                -0.03800000014457349,
+                0.11949999938593811
+              ],
+              [
+                0.03950000321589279,
+                0.037999999618092736,
+                0.16850001066963427
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 24429.876446706356
+          },
+          "hardware": {
+            "geom_id": 29,
+            "geom_name": null,
+            "geom_label": "unnamed_geom_29",
+            "mesh_name": "bearing_roll",
+            "body_id": 2,
+            "body_name": "yaw2roll",
+            "world_aabb_m": [
+              [
+                0.015500000063158267,
+                0.005999999666449244,
+                0.0830000001348171
+              ],
+              [
+                0.018499999565366354,
+                0.028999998779830186,
+                0.12299999924074749
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 625.2823563795487
+          },
+          "intersection_mm3": 11.312818937837404
+        },
+        {
+          "part": {
+            "geom_id": 11,
+            "geom_name": "ref_torso_shell",
+            "geom_label": "ref_torso_shell",
+            "mesh_name": "ref_torso_shell",
+            "body_id": 1,
+            "body_name": "trunk_base",
+            "world_aabb_m": [
+              [
+                -0.051500001245751346,
+                -0.03800000014457349,
+                0.11949999938593811
+              ],
+              [
+                0.03950000321589279,
+                0.037999999618092736,
+                0.16850001066963427
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 24429.876446706356
+          },
+          "hardware": {
+            "geom_id": 420,
+            "geom_name": null,
+            "geom_label": "unnamed_geom_420",
+            "mesh_name": "bearing_roll",
+            "body_id": 12,
+            "body_name": "bearing_roll",
+            "world_aabb_m": [
+              [
+                0.015500000063158267,
+                -0.02900000033355076,
+                0.0830000001348171
+              ],
+              [
+                0.018499999565366354,
+                -0.0060000012201698195,
+                0.12299999924074749
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 625.2823563795487
+          },
+          "intersection_mm3": 11.312819390962055
+        },
+        {
+          "part": {
+            "geom_id": 57,
+            "geom_name": "ref_foot_cap_left",
+            "geom_label": "ref_foot_cap_left",
+            "mesh_name": "ref_foot_cap_left",
+            "body_id": 6,
+            "body_name": "ankle_left",
+            "world_aabb_m": [
+              [
+                -0.04956656926146469,
+                0.02510842220547252,
+                0.07539419859138967
+              ],
+              [
+                0.01043343030184007,
+                0.07299152212800325,
+                0.08986711923453664
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 5692.13939957669
+          },
+          "hardware": {
+            "geom_id": 51,
+            "geom_name": null,
+            "geom_label": "unnamed_geom_51",
+            "mesh_name": "seeed_bearing__configuration_default",
+            "body_id": 6,
+            "body_name": "ankle_left",
+            "world_aabb_m": [
+              [
+                -0.034050399079532064,
+                0.03186370030643574,
+                0.08203770956022834
+              ],
+              [
+                -0.019050399414808166,
+                0.035114654295487754,
+                0.09707732477012682
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 189.47610184562353
+          },
+          "intersection_mm3": 44.250749986224974
+        },
+        {
+          "part": {
+            "geom_id": 449,
+            "geom_name": "ref_foot_cap_right",
+            "geom_label": "ref_foot_cap_right",
+            "mesh_name": "ref_foot_cap_right",
+            "body_id": 16,
+            "body_name": "ankle_right",
+            "world_aabb_m": [
+              [
+                -0.04956656934939936,
+                -0.07299152201676036,
+                0.07539419871495383
+              ],
+              [
+                0.01043342889762175,
+                -0.025108421770466054,
+                0.08986711940547851
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 5692.138949125658
+          },
+          "hardware": {
+            "geom_id": 444,
+            "geom_name": null,
+            "geom_label": "unnamed_geom_444",
+            "mesh_name": "seeed_bearing__configuration_default",
+            "body_id": 16,
+            "body_name": "ankle_right",
+            "world_aabb_m": [
+              [
+                -0.03405039907953207,
+                -0.03511465421096993,
+                0.08203770956170416
+              ],
+              [
+                -0.01905039941480817,
+                -0.03186370022191791,
+                0.09707732477160265
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 189.47610184562353
+          },
+          "intersection_mm3": 44.218333690891896
+        }
+      ],
+      "unknown_pairs": 0,
+      "static_clearance_passed": true
+    },
+    {
+      "ratio": 0.9,
+      "joint_targets_rad": {
+        "left_hip_yaw": 0.0,
+        "left_hip_roll": -0.008730000257492057,
+        "left_hip_pitch": 1.3672100012302402,
+        "left_knee": 1.4125099999941886,
+        "left_ankle": 0.04530000090599057,
+        "neck_pitch": 0.934909999370575,
+        "head_pitch": 0.934909999370575,
+        "head_yaw": 0.0,
+        "head_roll": 0.0,
+        "right_hip_yaw": 0.0,
+        "right_hip_roll": 0.008730000257492057,
+        "right_hip_pitch": -1.3672100012302402,
+        "right_knee": -1.4125099999941886,
+        "right_ankle": -0.04530000090599057
+      },
+      "new_intersections": [
+        {
+          "part": {
+            "geom_id": 11,
+            "geom_name": "ref_torso_shell",
+            "geom_label": "ref_torso_shell",
+            "mesh_name": "ref_torso_shell",
+            "body_id": 1,
+            "body_name": "trunk_base",
+            "world_aabb_m": [
+              [
+                -0.051500001245751346,
+                -0.03800000014457349,
+                0.11949999938593811
+              ],
+              [
+                0.03950000321589279,
+                0.037999999618092736,
+                0.16850001066963427
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 24429.876446706356
+          },
+          "hardware": {
+            "geom_id": 66,
+            "geom_name": null,
+            "geom_label": "unnamed_geom_66",
+            "mesh_name": "xl330",
+            "body_id": 7,
+            "body_name": "neck",
+            "world_aabb_m": [
+              [
+                -0.027809373124459125,
+                -0.014500000046224376,
+                0.1645202604027654
+              ],
+              [
+                0.011422994459132502,
+                0.014500000040072375,
+                0.20080346089419426
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 15676.03806085801
+          },
+          "intersection_mm3": 15.383936231941291
+        },
+        {
+          "part": {
+            "geom_id": 55,
+            "geom_name": "ref_sole_rim_left",
+            "geom_label": "ref_sole_rim_left",
+            "mesh_name": "ref_sole_rim_left",
+            "body_id": 6,
+            "body_name": "ankle_left",
+            "world_aabb_m": [
+              [
+                -0.048893389949854836,
+                0.022452608415777422,
+                0.07956864732605737
+              ],
+              [
+                0.01710661341780774,
+                0.07628615447305609,
+                0.08770819466214878
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 1923.316544160443
+          },
+          "hardware": {
+            "geom_id": 27,
+            "geom_name": null,
+            "geom_label": "unnamed_geom_27",
+            "mesh_name": "xl330",
+            "body_id": 2,
+            "body_name": "yaw2roll",
+            "world_aabb_m": [
+              [
+                -0.008500000046224383,
+                0.007500000223517409,
+                0.08300000025617627
+              ],
+              [
+                0.02050000004007237,
+                0.027499999776482594,
+                0.11699999980040471
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 15676.038060858014
+          },
+          "intersection_mm3": 11.840564015580263
+        },
+        {
+          "part": {
+            "geom_id": 57,
+            "geom_name": "ref_foot_cap_left",
+            "geom_label": "ref_foot_cap_left",
+            "mesh_name": "ref_foot_cap_left",
+            "body_id": 6,
+            "body_name": "ankle_left",
+            "world_aabb_m": [
+              [
+                -0.04589338902106291,
+                0.025443357228214475,
+                0.08175548062599687
+              ],
+              [
+                0.01410661054224189,
+                0.07329540497583033,
+                0.09653294928205802
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 5692.139399576702
+          },
+          "hardware": {
+            "geom_id": 27,
+            "geom_name": null,
+            "geom_label": "unnamed_geom_27",
+            "mesh_name": "xl330",
+            "body_id": 2,
+            "body_name": "yaw2roll",
+            "world_aabb_m": [
+              [
+                -0.008500000046224383,
+                0.007500000223517409,
+                0.08300000025617627
+              ],
+              [
+                0.02050000004007237,
+                0.027499999776482594,
+                0.11699999980040471
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 15676.038060858014
+          },
+          "intersection_mm3": 1.5400751117709814
+        },
+        {
+          "part": {
+            "geom_id": 57,
+            "geom_name": "ref_foot_cap_left",
+            "geom_label": "ref_foot_cap_left",
+            "mesh_name": "ref_foot_cap_left",
+            "body_id": 6,
+            "body_name": "ankle_left",
+            "world_aabb_m": [
+              [
+                -0.04589338902106291,
+                0.025443357228214475,
+                0.08175548062599687
+              ],
+              [
+                0.01410661054224189,
+                0.07329540497583033,
+                0.09653294928205802
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 5692.139399576702
+          },
+          "hardware": {
+            "geom_id": 37,
+            "geom_name": null,
+            "geom_label": "unnamed_geom_37",
+            "mesh_name": "xl330",
+            "body_id": 4,
+            "body_name": "upper_leg_left",
+            "world_aabb_m": [
+              [
+                -0.010746958212294013,
+                0.040429314221229404,
+                0.09574703445974123
+              ],
+              [
+                0.015714214971693053,
+                0.06956782767700742,
+                0.13328788075414047
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 15676.038060858014
+          },
+          "intersection_mm3": 1.3021908247313736
+        },
+        {
+          "part": {
+            "geom_id": 447,
+            "geom_name": "ref_sole_rim_right",
+            "geom_label": "ref_sole_rim_right",
+            "mesh_name": "ref_sole_rim_right",
+            "body_id": 16,
+            "body_name": "ankle_right",
+            "world_aabb_m": [
+              [
+                -0.04889338991321496,
+                -0.07628615447305667,
+                0.0795686473262913
+              ],
+              [
+                0.017106613454447632,
+                -0.022452608415778,
+                0.08770819466191482
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 1923.3165441603799
+          },
+          "hardware": {
+            "geom_id": 419,
+            "geom_name": null,
+            "geom_label": "unnamed_geom_419",
+            "mesh_name": "xl330",
+            "body_id": 12,
+            "body_name": "bearing_roll",
+            "world_aabb_m": [
+              [
+                -0.008500000046224383,
+                -0.027499999776482594,
+                0.08300000025617627
+              ],
+              [
+                0.02050000004007237,
+                -0.007500000223517409,
+                0.11699999980040471
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 15676.038060858014
+          },
+          "intersection_mm3": 11.840581622301915
+        },
+        {
+          "part": {
+            "geom_id": 449,
+            "geom_name": "ref_foot_cap_right",
+            "geom_label": "ref_foot_cap_right",
+            "mesh_name": "ref_foot_cap_right",
+            "body_id": 16,
+            "body_name": "ankle_right",
+            "world_aabb_m": [
+              [
+                -0.04589338910899757,
+                -0.07329540486369258,
+                0.08175548074575877
+              ],
+              [
+                0.014106609138023573,
+                -0.02544335679214588,
+                0.09653294945441351
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 5692.138949125667
+          },
+          "hardware": {
+            "geom_id": 419,
+            "geom_name": null,
+            "geom_label": "unnamed_geom_419",
+            "mesh_name": "xl330",
+            "body_id": 12,
+            "body_name": "bearing_roll",
+            "world_aabb_m": [
+              [
+                -0.008500000046224383,
+                -0.027499999776482594,
+                0.08300000025617627
+              ],
+              [
+                0.02050000004007237,
+                -0.007500000223517409,
+                0.11699999980040471
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 15676.038060858014
+          },
+          "intersection_mm3": 1.5400756911289524
+        },
+        {
+          "part": {
+            "geom_id": 449,
+            "geom_name": "ref_foot_cap_right",
+            "geom_label": "ref_foot_cap_right",
+            "mesh_name": "ref_foot_cap_right",
+            "body_id": 16,
+            "body_name": "ankle_right",
+            "world_aabb_m": [
+              [
+                -0.04589338910899757,
+                -0.07329540486369258,
+                0.08175548074575877
+              ],
+              [
+                0.014106609138023573,
+                -0.02544335679214588,
+                0.09653294945441351
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 5692.138949125667
+          },
+          "hardware": {
+            "geom_id": 429,
+            "geom_name": null,
+            "geom_label": "unnamed_geom_429",
+            "mesh_name": "xl330",
+            "body_id": 14,
+            "body_name": "upper_leg_right",
+            "world_aabb_m": [
+              [
+                -0.010746958212294013,
+                -0.06956782767700742,
+                0.09574703445974123
+              ],
+              [
+                0.015714214971693053,
+                -0.040429314221229404,
+                0.13328788075414047
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 15676.038060858014
+          },
+          "intersection_mm3": 1.3021974319181135
+        }
+      ],
+      "ignored_baseline_bearing_intersections": [
+        {
+          "part": {
+            "geom_id": 11,
+            "geom_name": "ref_torso_shell",
+            "geom_label": "ref_torso_shell",
+            "mesh_name": "ref_torso_shell",
+            "body_id": 1,
+            "body_name": "trunk_base",
+            "world_aabb_m": [
+              [
+                -0.051500001245751346,
+                -0.03800000014457349,
+                0.11949999938593811
+              ],
+              [
+                0.03950000321589279,
+                0.037999999618092736,
+                0.16850001066963427
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 24429.876446706356
+          },
+          "hardware": {
+            "geom_id": 29,
+            "geom_name": null,
+            "geom_label": "unnamed_geom_29",
+            "mesh_name": "bearing_roll",
+            "body_id": 2,
+            "body_name": "yaw2roll",
+            "world_aabb_m": [
+              [
+                0.015500000063158267,
+                0.005999999666449244,
+                0.0830000001348171
+              ],
+              [
+                0.018499999565366354,
+                0.028999998779830186,
+                0.12299999924074749
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 625.2823563795487
+          },
+          "intersection_mm3": 11.312818937837404
+        },
+        {
+          "part": {
+            "geom_id": 11,
+            "geom_name": "ref_torso_shell",
+            "geom_label": "ref_torso_shell",
+            "mesh_name": "ref_torso_shell",
+            "body_id": 1,
+            "body_name": "trunk_base",
+            "world_aabb_m": [
+              [
+                -0.051500001245751346,
+                -0.03800000014457349,
+                0.11949999938593811
+              ],
+              [
+                0.03950000321589279,
+                0.037999999618092736,
+                0.16850001066963427
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 24429.876446706356
+          },
+          "hardware": {
+            "geom_id": 420,
+            "geom_name": null,
+            "geom_label": "unnamed_geom_420",
+            "mesh_name": "bearing_roll",
+            "body_id": 12,
+            "body_name": "bearing_roll",
+            "world_aabb_m": [
+              [
+                0.015500000063158267,
+                -0.02900000033355076,
+                0.0830000001348171
+              ],
+              [
+                0.018499999565366354,
+                -0.0060000012201698195,
+                0.12299999924074749
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 625.2823563795487
+          },
+          "intersection_mm3": 11.312819390962055
+        },
+        {
+          "part": {
+            "geom_id": 57,
+            "geom_name": "ref_foot_cap_left",
+            "geom_label": "ref_foot_cap_left",
+            "mesh_name": "ref_foot_cap_left",
+            "body_id": 6,
+            "body_name": "ankle_left",
+            "world_aabb_m": [
+              [
+                -0.04589338902106291,
+                0.025443357228214475,
+                0.08175548062599687
+              ],
+              [
+                0.01410661054224189,
+                0.07329540497583033,
+                0.09653294928205802
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 5692.139399576702
+          },
+          "hardware": {
+            "geom_id": 51,
+            "geom_name": null,
+            "geom_label": "unnamed_geom_51",
+            "mesh_name": "seeed_bearing__configuration_default",
+            "body_id": 6,
+            "body_name": "ankle_left",
+            "world_aabb_m": [
+              [
+                -0.0303772188652969,
+                0.03213735070442918,
+                0.08848123263570468
+              ],
+              [
+                -0.015377219200572995,
+                0.03526294681661626,
+                0.10350161244276657
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 189.47610184562384
+          },
+          "intersection_mm3": 44.25075256327167
+        },
+        {
+          "part": {
+            "geom_id": 449,
+            "geom_name": "ref_foot_cap_right",
+            "geom_label": "ref_foot_cap_right",
+            "mesh_name": "ref_foot_cap_right",
+            "body_id": 16,
+            "body_name": "ankle_right",
+            "world_aabb_m": [
+              [
+                -0.04589338910899757,
+                -0.07329540486369258,
+                0.08175548074575877
+              ],
+              [
+                0.014106609138023573,
+                -0.02544335679214588,
+                0.09653294945441351
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 5692.138949125667
+          },
+          "hardware": {
+            "geom_id": 444,
+            "geom_name": null,
+            "geom_label": "unnamed_geom_444",
+            "mesh_name": "seeed_bearing__configuration_default",
+            "body_id": 16,
+            "body_name": "ankle_right",
+            "world_aabb_m": [
+              [
+                -0.030377218865296894,
+                -0.03526294673208876,
+                0.0884812326364426
+              ],
+              [
+                -0.015377219200572988,
+                -0.032137350619901674,
+                0.10350161244350449
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 189.47610184562367
+          },
+          "intersection_mm3": 44.21832369440342
+        }
+      ],
+      "unknown_pairs": 0,
+      "static_clearance_passed": false
+    },
+    {
+      "ratio": 1.0,
+      "joint_targets_rad": {
+        "left_hip_yaw": 0.0,
+        "left_hip_roll": 0.0,
+        "left_hip_pitch": 1.5700000000000003,
+        "left_knee": 1.57,
+        "left_ankle": 0.0,
+        "neck_pitch": 1.0,
+        "head_pitch": 1.0,
+        "head_yaw": 0.0,
+        "head_roll": 0.0,
+        "right_hip_yaw": 0.0,
+        "right_hip_roll": 0.0,
+        "right_hip_pitch": -1.5700000000000003,
+        "right_knee": -1.57,
+        "right_ankle": 0.0
+      },
+      "new_intersections": [
+        {
+          "part": {
+            "geom_id": 11,
+            "geom_name": "ref_torso_shell",
+            "geom_label": "ref_torso_shell",
+            "mesh_name": "ref_torso_shell",
+            "body_id": 1,
+            "body_name": "trunk_base",
+            "world_aabb_m": [
+              [
+                -0.051500001245751346,
+                -0.03800000014457349,
+                0.11949999938593811
+              ],
+              [
+                0.03950000321589279,
+                0.037999999618092736,
+                0.16850001066963427
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 24429.876446706356
+          },
+          "hardware": {
+            "geom_id": 66,
+            "geom_name": null,
+            "geom_label": "unnamed_geom_66",
+            "mesh_name": "xl330",
+            "body_id": 7,
+            "body_name": "neck",
+            "world_aabb_m": [
+              [
+                -0.029470546366030605,
+                -0.01450000004622438,
+                0.1627844992780546
+              ],
+              [
+                0.009945512609748186,
+                0.014500000040072372,
+                0.19798419675130804
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 15676.038060858014
+          },
+          "intersection_mm3": 119.11658499382284
+        },
+        {
+          "part": {
+            "geom_id": 53,
+            "geom_name": "ref_sole_left",
+            "geom_label": "ref_sole_left",
+            "mesh_name": "ref_sole_left",
+            "body_id": 6,
+            "body_name": "ankle_left",
+            "world_aabb_m": [
+              [
+                -0.044044654581478486,
+                0.022853531429717775,
+                0.07459116997121826
+              ],
+              [
+                0.021955348786184097,
+                0.0773888698067575,
+                0.09165980952730217
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 11147.693279363735
+          },
+          "hardware": {
+            "geom_id": 27,
+            "geom_name": null,
+            "geom_label": "unnamed_geom_27",
+            "mesh_name": "xl330",
+            "body_id": 2,
+            "body_name": "yaw2roll",
+            "world_aabb_m": [
+              [
+                -0.008500000046224383,
+                0.007500000223517409,
+                0.08300000025617627
+              ],
+              [
+                0.02050000004007237,
+                0.027499999776482594,
+                0.11699999980040471
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 15676.038060858014
+          },
+          "intersection_mm3": 67.7005835378652
+        },
+        {
+          "part": {
+            "geom_id": 55,
+            "geom_name": "ref_sole_rim_left",
+            "geom_label": "ref_sole_rim_left",
+            "mesh_name": "ref_sole_rim_left",
+            "body_id": 6,
+            "body_name": "ankle_left",
+            "world_aabb_m": [
+              [
+                -0.044044654021964294,
+                0.02267922124779558,
+                0.08474529966613913
+              ],
+              [
+                0.021955349345698302,
+                0.07647373077359612,
+                0.09334235890474638
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 1923.3165441604442
+          },
+          "hardware": {
+            "geom_id": 27,
+            "geom_name": null,
+            "geom_label": "unnamed_geom_27",
+            "mesh_name": "xl330",
+            "body_id": 2,
+            "body_name": "yaw2roll",
+            "world_aabb_m": [
+              [
+                -0.008500000046224383,
+                0.007500000223517409,
+                0.08300000025617627
+              ],
+              [
+                0.02050000004007237,
+                0.027499999776482594,
+                0.11699999980040471
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 15676.038060858014
+          },
+          "intersection_mm3": 95.92608161484269
+        },
+        {
+          "part": {
+            "geom_id": 57,
+            "geom_name": "ref_foot_cap_left",
+            "geom_label": "ref_foot_cap_left",
+            "mesh_name": "ref_foot_cap_left",
+            "body_id": 6,
+            "body_name": "ankle_left",
+            "world_aabb_m": [
+              [
+                -0.04104465309317236,
+                0.02566780134294486,
+                0.08695208908721887
+              ],
+              [
+                0.018955346470132445,
+                0.07348514999526286,
+                0.10203297952954193
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 5692.139399576702
+          },
+          "hardware": {
+            "geom_id": 27,
+            "geom_name": null,
+            "geom_label": "unnamed_geom_27",
+            "mesh_name": "xl330",
+            "body_id": 2,
+            "body_name": "yaw2roll",
+            "world_aabb_m": [
+              [
+                -0.008500000046224383,
+                0.007500000223517409,
+                0.08300000025617627
+              ],
+              [
+                0.02050000004007237,
+                0.027499999776482594,
+                0.11699999980040471
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 15676.038060858014
+          },
+          "intersection_mm3": 24.94379268062944
+        },
+        {
+          "part": {
+            "geom_id": 57,
+            "geom_name": "ref_foot_cap_left",
+            "geom_label": "ref_foot_cap_left",
+            "mesh_name": "ref_foot_cap_left",
+            "body_id": 6,
+            "body_name": "ankle_left",
+            "world_aabb_m": [
+              [
+                -0.04104465309317236,
+                0.02566780134294486,
+                0.08695208908721887
+              ],
+              [
+                0.018955346470132445,
+                0.07348514999526286,
+                0.10203297952954193
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 5692.139399576702
+          },
+          "hardware": {
+            "geom_id": 30,
+            "geom_name": null,
+            "geom_label": "unnamed_geom_30",
+            "mesh_name": "seeed_bearing__configuration__22x16x4",
+            "body_id": 3,
+            "body_name": "hip_l",
+            "world_aabb_m": [
+              [
+                -0.006999999569175734,
+                0.03850000011519936,
+                0.09650000027646878
+              ],
+              [
+                0.015000000311615025,
+                0.04250000030518918,
+                0.11850000015725955
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 492.9757086167351
+          },
+          "intersection_mm3": 87.21756594196144
+        },
+        {
+          "part": {
+            "geom_id": 57,
+            "geom_name": "ref_foot_cap_left",
+            "geom_label": "ref_foot_cap_left",
+            "mesh_name": "ref_foot_cap_left",
+            "body_id": 6,
+            "body_name": "ankle_left",
+            "world_aabb_m": [
+              [
+                -0.04104465309317236,
+                0.02566780134294486,
+                0.08695208908721887
+              ],
+              [
+                0.018955346470132445,
+                0.07348514999526286,
+                0.10203297952954193
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 5692.139399576702
+          },
+          "hardware": {
+            "geom_id": 37,
+            "geom_name": null,
+            "geom_label": "unnamed_geom_37",
+            "mesh_name": "xl330",
+            "body_id": 4,
+            "body_name": "upper_leg_left",
+            "world_aabb_m": [
+              [
+                -0.006019506610009961,
+                0.040499999959927625,
+                0.09799203994481347
+              ],
+              [
+                0.014007561709394035,
+                0.06950000004622438,
+                0.1320079552425831
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 15676.038060858014
+          },
+          "intersection_mm3": 885.8909727326164
+        },
+        {
+          "part": {
+            "geom_id": 445,
+            "geom_name": "ref_sole_right",
+            "geom_label": "ref_sole_right",
+            "mesh_name": "ref_sole_right",
+            "body_id": 16,
+            "body_name": "ankle_right",
+            "world_aabb_m": [
+              [
+                -0.044044654446614206,
+                -0.07738886983615358,
+                0.07459116999671031
+              ],
+              [
+                0.0219553489210484,
+                -0.022853531439000513,
+                0.0916598095506056
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 11147.693307064706
+          },
+          "hardware": {
+            "geom_id": 419,
+            "geom_name": null,
+            "geom_label": "unnamed_geom_419",
+            "mesh_name": "xl330",
+            "body_id": 12,
+            "body_name": "bearing_roll",
+            "world_aabb_m": [
+              [
+                -0.008500000046224383,
+                -0.027499999776482594,
+                0.08300000025617627
+              ],
+              [
+                0.02050000004007237,
+                -0.007500000223517409,
+                0.11699999980040471
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 15676.038060858014
+          },
+          "intersection_mm3": 67.70057415714906
+        },
+        {
+          "part": {
+            "geom_id": 447,
+            "geom_name": "ref_sole_rim_right",
+            "geom_label": "ref_sole_rim_right",
+            "mesh_name": "ref_sole_rim_right",
+            "body_id": 16,
+            "body_name": "ankle_right",
+            "world_aabb_m": [
+              [
+                -0.04404465398532441,
+                -0.07647373077359673,
+                0.08474529966637276
+              ],
+              [
+                0.021955349382338184,
+                -0.022679221247796196,
+                0.09334235890451277
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 1923.3165441603787
+          },
+          "hardware": {
+            "geom_id": 419,
+            "geom_name": null,
+            "geom_label": "unnamed_geom_419",
+            "mesh_name": "xl330",
+            "body_id": 12,
+            "body_name": "bearing_roll",
+            "world_aabb_m": [
+              [
+                -0.008500000046224383,
+                -0.027499999776482594,
+                0.08300000025617627
+              ],
+              [
+                0.02050000004007237,
+                -0.007500000223517409,
+                0.11699999980040471
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 15676.038060858014
+          },
+          "intersection_mm3": 95.9260951398324
+        },
+        {
+          "part": {
+            "geom_id": 449,
+            "geom_name": "ref_foot_cap_right",
+            "geom_label": "ref_foot_cap_right",
+            "mesh_name": "ref_foot_cap_right",
+            "body_id": 16,
+            "body_name": "ankle_right",
+            "world_aabb_m": [
+              [
+                -0.04104465318110701,
+                -0.07348514988223881,
+                0.08695208920316937
+              ],
+              [
+                0.018955345065914113,
+                -0.025667800905847405,
+                0.10203297970329793
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 5692.138949125665
+          },
+          "hardware": {
+            "geom_id": 419,
+            "geom_name": null,
+            "geom_label": "unnamed_geom_419",
+            "mesh_name": "xl330",
+            "body_id": 12,
+            "body_name": "bearing_roll",
+            "world_aabb_m": [
+              [
+                -0.008500000046224383,
+                -0.027499999776482594,
+                0.08300000025617627
+              ],
+              [
+                0.02050000004007237,
+                -0.007500000223517409,
+                0.11699999980040471
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 15676.038060858014
+          },
+          "intersection_mm3": 24.943776811117605
+        },
+        {
+          "part": {
+            "geom_id": 449,
+            "geom_name": "ref_foot_cap_right",
+            "geom_label": "ref_foot_cap_right",
+            "mesh_name": "ref_foot_cap_right",
+            "body_id": 16,
+            "body_name": "ankle_right",
+            "world_aabb_m": [
+              [
+                -0.04104465318110701,
+                -0.07348514988223881,
+                0.08695208920316937
+              ],
+              [
+                0.018955345065914113,
+                -0.025667800905847405,
+                0.10203297970329793
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 5692.138949125665
+          },
+          "hardware": {
+            "geom_id": 424,
+            "geom_name": null,
+            "geom_label": "unnamed_geom_424",
+            "mesh_name": "seeed_bearing__configuration__22x16x4",
+            "body_id": 13,
+            "body_name": "hip_l_2",
+            "world_aabb_m": [
+              [
+                -0.006999999569175734,
+                -0.042499999884800625,
+                0.09650000027646878
+              ],
+              [
+                0.015000000311615025,
+                -0.038499999694810806,
+                0.11850000015725955
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 492.9757086167351
+          },
+          "intersection_mm3": 87.21979787510907
+        },
+        {
+          "part": {
+            "geom_id": 449,
+            "geom_name": "ref_foot_cap_right",
+            "geom_label": "ref_foot_cap_right",
+            "mesh_name": "ref_foot_cap_right",
+            "body_id": 16,
+            "body_name": "ankle_right",
+            "world_aabb_m": [
+              [
+                -0.04104465318110701,
+                -0.07348514988223881,
+                0.08695208920316937
+              ],
+              [
+                0.018955345065914113,
+                -0.025667800905847405,
+                0.10203297970329793
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 5692.138949125665
+          },
+          "hardware": {
+            "geom_id": 429,
+            "geom_name": null,
+            "geom_label": "unnamed_geom_429",
+            "mesh_name": "xl330",
+            "body_id": 14,
+            "body_name": "upper_leg_right",
+            "world_aabb_m": [
+              [
+                -0.006019506610009964,
+                -0.06950000004622438,
+                0.09799203994481347
+              ],
+              [
+                0.014007561709394038,
+                -0.040499999959927625,
+                0.1320079552425831
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 15676.03806085801
+          },
+          "intersection_mm3": 885.8912895418173
+        }
+      ],
+      "ignored_baseline_bearing_intersections": [
+        {
+          "part": {
+            "geom_id": 11,
+            "geom_name": "ref_torso_shell",
+            "geom_label": "ref_torso_shell",
+            "mesh_name": "ref_torso_shell",
+            "body_id": 1,
+            "body_name": "trunk_base",
+            "world_aabb_m": [
+              [
+                -0.051500001245751346,
+                -0.03800000014457349,
+                0.11949999938593811
+              ],
+              [
+                0.03950000321589279,
+                0.037999999618092736,
+                0.16850001066963427
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 24429.876446706356
+          },
+          "hardware": {
+            "geom_id": 29,
+            "geom_name": null,
+            "geom_label": "unnamed_geom_29",
+            "mesh_name": "bearing_roll",
+            "body_id": 2,
+            "body_name": "yaw2roll",
+            "world_aabb_m": [
+              [
+                0.015500000063158267,
+                0.005999999666449244,
+                0.0830000001348171
+              ],
+              [
+                0.018499999565366354,
+                0.028999998779830186,
+                0.12299999924074749
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 625.2823563795487
+          },
+          "intersection_mm3": 11.312818937837404
+        },
+        {
+          "part": {
+            "geom_id": 11,
+            "geom_name": "ref_torso_shell",
+            "geom_label": "ref_torso_shell",
+            "mesh_name": "ref_torso_shell",
+            "body_id": 1,
+            "body_name": "trunk_base",
+            "world_aabb_m": [
+              [
+                -0.051500001245751346,
+                -0.03800000014457349,
+                0.11949999938593811
+              ],
+              [
+                0.03950000321589279,
+                0.037999999618092736,
+                0.16850001066963427
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 24429.876446706356
+          },
+          "hardware": {
+            "geom_id": 420,
+            "geom_name": null,
+            "geom_label": "unnamed_geom_420",
+            "mesh_name": "bearing_roll",
+            "body_id": 12,
+            "body_name": "bearing_roll",
+            "world_aabb_m": [
+              [
+                0.015500000063158267,
+                -0.02900000033355076,
+                0.0830000001348171
+              ],
+              [
+                0.018499999565366354,
+                -0.0060000012201698195,
+                0.12299999924074749
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 625.2823563795487
+          },
+          "intersection_mm3": 11.312819390962055
+        },
+        {
+          "part": {
+            "geom_id": 57,
+            "geom_name": "ref_foot_cap_left",
+            "geom_label": "ref_foot_cap_left",
+            "mesh_name": "ref_foot_cap_left",
+            "body_id": 6,
+            "body_name": "ankle_left",
+            "world_aabb_m": [
+              [
+                -0.04104465309317236,
+                0.02566780134294486,
+                0.08695208908721887
+              ],
+              [
+                0.018955346470132445,
+                0.07348514999526286,
+                0.10203297952954193
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 5692.139399576702
+          },
+          "hardware": {
+            "geom_id": 51,
+            "geom_name": null,
+            "geom_label": "unnamed_geom_51",
+            "mesh_name": "seeed_bearing__configuration_default",
+            "body_id": 6,
+            "body_name": "ankle_left",
+            "world_aabb_m": [
+              [
+                -0.025528482963572973,
+                0.03230000002922683,
+                0.0937595695519534
+              ],
+              [
+                -0.010528483298849065,
+                0.03530000005530388,
+                0.1087595692166773
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 189.4761018456236
+          },
+          "intersection_mm3": 44.25071097851838
+        },
+        {
+          "part": {
+            "geom_id": 449,
+            "geom_name": "ref_foot_cap_right",
+            "geom_label": "ref_foot_cap_right",
+            "mesh_name": "ref_foot_cap_right",
+            "body_id": 16,
+            "body_name": "ankle_right",
+            "world_aabb_m": [
+              [
+                -0.04104465318110701,
+                -0.07348514988223881,
+                0.08695208920316937
+              ],
+              [
+                0.018955345065914113,
+                -0.025667800905847405,
+                0.10203297970329793
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 5692.138949125665
+          },
+          "hardware": {
+            "geom_id": 444,
+            "geom_name": null,
+            "geom_label": "unnamed_geom_444",
+            "mesh_name": "seeed_bearing__configuration_default",
+            "body_id": 16,
+            "body_name": "ankle_right",
+            "world_aabb_m": [
+              [
+                -0.02552848296357297,
+                -0.03529999997077318,
+                0.0937595695519534
+              ],
+              [
+                -0.010528483298849063,
+                -0.03229999994469614,
+                0.1087595692166773
+              ]
+            ],
+            "watertight": true,
+            "volume_mm3": 189.4761018456236
+          },
+          "intersection_mm3": 44.218282009699685
+        }
+      ],
+      "unknown_pairs": 0,
+      "static_clearance_passed": false
+    }
+  ]
+}

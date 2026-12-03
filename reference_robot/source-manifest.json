@@ -1,0 +1,260 @@
+[
+  {
+    "archive_entry": "Portfolio/robot-simulation/reference_robot/build_model.py",
+    "file": "build_model.py",
+    "source_sha256": "8bf1263be5bdfc9a821535fba6837502eca1651ac4a18d737c01543314145fba",
+    "published_sha256": "8bf1263be5bdfc9a821535fba6837502eca1651ac4a18d737c01543314145fba",
+    "bytes": 28809,
+    "changes": []
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/reference_robot/check_clearance.py",
+    "file": "check_clearance.py",
+    "source_sha256": "82047be5d60763785fb5912e86d3e43d9061a3c30d47bd256cd3952564d49516",
+    "published_sha256": "82047be5d60763785fb5912e86d3e43d9061a3c30d47bd256cd3952564d49516",
+    "bytes": 6581,
+    "changes": []
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/reference_robot/clearance_collision_proxies.json",
+    "file": "clearance_collision_proxies.json",
+    "source_sha256": "5fa42de5c11914f0a427df079e7fc44b95bcd847ca0f43338152ec72ceed90e6",
+    "published_sha256": "5fa42de5c11914f0a427df079e7fc44b95bcd847ca0f43338152ec72ceed90e6",
+    "bytes": 7095,
+    "changes": []
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/reference_robot/clearance_folded.json",
+    "file": "clearance_folded.json",
+    "source_sha256": "86aa3ba9e79553fc65c753ae6e0353db6c54844b72c1e1343428e32c7e732a2c",
+    "published_sha256": "86aa3ba9e79553fc65c753ae6e0353db6c54844b72c1e1343428e32c7e732a2c",
+    "bytes": 144215,
+    "changes": []
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/reference_robot/clearance_reset.json",
+    "file": "clearance_reset.json",
+    "source_sha256": "32bebd49efebc6a0ba4ba45d1264a8cd6c1eb1934415934cbc4f3ddc70fe707e",
+    "published_sha256": "32bebd49efebc6a0ba4ba45d1264a8cd6c1eb1934415934cbc4f3ddc70fe707e",
+    "bytes": 82661,
+    "changes": []
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/reference_robot/clearance_settled.json",
+    "file": "clearance_settled.json",
+    "source_sha256": "90e2650b670a9b6e8779792cf9a73cd4f2693a384acea4f18bc953ec3871b1e9",
+    "published_sha256": "90e2650b670a9b6e8779792cf9a73cd4f2693a384acea4f18bc953ec3871b1e9",
+    "bytes": 82912,
+    "changes": []
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/reference_robot/FINAL_clearance_fold_705g.json",
+    "file": "FINAL_clearance_fold_705g.json",
+    "source_sha256": "8ba190cc8fdbf23ee9a5818b2023988ec88816ffae7ce750a5de515362525ea7",
+    "published_sha256": "8ba190cc8fdbf23ee9a5818b2023988ec88816ffae7ce750a5de515362525ea7",
+    "bytes": 3309468,
+    "changes": []
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/reference_robot/final_clearance_fold_path.json",
+    "file": "final_clearance_fold_path.json",
+    "source_sha256": "9a386362f26341526ad922f2498ebce64a99f9bdaa19a7154283b8f2d6d547fd",
+    "published_sha256": "9a386362f26341526ad922f2498ebce64a99f9bdaa19a7154283b8f2d6d547fd",
+    "bytes": 2035919,
+    "changes": []
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/reference_robot/final_clearance_folded.json",
+    "file": "final_clearance_folded.json",
+    "source_sha256": "9d1999638b7a7617035466ce1e0bc27e7feb05b5b85507cd4ab6431b23485a13",
+    "published_sha256": "9d1999638b7a7617035466ce1e0bc27e7feb05b5b85507cd4ab6431b23485a13",
+    "bytes": 118113,
+    "changes": []
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/reference_robot/final_clearance_head_geometry.json",
+    "file": "final_clearance_head_geometry.json",
+    "source_sha256": "59cc176dff1e02a4dc5ec5de497e835a71e81b1d75d95af1ea7902c156c8e436",
+    "published_sha256": "59cc176dff1e02a4dc5ec5de497e835a71e81b1d75d95af1ea7902c156c8e436",
+    "bytes": 1639,
+    "changes": []
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/reference_robot/final_clearance_reset.json",
+    "file": "final_clearance_reset.json",
+    "source_sha256": "837866eccfb367fed36c76ed4f002ade00c110240f2da5167915850c70435b6c",
+    "published_sha256": "837866eccfb367fed36c76ed4f002ade00c110240f2da5167915850c70435b6c",
+    "bytes": 80339,
+    "changes": []
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/reference_robot/FINAL_clearance_roll_705g.json",
+    "file": "FINAL_clearance_roll_705g.json",
+    "source_sha256": "7d4b386690eb1da1c61b59f7955c2009772ca44d9976a07c5118a7f719d37b38",
+    "published_sha256": "7d4b386690eb1da1c61b59f7955c2009772ca44d9976a07c5118a7f719d37b38",
+    "bytes": 3390757,
+    "changes": []
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/reference_robot/final_clearance_roll_path.json",
+    "file": "final_clearance_roll_path.json",
+    "source_sha256": "8ea1cd81d53801788021d7a1431e43271a72b28515d2dd9a8f693a4b5bc634b9",
+    "published_sha256": "8ea1cd81d53801788021d7a1431e43271a72b28515d2dd9a8f693a4b5bc634b9",
+    "bytes": 3248563,
+    "changes": []
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/reference_robot/final_clearance_settled.json",
+    "file": "final_clearance_settled.json",
+    "source_sha256": "98bcd5c7814e03f4c04af3cfc10f1a512ba6eeb6fc03770e3a43d557066671fd",
+    "published_sha256": "98bcd5c7814e03f4c04af3cfc10f1a512ba6eeb6fc03770e3a43d557066671fd",
+    "bytes": 81937,
+    "changes": []
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/reference_robot/fold_clearance_margin.json",
+    "file": "fold_clearance_margin.json",
+    "source_sha256": "15aec4c4d6597fdd8bff07c2eb3f838edf6bb2b26d392fd49aceee1f84c610cc",
+    "published_sha256": "15aec4c4d6597fdd8bff07c2eb3f838edf6bb2b26d392fd49aceee1f84c610cc",
+    "bytes": 62400,
+    "changes": []
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/reference_robot/fold_clearance_margin_refinement.json",
+    "file": "fold_clearance_margin_refinement.json",
+    "source_sha256": "096911854cf719af797dcb183f106bad4e584dd78bfecde317cec0dad1dfb94d",
+    "published_sha256": "096911854cf719af797dcb183f106bad4e584dd78bfecde317cec0dad1dfb94d",
+    "bytes": 5573,
+    "changes": []
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/reference_robot/fold_clearance_refinement.json",
+    "file": "fold_clearance_refinement.json",
+    "source_sha256": "830931c2711dd50898ca76edc84ddc41315363566f3b5508923f87d740c52111",
+    "published_sha256": "830931c2711dd50898ca76edc84ddc41315363566f3b5508923f87d740c52111",
+    "bytes": 52816,
+    "changes": []
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/reference_robot/fold_clearance_sweep.json",
+    "file": "fold_clearance_sweep.json",
+    "source_sha256": "fb66f5b06dd792591762b0dd0e8ada9147e382d247bd1611956134da5b91f6da",
+    "published_sha256": "fb66f5b06dd792591762b0dd0e8ada9147e382d247bd1611956134da5b91f6da",
+    "bytes": 80451,
+    "changes": []
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/reference_robot/README.md",
+    "file": "README.md",
+    "source_sha256": "85f05c39c3f7110cfe9e2dd925fc51260655713f07876a09939c040242bb7d77",
+    "published_sha256": "85f05c39c3f7110cfe9e2dd925fc51260655713f07876a09939c040242bb7d77",
+    "bytes": 5318,
+    "changes": []
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/reference_robot/render_preview.py",
+    "file": "render_preview.py",
+    "source_sha256": "0d32cd88fd6ffddd4e0bb9d857daa2bc36f680c900995b545c0377c2e2811a87",
+    "published_sha256": "0d32cd88fd6ffddd4e0bb9d857daa2bc36f680c900995b545c0377c2e2811a87",
+    "bytes": 3627,
+    "changes": []
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/reference_robot/rolling_clearance_cutouts.json",
+    "file": "rolling_clearance_cutouts.json",
+    "source_sha256": "9f9b036ba85a728236a2c508e1621d1d0b852a3d4da5bfd60ac58c0abc81e295",
+    "published_sha256": "9f9b036ba85a728236a2c508e1621d1d0b852a3d4da5bfd60ac58c0abc81e295",
+    "bytes": 182179,
+    "changes": []
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/reference_robot/run.py",
+    "file": "run.py",
+    "source_sha256": "5e52a9a89ae3f6d66cab03e34d0614426533b251737fb2259cd127bd529aec35",
+    "published_sha256": "5e52a9a89ae3f6d66cab03e34d0614426533b251737fb2259cd127bd529aec35",
+    "bytes": 1029,
+    "changes": []
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/reference_robot/runtime.py",
+    "file": "runtime.py",
+    "source_sha256": "d7b51e4290cd0864a3ab4178b6fdbc75c5f5e55dce965870f4014973b17d3967",
+    "published_sha256": "d7b51e4290cd0864a3ab4178b6fdbc75c5f5e55dce965870f4014973b17d3967",
+    "bytes": 10712,
+    "changes": []
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/reference_robot/safe_fold_clearance_path.json",
+    "file": "safe_fold_clearance_path.json",
+    "source_sha256": "96ba08b0ceedfd314e12cd6044a63b22fd67c61e4345c8c58eda51da775a814a",
+    "published_sha256": "96ba08b0ceedfd314e12cd6044a63b22fd67c61e4345c8c58eda51da775a814a",
+    "bytes": 9370,
+    "changes": []
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/reference_robot/safe_fold_margin_path.json",
+    "file": "safe_fold_margin_path.json",
+    "source_sha256": "27699d408c8727251e7a4227f26bacb79945f934ff633d8c06f3a8f9d86e9bab",
+    "published_sha256": "27699d408c8727251e7a4227f26bacb79945f934ff633d8c06f3a8f9d86e9bab",
+    "bytes": 7587,
+    "changes": []
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/reference_robot/scan_fold_clearance.py",
+    "file": "scan_fold_clearance.py",
+    "source_sha256": "e25404fecd057c21220b314e0b76fad81650f518eb4acfd899d6d6d4f2de0148",
+    "published_sha256": "e25404fecd057c21220b314e0b76fad81650f518eb4acfd899d6d6d4f2de0148",
+    "bytes": 3067,
+    "changes": []
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/reference_robot/scan_fold_margin.py",
+    "file": "scan_fold_margin.py",
+    "source_sha256": "f6e94ce14d5be58bc90cf9bbae9acda7794026cfd9b9d5e806286abec1120815",
+    "published_sha256": "f6e94ce14d5be58bc90cf9bbae9acda7794026cfd9b9d5e806286abec1120815",
+    "bytes": 3608,
+    "changes": []
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/reference_robot/test_model.py",
+    "file": "test_model.py",
+    "source_sha256": "7d7976d031d282e43592356202187d579bbb790b1b3574657b660aef31006805",
+    "published_sha256": "7d7976d031d282e43592356202187d579bbb790b1b3574657b660aef31006805",
+    "bytes": 3708,
+    "changes": []
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/reference_robot/TEST_RESULTS.md",
+    "file": "TEST_RESULTS.md",
+    "source_sha256": "67b8f5eb59df3a069413fe324af150146a80b78e7b93293c42925fa66b879bf6",
+    "published_sha256": "70176b2a677774677ae354331187269ddd788918eea61ead2f7ea2a53cf0a1c6",
+    "bytes": 2601,
+    "changes": [
+      "Replaced private workstation prefix with relative path"
+    ]
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/reference_robot/test_runtime.py",
+    "file": "test_runtime.py",
+    "source_sha256": "205e6ec0290ac8a3ded119c5d2d0be22e3e2e607276d8a66ac34573e2b4cc999",
+    "published_sha256": "205e6ec0290ac8a3ded119c5d2d0be22e3e2e607276d8a66ac34573e2b4cc999",
+    "bytes": 8749,
+    "changes": []
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/reference_robot/verify_motion.py",
+    "file": "verify_motion.py",
+    "source_sha256": "a01c9548767ed5dccada964f2f17369ae25aae68adaf92dfe1f9704a3618856b",
+    "published_sha256": "a01c9548767ed5dccada964f2f17369ae25aae68adaf92dfe1f9704a3618856b",
+    "bytes": 15896,
+    "changes": []
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/reference_robot/viewer.py",
+    "file": "viewer.py",
+    "source_sha256": "242e6f838968c5b2db5a61ef4520342f1792ee0b565b5cb6234e1d1c2599e109",
+    "published_sha256": "242e6f838968c5b2db5a61ef4520342f1792ee0b565b5cb6234e1d1c2599e109",
+    "bytes": 6312,
+    "changes": []
+  }
+]
