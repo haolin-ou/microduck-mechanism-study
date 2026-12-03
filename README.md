@@ -56,3 +56,9 @@ python verify_editor_subset.py
 All **25 explicitly selected original tests passed**, with zero failures, errors or skips on 2026-12-03. They use temporary presets and synthetic MuJoCo geometry to check parameter rejection, preset round trips, accessory mass/inertia, collision-disabled mass preservation, STL scaling/units and shell coordinate/reference handling. The runner also verifies all 44 source hashes. Exact selected test names and package versions are in `editor-validation.json`.
 
 The other recovered tests are preserved but were not run: many require the absent `D:/Microduck` vendor CAD/runtime/policy setup, an original saved assembly or an interactive GUI. The tests above do not establish physical payload capacity, motor specifications, controller robustness or real hardware performance. Editor settings for total mass and servo mass are simulation inputs, not measured added-weight results. Full-robot dynamics, interface behavior and grasp control remain unverified in this release.
+
+## Historical editor screenshots
+
+![Accessory mass and collision settings](gallery/editor-parts-physics-layout.png)
+
+The [nine-image gallery](gallery/README.md) preserves original interface screenshots showing geometry, color, accessory mass, servo settings and a 20 g simulated holding state. All nine PNGs decoded successfully and their source/published SHA-256 values match. These are historical UI evidence, not new GUI or hardware validation; displayed parameters and a single holding frame do not establish physical payload capacity or sustained walking.
