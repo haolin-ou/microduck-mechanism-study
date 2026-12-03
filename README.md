@@ -43,3 +43,16 @@ Run `python audit_reference_snapshot.py` with standard-library Python 3.11. The 
 Both final clearance reports identify model SHA-256 `1ba01f4ce38507b6f79cb2935f7fcc9e772e0d80521fa22c50bd46deca3a11fd` and estimated mass 705.6335 g. The fold report contains 26 passing samples; the roll report has one failing sample at 0.4 s, with **157.4243 mm3** head-shell / XL330 intersection. Neither sampled clearance nor this estimated mass is a physical test. The historical notes reject the final rolling trial and explicitly say the older 710.7 g model's 14/20 result does not apply.
 
 Generated `robot.xml`, full final dynamics/trajectory files, policy provenance JSON, hardware recording and referenced motion GIFs remain unavailable. Historical walking and dynamics claims in the original notes have not been reproduced here. Original `D:/Microduck` paths document expected dependencies; the simulator entry points still cannot run from this publication alone. Two private workstation path prefixes were replaced with relative paths, as recorded by `reference_robot/source-manifest.json`; all other source content is retained. No substitute footage has been added.
+
+## Recovered model editor and independent regression subset
+
+`model_editor/` contains 44 unchanged local source/preset files, including 38 Python files, for parameter editing, colors, accessory construction, shell transforms, servo settings and experimental grasp controls. `editor-source-manifest.json` records their original archive hashes. These are local application/geometry changes around the upstream robot ecosystem, not a new learned policy. The original editor README is a historical workspace document; only the following bounded subset was revalidated for this publication.
+
+```console
+python -m pip install -r editor-test-requirements.txt
+python verify_editor_subset.py
+```
+
+All **25 explicitly selected original tests passed**, with zero failures, errors or skips on 2026-12-03. They use temporary presets and synthetic MuJoCo geometry to check parameter rejection, preset round trips, accessory mass/inertia, collision-disabled mass preservation, STL scaling/units and shell coordinate/reference handling. The runner also verifies all 44 source hashes. Exact selected test names and package versions are in `editor-validation.json`.
+
+The other recovered tests are preserved but were not run: many require the absent `D:/Microduck` vendor CAD/runtime/policy setup, an original saved assembly or an interactive GUI. The tests above do not establish physical payload capacity, motor specifications, controller robustness or real hardware performance. Editor settings for total mass and servo mass are simulation inputs, not measured added-weight results. Full-robot dynamics, interface behavior and grasp control remain unverified in this release.

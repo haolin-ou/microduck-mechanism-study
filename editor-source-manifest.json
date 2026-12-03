@@ -1,0 +1,310 @@
+[
+  {
+    "path": "model_editor/appearance.py",
+    "archive_entry": "Portfolio/robot-simulation/model_editor/appearance.py",
+    "sha256": "3e9397305f2e37b764f8f4c372d8dec246d22deddfd2c7473c5a66965aa71187",
+    "bytes": 2774,
+    "changes": []
+  },
+  {
+    "path": "model_editor/appearance_panel.py",
+    "archive_entry": "Portfolio/robot-simulation/model_editor/appearance_panel.py",
+    "sha256": "6a09ebe2e9bd1de69d8042c5b59a3ad4971257ffd353df828f885f35647893f7",
+    "bytes": 2929,
+    "changes": []
+  },
+  {
+    "path": "model_editor/editor.py",
+    "archive_entry": "Portfolio/robot-simulation/model_editor/editor.py",
+    "sha256": "48ac5bf704455e525a83aa4f710e721962035e9ad864356abbad12de279bf7a7",
+    "bytes": 51253,
+    "changes": []
+  },
+  {
+    "path": "model_editor/examples/wings-and-shell.json",
+    "archive_entry": "Portfolio/robot-simulation/model_editor/examples/wings-and-shell.json",
+    "sha256": "ef2783883f72bf0cb59ad246b897ed948e76590a42969258feb9bc8a6be58052",
+    "bytes": 1857,
+    "changes": []
+  },
+  {
+    "path": "model_editor/examples/wings.json",
+    "archive_entry": "Portfolio/robot-simulation/model_editor/examples/wings.json",
+    "sha256": "fa61cf3f3e65cd155228d567a1bc33b9247f5940a6adde2558ad67982db4d3be",
+    "bytes": 1363,
+    "changes": []
+  },
+  {
+    "path": "model_editor/grasp.py",
+    "archive_entry": "Portfolio/robot-simulation/model_editor/grasp.py",
+    "sha256": "010daab8aa5524cff040c3f137b573a8133b7ad2c499b578d294e570594a0067",
+    "bytes": 11192,
+    "changes": []
+  },
+  {
+    "path": "model_editor/grasp_config.py",
+    "archive_entry": "Portfolio/robot-simulation/model_editor/grasp_config.py",
+    "sha256": "1a3d00904c52f6e12562b7af4fa5151a53e6b5671fedf90ea3a526856a657efa",
+    "bytes": 1346,
+    "changes": []
+  },
+  {
+    "path": "model_editor/grasp_panel.py",
+    "archive_entry": "Portfolio/robot-simulation/model_editor/grasp_panel.py",
+    "sha256": "61897dc7ffdaf80b56bfe4ef6ef32cf1c83392b8302c39831aea76b6fb1ca75b",
+    "bytes": 7675,
+    "changes": []
+  },
+  {
+    "path": "model_editor/measurements.py",
+    "archive_entry": "Portfolio/robot-simulation/model_editor/measurements.py",
+    "sha256": "05d22dac4535e229ac79076b0ea55c7a4dde8057c1e905cd1b0dc1e253bc85e2",
+    "bytes": 2095,
+    "changes": []
+  },
+  {
+    "path": "model_editor/model.py",
+    "archive_entry": "Portfolio/robot-simulation/model_editor/model.py",
+    "sha256": "86bb3799babce2168f695c7a4ce03c3c8f6b3a50735d2d0afea45cef080df4eb",
+    "bytes": 18324,
+    "changes": []
+  },
+  {
+    "path": "model_editor/overall.py",
+    "archive_entry": "Portfolio/robot-simulation/model_editor/overall.py",
+    "sha256": "d9690963c65366c286ffb6578e412ba5febd3596b7a54a921f9e7d4203865a46",
+    "bytes": 3972,
+    "changes": []
+  },
+  {
+    "path": "model_editor/part_assets.py",
+    "archive_entry": "Portfolio/robot-simulation/model_editor/part_assets.py",
+    "sha256": "86b59f74c5db5b65b7ec5e639f5e8a536a7e53331d99e32be9c7dc25e34bb9b0",
+    "bytes": 1579,
+    "changes": []
+  },
+  {
+    "path": "model_editor/parts.py",
+    "archive_entry": "Portfolio/robot-simulation/model_editor/parts.py",
+    "sha256": "2c61a784318ee8dd630bd6f6a7727ced96beec5fbb5a5883e44497b38b77c7be",
+    "bytes": 16913,
+    "changes": []
+  },
+  {
+    "path": "model_editor/parts_panel.py",
+    "archive_entry": "Portfolio/robot-simulation/model_editor/parts_panel.py",
+    "sha256": "ef2aec621ae0d5348858bff056b5cdd148ebbfa667ba1152ba074f5ee4ee8518",
+    "bytes": 12237,
+    "changes": []
+  },
+  {
+    "path": "model_editor/presets/feetech-sc0017-c001-all14.json",
+    "archive_entry": "Portfolio/robot-simulation/model_editor/presets/feetech-sc0017-c001-all14.json",
+    "sha256": "3c40af18837cfe2548a74837b1024e2b363bfba262f8f75bbcac73dbc2da6ed2",
+    "bytes": 2396,
+    "changes": []
+  },
+  {
+    "path": "model_editor/presets/feetech-sc0018-c001-all14.json",
+    "archive_entry": "Portfolio/robot-simulation/model_editor/presets/feetech-sc0018-c001-all14.json",
+    "sha256": "b88b56414afa518c83f2f0c33896b655c908d8fba0ecbaa8dfc07da90b6424e4",
+    "bytes": 2284,
+    "changes": []
+  },
+  {
+    "path": "model_editor/presets/mouth-grasp-demo.json",
+    "archive_entry": "Portfolio/robot-simulation/model_editor/presets/mouth-grasp-demo.json",
+    "sha256": "1ede41a2eec58c3a0cf62ac315fb3cf15d8020060b529ea9c8b130d6371199c6",
+    "bytes": 732,
+    "changes": []
+  },
+  {
+    "path": "model_editor/README.md",
+    "archive_entry": "Portfolio/robot-simulation/model_editor/README.md",
+    "sha256": "cdf871aef75abbe418c2bcd7f3d984c60e0d8016cd9d77af7cc0a2a55b77d9bb",
+    "bytes": 17782,
+    "changes": []
+  },
+  {
+    "path": "model_editor/runtime.py",
+    "archive_entry": "Portfolio/robot-simulation/model_editor/runtime.py",
+    "sha256": "2e16a62f60e3bf78495ce7433d71747185926e3c62a44b7b3aab3424b17c8fff",
+    "bytes": 6692,
+    "changes": []
+  },
+  {
+    "path": "model_editor/servo_catalog.py",
+    "archive_entry": "Portfolio/robot-simulation/model_editor/servo_catalog.py",
+    "sha256": "dbdde91bc7d11aee85027a9c9ae7878c23f1aefd5b2fc4dbf086fb34922e2e68",
+    "bytes": 1843,
+    "changes": []
+  },
+  {
+    "path": "model_editor/servo_panel.py",
+    "archive_entry": "Portfolio/robot-simulation/model_editor/servo_panel.py",
+    "sha256": "83dd6797dbe8aff4b75959421daad1f9d7b629a3cf617ae666d21a5c1de4b13b",
+    "bytes": 8983,
+    "changes": []
+  },
+  {
+    "path": "model_editor/servos.py",
+    "archive_entry": "Portfolio/robot-simulation/model_editor/servos.py",
+    "sha256": "1fdd8cc39467609d82b8afef7f636d1eaa044ab443d7add84ace72146ec7071e",
+    "bytes": 4773,
+    "changes": []
+  },
+  {
+    "path": "model_editor/shell_collision.py",
+    "archive_entry": "Portfolio/robot-simulation/model_editor/shell_collision.py",
+    "sha256": "3c079f5f0bb79e80ee7963e4fd7e24cc75fb7c936fed9a903270347f8b46d0f7",
+    "bytes": 20678,
+    "changes": []
+  },
+  {
+    "path": "model_editor/shell_geometry.py",
+    "archive_entry": "Portfolio/robot-simulation/model_editor/shell_geometry.py",
+    "sha256": "2f0ad9ef9bc3c1be5667cbedf9506416edb0cb8e821e1df8e967e51ae014738c",
+    "bytes": 6987,
+    "changes": []
+  },
+  {
+    "path": "model_editor/shell_inspection.py",
+    "archive_entry": "Portfolio/robot-simulation/model_editor/shell_inspection.py",
+    "sha256": "3255f74ed8b14ad14217a1464bf18ffd7b50552fa385180b652651fbef8d4b97",
+    "bytes": 12471,
+    "changes": []
+  },
+  {
+    "path": "model_editor/shell_panel.py",
+    "archive_entry": "Portfolio/robot-simulation/model_editor/shell_panel.py",
+    "sha256": "20be1c0c4ac6c10148e6f0754dee9987c90444b65d9cf254aacf0bda7a0e5d4a",
+    "bytes": 11625,
+    "changes": []
+  },
+  {
+    "path": "model_editor/test_appearance.py",
+    "archive_entry": "Portfolio/robot-simulation/model_editor/test_appearance.py",
+    "sha256": "0d68b0d14177ffb4385e29188fccd5e0ad35b3389ad280a0a29f485152abc2ef",
+    "bytes": 3939,
+    "changes": []
+  },
+  {
+    "path": "model_editor/test_apply_all_servos.py",
+    "archive_entry": "Portfolio/robot-simulation/model_editor/test_apply_all_servos.py",
+    "sha256": "00067ade6d1c00e0fc35722c8540786956200d3bc4505a66bf3c60e0682e27cc",
+    "bytes": 3393,
+    "changes": []
+  },
+  {
+    "path": "model_editor/test_assembly.py",
+    "archive_entry": "Portfolio/robot-simulation/model_editor/test_assembly.py",
+    "sha256": "2ef6adc3fa559b2f0f40bc9fa1d9ed2a7f16e8c6cfec4ef870a428b35257b132",
+    "bytes": 6017,
+    "changes": []
+  },
+  {
+    "path": "model_editor/test_editor.py",
+    "archive_entry": "Portfolio/robot-simulation/model_editor/test_editor.py",
+    "sha256": "3c98d49f709c008f6da2725ad198098cbc4c3b4f6d5634715aa72a54506519c4",
+    "bytes": 6634,
+    "changes": []
+  },
+  {
+    "path": "model_editor/test_feetech.py",
+    "archive_entry": "Portfolio/robot-simulation/model_editor/test_feetech.py",
+    "sha256": "4e4657831aa59e1c1c00c504cac09c91c7ae7d7d9a58d70aecc642796a59cd89",
+    "bytes": 4364,
+    "changes": []
+  },
+  {
+    "path": "model_editor/test_grasp.py",
+    "archive_entry": "Portfolio/robot-simulation/model_editor/test_grasp.py",
+    "sha256": "ff2fa821e2482c4a5dd124bdf0932e002872f2e0a703f8c7b3956887d28f0f0f",
+    "bytes": 5749,
+    "changes": []
+  },
+  {
+    "path": "model_editor/test_grasp_editor.py",
+    "archive_entry": "Portfolio/robot-simulation/model_editor/test_grasp_editor.py",
+    "sha256": "52c8bd4594a023c81237af731f38e36bfabb3314d4d4b7380908e114d2cd7dd5",
+    "bytes": 2470,
+    "changes": []
+  },
+  {
+    "path": "model_editor/test_grasp_panel.py",
+    "archive_entry": "Portfolio/robot-simulation/model_editor/test_grasp_panel.py",
+    "sha256": "24ec4e10d4b5802c94ea77acb3a3cd82f20c9c8d6812ab672e0dd75ca541d4a6",
+    "bytes": 5296,
+    "changes": []
+  },
+  {
+    "path": "model_editor/test_model.py",
+    "archive_entry": "Portfolio/robot-simulation/model_editor/test_model.py",
+    "sha256": "8376cf14601c8d32134ce5ac65086cff326a865383bcaf2c3ca77bb6c34af709",
+    "bytes": 10016,
+    "changes": []
+  },
+  {
+    "path": "model_editor/test_overall_servos.py",
+    "archive_entry": "Portfolio/robot-simulation/model_editor/test_overall_servos.py",
+    "sha256": "efff0764702583027e6c1fabd7953f54909013fd1fadfc0e6d0ed40664128d1f",
+    "bytes": 12159,
+    "changes": []
+  },
+  {
+    "path": "model_editor/test_parts.py",
+    "archive_entry": "Portfolio/robot-simulation/model_editor/test_parts.py",
+    "sha256": "0864918d0e132ed9ef84b89a471adb332ba4362b107cc163440c5305030e703b",
+    "bytes": 15114,
+    "changes": []
+  },
+  {
+    "path": "model_editor/test_runtime.py",
+    "archive_entry": "Portfolio/robot-simulation/model_editor/test_runtime.py",
+    "sha256": "9a3da6d318526447486c6564e0d7b869e720af778191eefa4bfd36c01cc90a07",
+    "bytes": 2531,
+    "changes": []
+  },
+  {
+    "path": "model_editor/test_shell_collision.py",
+    "archive_entry": "Portfolio/robot-simulation/model_editor/test_shell_collision.py",
+    "sha256": "68d12c1de7525780218787eb67214a159f3d1a6c9f995242354b1257cc24bd9d",
+    "bytes": 13691,
+    "changes": []
+  },
+  {
+    "path": "model_editor/test_shell_editor.py",
+    "archive_entry": "Portfolio/robot-simulation/model_editor/test_shell_editor.py",
+    "sha256": "6b2ff2ddaed6c51549f26ed6d31034ae2a50d9cd0189bd8025f32f81123e2c6b",
+    "bytes": 12094,
+    "changes": []
+  },
+  {
+    "path": "model_editor/test_shell_geometry.py",
+    "archive_entry": "Portfolio/robot-simulation/model_editor/test_shell_geometry.py",
+    "sha256": "fa9415723ee6a15b9dbb81f5f5f1ab6a8a2aa39d27f7afcef0d867853c3adc6e",
+    "bytes": 17182,
+    "changes": []
+  },
+  {
+    "path": "model_editor/test_shell_inspection.py",
+    "archive_entry": "Portfolio/robot-simulation/model_editor/test_shell_inspection.py",
+    "sha256": "285217955ec34c3c20f1f84d74bdc2dd64e41bd0f4a2aaad31623ce7655f4948",
+    "bytes": 4347,
+    "changes": []
+  },
+  {
+    "path": "model_editor/test_shell_panel.py",
+    "archive_entry": "Portfolio/robot-simulation/model_editor/test_shell_panel.py",
+    "sha256": "9564fd229e910d25614f0e61ea8fcca14f250498e52f0f8b7865928a41665ed2",
+    "bytes": 8673,
+    "changes": []
+  },
+  {
+    "path": "model_editor/test_visual_shell.py",
+    "archive_entry": "Portfolio/robot-simulation/model_editor/test_visual_shell.py",
+    "sha256": "392f173237c1cc3707875690e826a856c3adb4c974674f6301e8e9d2529d8530",
+    "bytes": 4508,
+    "changes": []
+  }
+]

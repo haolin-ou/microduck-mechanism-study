@@ -1,0 +1,71 @@
+{
+  "schema_version": 3,
+  "model": "microduck_groundcontact",
+  "parameters": {
+    "leg_scale": 1.0,
+    "torso_width": 1.0,
+    "torso_depth": 1.0,
+    "head_scale": 1.0,
+    "foot_scale": 1.0,
+    "hip_offset_mm": 0.0,
+    "torso_mass_scale": 1.0,
+    "torso_com_x_mm": 0.0,
+    "torso_com_z_mm": 0.0,
+    "friction": 1.0
+  },
+  "colors": {},
+  "parts": [
+    {
+      "id": "e8b66834b4154b5bbfbe7eac523e759b",
+      "name": "左机翼",
+      "kind": "wing",
+      "parent": "trunk_base",
+      "pos_mm": [
+        0.0,
+        55.0,
+        0.0
+      ],
+      "rot_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size_mm": [
+        55.0,
+        12.0,
+        80.0
+      ],
+      "mass_g": 10.0,
+      "thickness_mm": 2.0,
+      "color": "#F2C84B",
+      "collision": true,
+      "mesh_file": ""
+    },
+    {
+      "id": "c44db847e9c94970bc1e9791cf8596c2",
+      "name": "右机翼",
+      "kind": "wing",
+      "parent": "trunk_base",
+      "pos_mm": [
+        0.0,
+        -55.0,
+        0.0
+      ],
+      "rot_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size_mm": [
+        55.0,
+        12.0,
+        80.0
+      ],
+      "mass_g": 10.0,
+      "thickness_mm": 2.0,
+      "color": "#F2C84B",
+      "collision": true,
+      "mesh_file": ""
+    }
+  ]
+}

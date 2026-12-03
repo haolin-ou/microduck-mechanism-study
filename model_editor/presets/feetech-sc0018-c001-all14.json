@@ -1,0 +1,106 @@
+{
+  "schema_version": 4,
+  "model": "microduck_groundcontact",
+  "parameters": {
+    "overall_height_mm": 0.0,
+    "overall_mass_g": 0.0,
+    "leg_scale": 1.0,
+    "torso_width": 1.0,
+    "torso_depth": 1.0,
+    "head_scale": 1.0,
+    "foot_scale": 1.0,
+    "hip_offset_mm": 0.0,
+    "torso_mass_scale": 1.0,
+    "torso_com_x_mm": 0.0,
+    "torso_com_z_mm": 0.0,
+    "friction": 1.0
+  },
+  "colors": {},
+  "servos": {
+    "left_hip_yaw": {
+      "mass_g": 19.5,
+      "torque_nm": 0.73549875,
+      "speed_rpm": 70.0,
+      "kp": 200.0
+    },
+    "left_hip_roll": {
+      "mass_g": 19.5,
+      "torque_nm": 0.73549875,
+      "speed_rpm": 70.0,
+      "kp": 200.0
+    },
+    "left_hip_pitch": {
+      "mass_g": 19.5,
+      "torque_nm": 0.73549875,
+      "speed_rpm": 70.0,
+      "kp": 200.0
+    },
+    "left_knee": {
+      "mass_g": 19.5,
+      "torque_nm": 0.73549875,
+      "speed_rpm": 70.0,
+      "kp": 200.0
+    },
+    "left_ankle": {
+      "mass_g": 19.5,
+      "torque_nm": 0.73549875,
+      "speed_rpm": 70.0,
+      "kp": 200.0
+    },
+    "neck_pitch": {
+      "mass_g": 19.5,
+      "torque_nm": 0.73549875,
+      "speed_rpm": 70.0,
+      "kp": 200.0
+    },
+    "head_pitch": {
+      "mass_g": 19.5,
+      "torque_nm": 0.73549875,
+      "speed_rpm": 70.0,
+      "kp": 200.0
+    },
+    "head_yaw": {
+      "mass_g": 19.5,
+      "torque_nm": 0.73549875,
+      "speed_rpm": 70.0,
+      "kp": 200.0
+    },
+    "head_roll": {
+      "mass_g": 19.5,
+      "torque_nm": 0.73549875,
+      "speed_rpm": 70.0,
+      "kp": 200.0
+    },
+    "right_hip_yaw": {
+      "mass_g": 19.5,
+      "torque_nm": 0.73549875,
+      "speed_rpm": 70.0,
+      "kp": 200.0
+    },
+    "right_hip_roll": {
+      "mass_g": 19.5,
+      "torque_nm": 0.73549875,
+      "speed_rpm": 70.0,
+      "kp": 200.0
+    },
+    "right_hip_pitch": {
+      "mass_g": 19.5,
+      "torque_nm": 0.73549875,
+      "speed_rpm": 70.0,
+      "kp": 200.0
+    },
+    "right_knee": {
+      "mass_g": 19.5,
+      "torque_nm": 0.73549875,
+      "speed_rpm": 70.0,
+      "kp": 200.0
+    },
+    "right_ankle": {
+      "mass_g": 19.5,
+      "torque_nm": 0.73549875,
+      "speed_rpm": 70.0,
+      "kp": 200.0
+    }
+  },
+  "parts": []
+}
