@@ -2,6 +2,44 @@
 
 A recovered mechanical-redesign experiment and reproducible **offline evidence audit**. The full robot simulation is incomplete because generated scene/mesh files and final dynamics reports are missing. This release preserves that limitation rather than presenting the original README's historical successes as newly reproduced results.
 
+## Simulation editor: visual walkthrough
+
+These five original screenshots show the recovered Microduck model editor, a related experiment preserved alongside the mechanical redesign. They are historical interface states, not new captures or proof of the redesigned robot's performance. [All nine screenshots and original-file hashes](gallery/README.md).
+
+### Structure and mass-distribution controls
+
+![Original structure editor with the simulated Microduck](gallery/editor-layout.png)
+
+The editor exposes leg, torso, head and foot dimensions. Its [model transformation code](model_editor/model.py) also implements torso mass scaling and local center-of-mass shifts of up to ±50 mm in the forward/upward axes. The pictured structure tab does not display a shifted center of mass; no matched stability comparison is available. Changing a parameter is an experiment input, not evidence that walking improves.
+
+### Adding physical accessories
+
+![Accessory weight, shell thickness and collision controls](gallery/editor-parts-physics-layout.png)
+
+The selected shell shows **20 g**, **2 mm** thickness and enabled collision. The editor reports approximately **777 g** total model mass in this saved state. Accessories affect mass and inertia even when collision is disabled. This physical-accessory experiment is distinct from the massless visual costume in the gait repository.
+
+### Mouth payload: ready and holding states
+
+| Ready: object on support | Holding: object at mouth |
+|---|---|
+| ![20 g object ready on its support](gallery/ready.png) | ![20 g object in a simulated holding state](gallery/holding.png) |
+
+The interface shows a **20 g / 18 mm** object, a **−30°** neck command and a requested walking speed of **0.34 m/s**. The holding frame is labelled as a head-motion action at 7.0 s; it is not a walking sequence. Grasping uses an ideal releasable weld. These two saved states do not establish carrying capacity, sustained walking or realistic jaw friction.
+
+### Servo configuration
+
+![SC0017 servo parameter selection in the original editor](gallery/sc0017.png)
+
+Mass, torque, speed and gain can be configured per joint. The stored [two-preset comparison](evidence/editor-history/editor-feetech/comparison.json) reports estimated model masses of **733.04 g** and **758.24 g** with identical reported dimensions. These are model configurations, not measured hardware specifications or a walking-performance comparison.
+
+### Walking footage: evidence still missing for this experiment
+
+No matching walking recording for this editor/mechanical redesign was recovered. The generated scene, final motion report and runtime dependencies are also incomplete, so a new faithful replay cannot currently be captured from this publication. The images above are not assembled into a fake walking animation.
+
+Actual historical motion from separate projects is available in [Microduck Gait Lab's costume simulation](https://github.com/haolin-ou/microduck-gait-lab#recorded-simulation-motion) and [Curved Leg Walking Lab](https://github.com/haolin-ou/curved-leg-walking-lab). Those recordings do **not** demonstrate this project's shifted center of mass or added-payload performance.
+
+## Recorded mechanical layout changes
+
 ![Recorded joint layout changes](figures/joint-layout-changes.png)
 
 The chart is derived from the ten joint changes in the saved static report. It is a report visualization, not a new simulation or hardware image.
@@ -58,8 +96,6 @@ All **25 explicitly selected original tests passed**, with zero failures, errors
 The other recovered tests are preserved but were not run: many require the absent `D:/Microduck` vendor CAD/runtime/policy setup, an original saved assembly or an interactive GUI. The tests above do not establish physical payload capacity, motor specifications, controller robustness or real hardware performance. Editor settings for total mass and servo mass are simulation inputs, not measured added-weight results. Full-robot dynamics, interface behavior and grasp control remain unverified in this release.
 
 ## Historical editor screenshots
-
-![Accessory mass and collision settings](gallery/editor-parts-physics-layout.png)
 
 The [nine-image gallery](gallery/README.md) preserves original interface screenshots showing geometry, color, accessory mass, servo settings and a 20 g simulated holding state. All nine PNGs decoded successfully and their source/published SHA-256 values match. These are historical UI evidence, not new GUI or hardware validation; displayed parameters and a single holding frame do not establish physical payload capacity or sustained walking.
 
