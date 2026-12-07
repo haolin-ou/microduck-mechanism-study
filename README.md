@@ -4,6 +4,14 @@ A recovered mechanical-redesign experiment and reproducible **offline evidence a
 
 ## Simulation editor: visual walkthrough
 
+### Animated explanation of the experiment controls
+
+![Kinematic sketch of stepping, a mouth payload and a torso COM offset; not a physics simulation](media/motion-illustration.gif)
+
+**New explanatory animation, not recovered footage or a physics simulation.** All three panels use the same authored in-place leg motion. The 20 g value comes from the saved mouth-grasp preset; the +5 mm forward / −4 mm vertical torso COM example comes from an archived test. Geometry and motion are schematic, not the Microduck mesh or its policy. The pink marker represents a torso COM setting, not whole-robot COM. This does not show that either modification preserves stable walking.
+
+The loop is 3.84 seconds, 48 frames, 900 × 450 pixels, approximately 601 KiB. Regenerate with `python tools/render_motion_illustration.py` in an environment containing NumPy, Matplotlib and Pillow. [Generator](tools/render_motion_illustration.py) · [Source hashes and frame validation](media/motion-illustration.json).
+
 These five original screenshots show the recovered Microduck model editor, a related experiment preserved alongside the mechanical redesign. They are historical interface states, not new captures or proof of the redesigned robot's performance. [All nine screenshots and original-file hashes](gallery/README.md).
 
 ### Structure and mass-distribution controls

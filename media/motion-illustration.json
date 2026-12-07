@@ -1,0 +1,20 @@
+{
+  "kind": "authored kinematic illustration, not physics simulation",
+  "frames": 48,
+  "size": [
+    900,
+    450
+  ],
+  "duration_ms": 3840,
+  "physics_run": false,
+  "payload_g": 20.0,
+  "torso_com_offset_mm": [
+    5,
+    -4
+  ],
+  "sources": {
+    "model_editor\\presets\\mouth-grasp-demo.json": "1ede41a2eec58c3a0cf62ac315fb3cf15d8020060b529ea9c8b130d6371199c6",
+    "model_editor\\test_model.py": "8376cf14601c8d32134ce5ac65086cff326a865383bcaf2c3ca77bb6c34af709"
+  },
+  "gif_bytes": 615173
+}
