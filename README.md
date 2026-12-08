@@ -1,5 +1,13 @@
 # Microduck mechanism study
 
+[English README](README.en.md) · [English editor launch guide](model_editor/README.en.md) · [Six English interface screenshots](gallery/english/README.md)
+
+The English editor opens independently of the original Chinese interface. Preview mode exposes the parameter controls and JSON presets with a static historical robot image. Live walking and physics require the complete external simulation runtime described in the launch guide.
+
+| Mass and center of mass | Gait and payload |
+| --- | --- |
+| [![English physics panel with torso mass and COM settings](gallery/english/mass-and-center-of-mass.png)](gallery/english/mass-and-center-of-mass.png) | [![English grasp panel with payload mass and target speed](gallery/english/gait-and-payload.png)](gallery/english/gait-and-payload.png) |
+
 ## Rev B 維修模組草案 · Modular maintenance CAD draft
 
 這一版將頭部、軀幹、頸部和腿部的維修件拆成獨立零件。請從[繁體中文說明與開源社群參考資料](cad/rev-b/#zh)下載模型。下圖為零位 CAD 裝配與分解視圖，列印及實機測試仍待完成。
