@@ -68,10 +68,9 @@ class PreviewApp(editor.EditorApp):
         for binding in ('<ButtonPress-1>', '<B1-Motion>', '<ButtonRelease-1>', '<MouseWheel>'):
             self.viewport.unbind(binding)
         self.viewport.bind('<Configure>', lambda event: self._draw_reference())
-        # Crop only the robot viewport from the preserved source screenshot.
-        # This is never presented as a new model render or a simulation result.
-        with Image.open(Path(project) / 'gallery' / 'editor-layout.png') as original:
-            self._reference = original.crop((103, 158, 895, 686)).copy()
+        # This image contains only the historical robot viewport.
+        with Image.open(Path(project) / 'media' / 'editor-reference-view.png') as reference:
+            self._reference = reference.copy()
         self.root.after_idle(self._draw_reference)
 
     def _draw_reference(self):

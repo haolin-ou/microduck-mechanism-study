@@ -3,9 +3,7 @@
 [View the English screenshot gallery](english/README.md) · [View the 20 g holding frame with English controls](english/payload-holding.png)
 
 
-Nine original screenshots, byte-for-byte from the local archive; hashes and dimensions are in `manifest.json`. These show historical interface states, not a new GUI run or hardware recording. The robot shown derives from Pollen Robotics Microduck; the hardware design and policy are not claimed as original work. No upstream CAD or policy file is bundled here.
-
-The visible masses, torque/speed fields and target velocities are configured or displayed values, not independently measured specifications. The 20 g holding screenshot is one simulated state, not evidence of sustained grasping, stable walking, payload capacity, or a newly trained policy. Screenshots alone do not establish the exact executable revision; the preserved source and offline tests have their separate scope in the root README.
+The nine image links below open English screenshots at the original file paths. [The manifest](manifest.json) lists each English image, its dimensions and its hash. The ready and holding screens display preserved simulation frames in the English editor. The editor preview uses static images and does not run the robot or its policy.
 
 ## Apply parameters to all servos
 

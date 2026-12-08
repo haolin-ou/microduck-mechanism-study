@@ -1,8 +1,8 @@
 # Microduck Model Editor in English
 
-[Open the English editor](../../model_editor/README.en.md) · [Original screenshot gallery](../README.md)
+[Open the English editor](../../model_editor/README.en.md) · [Legacy image links](../README.md)
 
-These eleven screenshots were captured from the English desktop editor. Each shows a static reference viewport. The ready and holding views display the original simulated frames inside the English editor alongside matching settings. Preview mode edits and validates presets without running live physics.
+These thirteen screenshots were captured from the English desktop editor. Each shows a static reference viewport. The ready and holding views display the original simulated frames inside the English editor alongside matching settings. Preview mode edits and validates presets without running live physics.
 
 | Torso mass and center of mass | 20 g historical holding state |
 | --- | --- |
@@ -21,3 +21,5 @@ These eleven screenshots were captured from the English desktop editor. Each sho
 | [SC0018 servo preset](servo-sc0018.png) | The alternative servo preset. |
 | [Payload ready](payload-ready.png) | Original frame with the cube on its stand, shown with the English grasp panel. |
 | [Payload held](payload-holding.png) | Original 7.0 s frame with the 20 g cube held, shown with the English grasp panel. |
+| [Accessory placement](accessory-placement.png) | Mount, position, rotation, and dimensions. |
+| [Apply to all servos](apply-all-servos.png) | Bulk servo settings control. |

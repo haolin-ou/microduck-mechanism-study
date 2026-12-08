@@ -37,7 +37,7 @@ The loop is 3.84 seconds, 48 frames, 900 × 450 pixels, approximately 601 KiB. R
 
 ### English editor walkthrough
 
-The screenshots below show the English desktop editor. [See all eleven English screenshots](gallery/english/README.md) or [open the editor](model_editor/README.en.md).
+The screenshots below show the English desktop editor. [See all thirteen English screenshots](gallery/english/README.md) or [open the editor](model_editor/README.en.md).
 
 | Structure and geometry | Accessory mass and contact | Appearance |
 | --- | --- | --- |
@@ -51,7 +51,7 @@ The Physics panel sets torso mass and local center-of-mass offsets of up to ±50
 | --- | --- |
 | [![English grasp settings beside the original ready frame](gallery/english/payload-ready.png)](gallery/english/payload-ready.png) | [![English grasp settings beside the original holding frame](gallery/english/payload-holding.png)](gallery/english/payload-holding.png) |
 
-The English editor displays the preserved robot viewport alongside the matching settings: a **20 g / 18 mm** object, a **−30°** neck command and **0.34 m/s** target speed. The holding image comes from the historical head-motion frame at 7.0 s. The grasp used an ideal releasable weld. The saved frames show grasp states only. [Original Chinese captures](gallery/README.md#20-g-object-ready-state).
+The English editor displays the preserved robot viewport alongside the matching settings: a **20 g / 18 mm** object, a **−30°** neck command and **0.34 m/s** target speed. The holding image comes from the historical head-motion frame at 7.0 s. The grasp used an ideal releasable weld. The saved frames show grasp states only. [Ready and holding image links](gallery/README.md#20-g-object-ready-state).
 
 ### Servo presets
 
@@ -124,9 +124,9 @@ All **25 explicitly selected original tests passed**, with zero failures, errors
 
 The other recovered tests are preserved but were not run: many require the absent `D:/Microduck` vendor CAD/runtime/policy setup, an original saved assembly or an interactive GUI. The tests above do not establish physical payload capacity, motor specifications, controller robustness or real hardware performance. Editor settings for total mass and servo mass are simulation inputs, not measured added-weight results. Full-robot dynamics, interface behavior and grasp control remain unverified in this release.
 
-## Historical editor screenshots
+## Editor screenshots
 
-The [nine-image gallery](gallery/README.md) preserves original interface screenshots showing geometry, color, accessory mass, servo settings and a 20 g simulated holding state. All nine PNGs decoded successfully and their source/published SHA-256 values match. These are historical UI evidence, not new GUI or hardware validation; displayed parameters and a single holding frame do not establish physical payload capacity or sustained walking.
+The [English gallery](gallery/english/README.md) covers geometry, color, accessory placement and mass, servos, and payload settings. The [legacy image links](gallery/README.md) also open English screenshots. The payload images show archived simulation frames within the English editor.
 
 ## Historical editor deployment evidence
 
