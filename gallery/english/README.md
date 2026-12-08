@@ -2,7 +2,11 @@
 
 [Open the English editor](../../model_editor/README.en.md) · [Original screenshot gallery](../README.md)
 
-These six screenshots were captured from the English desktop interface. The viewport shows the same static image cropped from the [historical editor screenshot](../editor-layout.png). The values shown are example inputs. Preview mode validates presets and does not calculate changes to mass, center of mass or motion.
+These eleven screenshots were captured from the English desktop editor. Each shows a static reference viewport. The ready and holding views display the original simulated frames inside the English editor alongside matching settings. Preview mode edits and validates presets without running live physics.
+
+| Torso mass and center of mass | 20 g historical holding state |
+| --- | --- |
+| [![English mass and center-of-mass controls](mass-and-center-of-mass.png)](mass-and-center-of-mass.png) | [![English grasp controls with original holding viewport](payload-holding.png)](payload-holding.png) |
 
 | Screen | What it shows |
 | --- | --- |
@@ -12,3 +16,8 @@ These six screenshots were captured from the English desktop interface. The view
 | [Accessory mass](accessory-mass.png) | A shell's mass, thickness, and collision settings. |
 | [Servo settings](servo-settings.png) | Joint selection and simulated mass, torque, speed and gain. |
 | [Gait and payload](gait-and-payload.png) | Payload mass and target walking speed, alongside the gait selector. |
+| [Appearance](appearance.png) | English color settings. |
+| [SC0017 servo preset](servo-sc0017.png) | Configured servo mass, torque and speed. |
+| [SC0018 servo preset](servo-sc0018.png) | The alternative servo preset. |
+| [Payload ready](payload-ready.png) | Original frame with the cube on its stand, shown with the English grasp panel. |
+| [Payload held](payload-holding.png) | Original 7.0 s frame with the 20 g cube held, shown with the English grasp panel. |

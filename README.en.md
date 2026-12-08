@@ -1,6 +1,6 @@
 # Microduck mechanism study
 
-[Bilingual repository overview](README.md) · [English editor launch guide](model_editor/README.en.md) · [Six English interface screenshots](gallery/english/README.md)
+[Bilingual repository overview](README.md) · [English editor launch guide](model_editor/README.en.md) · [English screenshot gallery](gallery/english/README.md)
 
 The English editor opens independently of the original Chinese interface. Preview mode exposes the parameter controls and JSON presets with a static historical robot image. Live walking and physics require the complete external simulation runtime described in the launch guide.
 
@@ -35,33 +35,31 @@ A recovered mechanical-redesign experiment and reproducible **offline evidence a
 
 The loop is 3.84 seconds, 48 frames, 900 × 450 pixels, approximately 601 KiB. Regenerate with `python tools/render_motion_illustration.py` in an environment containing NumPy, Matplotlib and Pillow. [Generator](tools/render_motion_illustration.py) · [Source hashes and frame validation](media/motion-illustration.json).
 
-These five original screenshots show the recovered Microduck model editor, a related experiment preserved alongside the mechanical redesign. They are historical interface states, not new captures or proof of the redesigned robot's performance. [All nine screenshots and original-file hashes](gallery/README.md).
+### English editor walkthrough
 
-### Structure and mass-distribution controls
+The screenshots below show the English desktop editor. [See all eleven English screenshots](gallery/english/README.md) or [open the editor](model_editor/README.en.md).
 
-![Original structure editor with the simulated Microduck](gallery/editor-layout.png)
+| Structure and geometry | Accessory mass and contact | Appearance |
+| --- | --- | --- |
+| [![English geometry and gait controls](gallery/english/structure.png)](gallery/english/structure.png) | [![English accessory mass and collision controls](gallery/english/accessory-mass.png)](gallery/english/accessory-mass.png) | [![English color controls](gallery/english/appearance.png)](gallery/english/appearance.png) |
 
-The editor exposes leg, torso, head and foot dimensions. Its [model transformation code](model_editor/model.py) also implements torso mass scaling and local center-of-mass shifts of up to ±50 mm in the forward/upward axes. The pictured structure tab does not display a shifted center of mass; no matched stability comparison is available. Changing a parameter is an experiment input, not evidence that walking improves.
+The Physics panel sets torso mass and local center-of-mass offsets of up to ±50 mm forward/back and up/down. Accessories can change model mass and inertia with collision disabled. The preview shows parameter inputs and a static model image.
 
-### Adding physical accessories
+### Mouth payload: ready and holding
 
-![Accessory weight, shell thickness and collision controls](gallery/editor-parts-physics-layout.png)
+| Ready: object on its support | Holding: object at the mouth |
+| --- | --- |
+| [![English grasp settings beside the original ready frame](gallery/english/payload-ready.png)](gallery/english/payload-ready.png) | [![English grasp settings beside the original holding frame](gallery/english/payload-holding.png)](gallery/english/payload-holding.png) |
 
-The selected shell shows **20 g**, **2 mm** thickness and enabled collision. The editor reports approximately **777 g** total model mass in this saved state. Accessories affect mass and inertia even when collision is disabled. This physical-accessory experiment is distinct from the massless visual costume in the gait repository.
+The English editor displays the preserved robot viewport alongside the matching settings: a **20 g / 18 mm** object, a **−30°** neck command and **0.34 m/s** target speed. The holding image comes from the historical head-motion frame at 7.0 s. The grasp used an ideal releasable weld. The saved frames show grasp states only. [Original Chinese captures](gallery/README.md#20-g-object-ready-state).
 
-### Mouth payload: ready and holding states
+### Servo presets
 
-| Ready: object on support | Holding: object at mouth |
-|---|---|
-| ![20 g object ready on its support](gallery/ready.png) | ![20 g object in a simulated holding state](gallery/holding.png) |
+| SC0017-C001 | SC0018-C001 |
+| --- | --- |
+| [![SC0017 selected in the English servo panel](gallery/english/servo-sc0017.png)](gallery/english/servo-sc0017.png) | [![SC0018 selected in the English servo panel](gallery/english/servo-sc0018.png)](gallery/english/servo-sc0018.png) |
 
-The interface shows a **20 g / 18 mm** object, a **−30°** neck command and a requested walking speed of **0.34 m/s**. The holding frame is labelled as a head-motion action at 7.0 s; it is not a walking sequence. Grasping uses an ideal releasable weld. These two saved states do not establish carrying capacity, sustained walking or realistic jaw friction.
-
-### Servo configuration
-
-![SC0017 servo parameter selection in the original editor](gallery/sc0017.png)
-
-Mass, torque, speed and gain can be configured per joint. The stored [two-preset comparison](evidence/editor-history/editor-feetech/comparison.json) reports estimated model masses of **733.04 g** and **758.24 g** with identical reported dimensions. These are model configurations, not measured hardware specifications or a walking-performance comparison.
+The editor accepts simulated mass, torque, speed and gain per joint. The [archived preset comparison](evidence/editor-history/editor-feetech/comparison.json) reports estimated model masses of **733.04 g** and **758.24 g** with identical reported dimensions.
 
 ### Walking footage: evidence still missing for this experiment
 
