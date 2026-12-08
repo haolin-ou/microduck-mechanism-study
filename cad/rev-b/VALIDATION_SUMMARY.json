@@ -1,0 +1,14 @@
+{
+  "new_instances": 36,
+  "part_files": 33,
+  "distinct_geometries": 31,
+  "new_new_checked_pairs": 27,
+  "new_to_official_HD_checked_pairs": 33,
+  "new_to_retained_reference_pairs": 100,
+  "nominal_fastener_checked_pairs": 290,
+  "nominal_fastener_count": 140,
+  "unresolved_model_interferences": 0,
+  "retained_nominal_contact_tessellation_cases": 2,
+  "new_new_and_official_HD_clear": true,
+  "scope": "Static source zero pose; nominal CAD allowances. No robot motion, manufacturing or physical validation. See REBUILD_AND_SCOPE.txt and individual reports."
+}

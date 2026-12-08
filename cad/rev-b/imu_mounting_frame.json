@@ -1,0 +1,87 @@
+{
+  "scope": "Mechanical board-frame transform only. No control code changed and no calibration verified.",
+  "board_frame_definition": "+X right and +Y up in the epro2 top-side PCB coordinate drawing; +Z out of component face",
+  "board_to_CAD_trunk_rotation_rows": [
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      -1
+    ],
+    [
+      0,
+      1,
+      0
+    ]
+  ],
+  "board_to_CAD_trunk_quaternion_wxyz": [
+    0.7071067811865476,
+    0.7071067811865476,
+    0,
+    0
+  ],
+  "CAD_trunk_to_MJCF_body_rotation_rows": [
+    [
+      0,
+      -1,
+      0
+    ],
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1
+    ]
+  ],
+  "CAD_trunk_to_MJCF_body_source": "robot_allcollisions.xml trunk_base visual geom quaternion wxyz=[0.707107,0,0,0.707107]",
+  "board_to_MJCF_body_rotation_rows": [
+    [
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0
+    ]
+  ],
+  "board_to_MJCF_body_quaternion_wxyz": [
+    0.5,
+    0.5,
+    0.5,
+    0.5
+  ],
+  "new_board_axis_mapping_in_body": {
+    "board_+X": "body_+Y",
+    "board_+Y": "body_+Z",
+    "board_+Z": "body_+X"
+  },
+  "firmware_config": "imu_mount_quat uses sensor-to-trunk [w,x,y,z], not an arbitrary PCB-frame rotation. q_sensor_to_trunk=q_board_to_trunk * q_sensor_to_board. The sensor-to-board package/firmware convention has not been verified here.",
+  "required_before_use": [
+    "Identify actual PCB revision and sensor component orientation",
+    "Compose sensor-to-board with the supplied mechanical board-to-trunk matrix",
+    "Keep imu_mount_verified=false until official tilt-direction verification/calibration succeeds",
+    "Do not copy the old default +90deg-Y mount unchanged",
+    "Do not copy board-to-body quaternion as sensor-to-body unless sensor axes are confirmed equal to PCB axes"
+  ],
+  "firmware_source": "Microduck-kissqy/microduck-hd1910/firmware/config/hd1910-calibration.template.toml: sensor-to-trunk convention, motion_enabled=false and imu_mount_verified=false",
+  "new_component_face_board_origin_CAD_trunk_mm": [
+    0,
+    -44.8,
+    -6
+  ]
+}
