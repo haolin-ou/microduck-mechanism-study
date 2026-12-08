@@ -1,5 +1,22 @@
 # Microduck mechanism study
 
+## Rev B 維修模組草案 · Modular maintenance CAD draft
+
+這一版將頭部、軀幹、頸部和腿部的維修件拆成獨立零件。請從[繁體中文說明與開源社群參考資料](cad/rev-b/#zh)下載模型。下圖為零位 CAD 裝配與分解視圖，列印及實機測試仍待完成。
+
+[Download the FreeCAD and STEP parts, assembly guide and community references](cad/rev-b/). The 36 maintenance-module instances fit around the original MicroDuck joint layout in the source zero pose. The images below show the CAD design. Printing and motion tests are still pending.
+
+![Rev B in its static reference assembly](cad/rev-b/views/assembly.png)
+
+金色為維修模組，灰色為參考硬體。下方兩圖分別展示頭部檢修件與軀幹板卡托架。
+
+**Static assembly.** Gold shows the maintenance modules. Grey shows the retained reference hardware. The downloadable assembly STEP contains the maintenance modules. [Assembly guide](cad/rev-b/ASSEMBLY_SEQUENCE.md)
+
+| 頭部檢修件 · Head service parts | 軀幹與板卡托架 · Trunk and board carriers |
+|---|---|
+| [![Head shell, front frame and camera cartridge in an exploded view](cad/rev-b/views/head.png)](cad/rev-b/head/) | [![Trunk with displaced side covers and board guards](cad/rev-b/views/trunk.png)](cad/rev-b/trunk/) |
+| The roof lifts away to expose the camera bridge and speaker cradle. | The side covers and front guards are offset to show how the carriers sit in the frame. |
+
 A recovered mechanical-redesign experiment and reproducible **offline evidence audit**. The full robot simulation is incomplete because generated scene/mesh files and final dynamics reports are missing. This release preserves that limitation rather than presenting the original README's historical successes as newly reproduced results.
 
 ## Simulation editor: visual walkthrough
@@ -78,7 +95,7 @@ The original source expects `D:/Microduck/designs/mechanical_robot/scene.xml`, g
 
 The parent project's retained records identify [Pollen Robotics microduck_rl](https://github.com/pollen-robotics/microduck_rl) at `cb70b792312d559a4da09064d92009079671815f` and [Rhoban BAM](https://github.com/Rhoban/bam) at `62bd8ce12154340be97e06f7f41a0ca8f116d967`. These are historical parent-project pins, not proof that this mechanical snapshot matches those versions exactly. The saved static model SHA-256 is `ec18d52f8ce09b845775400343ffc2480d7c546c846ea691e4ca4066d1eb75ef`; the configuration's regression-source SHA-256 is `6c3f32b4132dd33dc353b09700bb7de280709d25794b27d528c3938c8ffd04d7`.
 
-Preserve upstream authorship and licensing when restoring the external dependencies. This release redistributes no pretrained policy, upstream CAD binary or reference artwork, and grants no license to those assets. No retained local Git history establishes an exact upstream-to-local patch series. Original local files were copied unchanged; `source-manifest.json` provides content hashes. The physical duck video belongs to a separate pretrained-policy hardware test and is not included or substituted here.
+Preserve upstream authorship and licensing when restoring the external dependencies. The recovered simulation snapshot redistributes no pretrained policy, upstream CAD binary or reference artwork, and grants no license to those assets. No retained local Git history establishes an exact upstream-to-local patch series. Original local files were copied unchanged; `source-manifest.json` provides content hashes. The physical duck video belongs to a separate pretrained-policy hardware test and is not included or substituted here.
 
 ## Recovered predecessor: original-hardware shell experiment
 
