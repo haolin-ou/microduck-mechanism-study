@@ -2,11 +2,19 @@
 
 ## 實機組裝進度 · Physical build
 
-<a href="media/physical-prototype.jpg"><img src="media/physical-prototype.jpg" width="420" alt="MicroDuck 原型，白色頭殼、橘色鴨嘴與外露的腿部連桿 · MicroDuck prototype with a white head shell, orange bill and exposed leg linkages"></a>
+<a href="media/physical-prototype.jpg"><img src="media/physical-prototype.jpg" width="420" alt="MicroDuck 原型，白色頭殼與橘色鴨嘴已裝上機身，下方可見頸部伺服馬達及雙腿連桿。
 
-白色頭殼與橘色鴨嘴已裝上機身，照片中也能看到頸部伺服馬達及雙腿連桿。108 mm 折翼仍在 CAD 設計階段，尚未裝到這台原型上。
+The prototype has its white head shell and orange bill installed, with the neck servos and leg linkages visible below.
 
-The white head shell and orange bill are mounted on the prototype. The neck servos and leg linkages are visible below the head. The 108 mm folded wings are still a CAD design and await a physical fit check.
+## 圓潤基礎版 CAD · Rounded base CAD
+
+與上方實機外形相對應的無翼、無尾配置。 / The wingless, tailless configuration shown alongside the physical build.
+
+[下載 FreeCAD 整機與五件外殼 STEP · Download the assembly and shell parts](cad/rounded-base/)
+
+| 整機斜前方 · Front quarter | 側面輪廓 · Side profile |
+| --- | --- |
+| ![圓潤基礎版 · Rounded base assembly](cad/rounded-base/base.png) | ![基礎版側面 · Base side profile](cad/rounded-base/base-side.png) |
 
 ## 模擬編輯器 · Simulation editor
 
