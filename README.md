@@ -1,5 +1,15 @@
 # Microduck mechanism study
 
+## 實機組裝進度 · Physical build
+
+<a href="media/physical-prototype.jpg"><img src="media/physical-prototype.jpg" width="420" alt="MicroDuck 原型，白色頭殼、橘色鴨嘴與外露的腿部連桿 · MicroDuck prototype with a white head shell, orange bill and exposed leg linkages"></a>
+
+白色頭殼與橘色鴨嘴已裝上機身，照片中也能看到頸部伺服馬達及雙腿連桿。108 mm 折翼仍在 CAD 設計階段，尚未裝到這台原型上。
+
+The white head shell and orange bill are mounted on the prototype. The neck servos and leg linkages are visible below the head. The 108 mm folded wings are still a CAD design and await a physical fit check.
+
+## 模擬編輯器 · Simulation editor
+
 [English README](README.en.md) · [English editor launch guide](model_editor/README.en.md) · [English screenshot gallery](gallery/english/README.md)
 
 The English editor opens independently of the original Chinese interface. Preview mode exposes the parameter controls and JSON presets with a static historical robot image. Live walking and physics require the complete external simulation runtime described in the launch guide.
