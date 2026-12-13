@@ -1,5 +1,13 @@
 # Microduck mechanism study
 
+## 抬翼與可拆胸甲 · Raised wings and removable breast cover
+
+[新版 FreeCAD 整機、三件 STEP 與檢查結果 · Download the assembly, three STEP parts and test results](cad/raised-wings/)
+
+下排為新版。每側 37 個髖俯仰取樣均未檢出翼腿接觸。 / The lower row shows the revision. No wing–leg contact was detected at the 37 sampled hip pitch angles per side.
+
+![Previous and revised MicroDuck CAD](cad/raised-wings/comparison.png)
+
 ## 圓翼版 · Rounded wings
 
 [下載無尾整機、左右翼 STEP 與獨立尾羽改件 · Download the FreeCAD assembly, wing parts and optional tail revisions](cad/rounded-wings/)

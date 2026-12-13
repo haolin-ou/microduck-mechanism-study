@@ -1,0 +1,26 @@
+{
+  "adhesive_pad_gaps_mm": [
+    [
+      "Shell_right_shell",
+      253,
+      0.5592207641601554,
+      0.8617156066894509
+    ],
+    [
+      "Shell_left_shell",
+      253,
+      0.5777964324951164,
+      0.8736460723876931
+    ]
+  ],
+  "method": "VTK mesh surface intersections, base CAD plus new wings, neck_pitch -90 to +60 by 5 degrees, all other joints zero. No continuous motion or retention validation.",
+  "step_valid": true,
+  "solids": 1,
+  "volume_mm3": 9127.261694575911,
+  "wing_box_gaps_mm": [
+    1.1724058963188888,
+    1.6724058963188888
+  ],
+  "static": [],
+  "neck_pitch_5_deg": []
+}
