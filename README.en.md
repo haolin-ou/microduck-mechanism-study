@@ -1,5 +1,13 @@
 # Microduck mechanism study
 
+## 圓翼版 · Rounded wings
+
+[下載無尾整機、左右翼 STEP 與獨立尾羽改件 · Download the FreeCAD assembly, wing parts and optional tail revisions](cad/rounded-wings/)
+
+上排為原版，下排為圓翼版。 / Previous wings above, revised wings below. High hip pitch still causes contact in CAD.
+
+![MicroDuck wing comparison](cad/rounded-wings/MicroDuck.png)
+
 [Bilingual repository overview](README.md) · [English editor launch guide](model_editor/README.en.md) · [English screenshot gallery](gallery/english/README.md)
 
 The English editor opens independently of the original Chinese interface. Preview mode exposes the parameter controls and JSON presets with a static historical robot image. Live walking and physics require the complete external simulation runtime described in the launch guide.

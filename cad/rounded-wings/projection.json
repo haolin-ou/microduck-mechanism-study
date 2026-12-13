@@ -1,0 +1,28 @@
+{
+  "Left": {
+    "old": {
+      "length_mm": 108.0,
+      "height_mm": 45.306945564710205,
+      "side_area_mm2": 2952.125
+    },
+    "new": {
+      "length_mm": 108.0,
+      "height_mm": 45.49333863813368,
+      "side_area_mm2": 3107.9525
+    },
+    "area_ratio": 1.0527848583647372
+  },
+  "Right": {
+    "old": {
+      "length_mm": 108.0,
+      "height_mm": 45.306945564710205,
+      "side_area_mm2": 2952.15
+    },
+    "new": {
+      "length_mm": 108.0,
+      "height_mm": 45.49333863813368,
+      "side_area_mm2": 3108.0575
+    },
+    "area_ratio": 1.0528115102552376
+  }
+}

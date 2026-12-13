@@ -1,0 +1,75 @@
+{
+  "axis_mm": [
+    18.5,
+    70.7,
+    88.6
+  ],
+  "head_clearance_lower_bound_mm_neck_head_distance_limiting_part": [
+    [
+      -15,
+      -15,
+      2.0,
+      "BondedSaddle"
+    ],
+    [
+      -15,
+      0,
+      2.0,
+      "BondedSaddle"
+    ],
+    [
+      -15,
+      15,
+      2.0,
+      "BondedSaddle"
+    ],
+    [
+      0,
+      -15,
+      2.0,
+      "BondedSaddle"
+    ],
+    [
+      0,
+      0,
+      2.0,
+      "BondedSaddle"
+    ],
+    [
+      0,
+      15,
+      2.0,
+      "BondedSaddle"
+    ],
+    [
+      15,
+      -15,
+      1.312866240677982,
+      "TailRotor11"
+    ],
+    [
+      15,
+      0,
+      2.0,
+      "BondedSaddle"
+    ],
+    [
+      15,
+      15,
+      2.0,
+      "BondedSaddle"
+    ],
+    [
+      30,
+      -30,
+      0.0,
+      "BondedSaddle"
+    ]
+  ],
+  "tail_range_deg": [
+    -25,
+    25
+  ],
+  "method": "Head STL triangle vs STEP AABBs, 1 degree tail steps expanded by half-step chord. Other joints zero. Report capped at 2 mm.",
+  "changed_part_interferences_over_0_015_mm3_every_5_deg": []
+}

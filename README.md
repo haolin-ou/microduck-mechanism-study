@@ -1,8 +1,16 @@
 # Microduck mechanism study
 
+## 圓翼版 · Rounded wings
+
+[下載無尾整機、左右翼 STEP 與獨立尾羽改件 · Download the FreeCAD assembly, wing parts and optional tail revisions](cad/rounded-wings/)
+
+上排為原版，下排為圓翼版。 / Previous wings above, revised wings below. High hip pitch still causes contact in CAD.
+
+![MicroDuck wing comparison](cad/rounded-wings/MicroDuck.png)
+
 ## 實機組裝進度 · Physical build
 
-<a href="media/physical-prototype.jpg"><img src="media/physical-prototype.jpg" width="420" alt="MicroDuck 原型，白色頭殼與橘色鴨嘴已裝上機身，下方可見頸部伺服馬達及雙腿連桿。
+<a href="media/physical-prototype.jpg"><img src="media/physical-prototype.jpg" width="420" alt="MicroDuck 原型，白色頭殼與橘色鴨嘴已裝上機身，下方可見頸部伺服馬達及雙腿連桿。"></a>
 
 The prototype has its white head shell and orange bill installed, with the neck servos and leg linkages visible below.
 

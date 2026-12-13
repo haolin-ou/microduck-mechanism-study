@@ -1,0 +1,693 @@
+{
+  "wing_trunk_closed_triangle_contact": {
+    "Left": {
+      "actual_host_mesh_has_surface_intersection": false
+    },
+    "Right": {
+      "actual_host_mesh_has_surface_intersection": false
+    }
+  },
+  "zero_pose_all_assembly_surface_contacts": {
+    "Left": [],
+    "Right": []
+  },
+  "battery": {
+    "path_in_assembly_frame": "+Y, 0 to 80 mm straight translation",
+    "continuous_swept_aabb_gap_lower_bound_mm": {
+      "Left": 12.396936290992333,
+      "Right": 12.889118068946377
+    }
+  },
+  "pose_order": [
+    "hip yaw",
+    "hip roll",
+    "hip pitch",
+    "knee",
+    "ankle"
+  ],
+  "leg_checks": {
+    "left": {
+      "pitch_scan": {
+        "pose_count": 37,
+        "minimum_box_lower_bound_mm": 0.0,
+        "triangle_tests": 74,
+        "surface_contacts": [
+          {
+            "pose_degrees": [
+              0,
+              0,
+              60,
+              0,
+              0
+            ],
+            "wing": "Left",
+            "component": "R16_upper_leg_left"
+          },
+          {
+            "pose_degrees": [
+              0,
+              0,
+              60,
+              0,
+              0
+            ],
+            "wing": "Left",
+            "component": "R18_upper_leg_rigidity_plate"
+          },
+          {
+            "pose_degrees": [
+              0,
+              0,
+              65,
+              0,
+              0
+            ],
+            "wing": "Left",
+            "component": "R16_upper_leg_left"
+          },
+          {
+            "pose_degrees": [
+              0,
+              0,
+              65,
+              0,
+              0
+            ],
+            "wing": "Left",
+            "component": "R18_upper_leg_rigidity_plate"
+          },
+          {
+            "pose_degrees": [
+              0,
+              0,
+              70,
+              0,
+              0
+            ],
+            "wing": "Left",
+            "component": "R16_upper_leg_left"
+          },
+          {
+            "pose_degrees": [
+              0,
+              0,
+              70,
+              0,
+              0
+            ],
+            "wing": "Left",
+            "component": "R17_xl330"
+          },
+          {
+            "pose_degrees": [
+              0,
+              0,
+              70,
+              0,
+              0
+            ],
+            "wing": "Left",
+            "component": "R18_upper_leg_rigidity_plate"
+          },
+          {
+            "pose_degrees": [
+              0,
+              0,
+              75,
+              0,
+              0
+            ],
+            "wing": "Left",
+            "component": "R16_upper_leg_left"
+          },
+          {
+            "pose_degrees": [
+              0,
+              0,
+              75,
+              0,
+              0
+            ],
+            "wing": "Left",
+            "component": "R17_xl330"
+          },
+          {
+            "pose_degrees": [
+              0,
+              0,
+              75,
+              0,
+              0
+            ],
+            "wing": "Left",
+            "component": "R18_upper_leg_rigidity_plate"
+          },
+          {
+            "pose_degrees": [
+              0,
+              0,
+              80,
+              0,
+              0
+            ],
+            "wing": "Left",
+            "component": "R16_upper_leg_left"
+          },
+          {
+            "pose_degrees": [
+              0,
+              0,
+              80,
+              0,
+              0
+            ],
+            "wing": "Left",
+            "component": "R17_xl330"
+          },
+          {
+            "pose_degrees": [
+              0,
+              0,
+              80,
+              0,
+              0
+            ],
+            "wing": "Left",
+            "component": "R18_upper_leg_rigidity_plate"
+          },
+          {
+            "pose_degrees": [
+              0,
+              0,
+              85,
+              0,
+              0
+            ],
+            "wing": "Left",
+            "component": "R16_upper_leg_left"
+          },
+          {
+            "pose_degrees": [
+              0,
+              0,
+              85,
+              0,
+              0
+            ],
+            "wing": "Left",
+            "component": "R17_xl330"
+          },
+          {
+            "pose_degrees": [
+              0,
+              0,
+              85,
+              0,
+              0
+            ],
+            "wing": "Left",
+            "component": "R18_upper_leg_rigidity_plate"
+          },
+          {
+            "pose_degrees": [
+              0,
+              0,
+              90,
+              0,
+              0
+            ],
+            "wing": "Left",
+            "component": "R16_upper_leg_left"
+          },
+          {
+            "pose_degrees": [
+              0,
+              0,
+              90,
+              0,
+              0
+            ],
+            "wing": "Left",
+            "component": "R17_xl330"
+          },
+          {
+            "pose_degrees": [
+              0,
+              0,
+              90,
+              0,
+              0
+            ],
+            "wing": "Left",
+            "component": "R18_upper_leg_rigidity_plate"
+          },
+          {
+            "pose_degrees": [
+              0,
+              0,
+              90,
+              0,
+              0
+            ],
+            "wing": "Left",
+            "component": "R19_seeed_bearing__configuration__22x16x4"
+          },
+          {
+            "pose_degrees": [
+              0,
+              0,
+              90,
+              0,
+              0
+            ],
+            "wing": "Left",
+            "component": "R21_leg"
+          },
+          {
+            "pose_degrees": [
+              0,
+              0,
+              90,
+              0,
+              0
+            ],
+            "wing": "Left",
+            "component": "R22_xl330"
+          }
+        ]
+      },
+      "neutral": {
+        "pose_count": 1,
+        "minimum_box_lower_bound_mm": 14.71356635680981,
+        "triangle_tests": 0,
+        "surface_contacts": []
+      },
+      "moderate_hip_combinations": {
+        "pose_count": 27,
+        "minimum_box_lower_bound_mm": 0.0,
+        "triangle_tests": 24,
+        "surface_contacts": []
+      },
+      "representative_gait": {
+        "pose_count": 4,
+        "minimum_box_lower_bound_mm": 0.0,
+        "triangle_tests": 7,
+        "surface_contacts": []
+      },
+      "individual_stock_hip_extremes": {
+        "pose_count": 6,
+        "minimum_box_lower_bound_mm": 0.0,
+        "triangle_tests": 11,
+        "surface_contacts": [
+          {
+            "pose_degrees": [
+              0,
+              0,
+              90,
+              0,
+              0
+            ],
+            "wing": "Left",
+            "component": "R16_upper_leg_left"
+          },
+          {
+            "pose_degrees": [
+              0,
+              0,
+              90,
+              0,
+              0
+            ],
+            "wing": "Left",
+            "component": "R17_xl330"
+          },
+          {
+            "pose_degrees": [
+              0,
+              0,
+              90,
+              0,
+              0
+            ],
+            "wing": "Left",
+            "component": "R18_upper_leg_rigidity_plate"
+          },
+          {
+            "pose_degrees": [
+              0,
+              0,
+              90,
+              0,
+              0
+            ],
+            "wing": "Left",
+            "component": "R19_seeed_bearing__configuration__22x16x4"
+          },
+          {
+            "pose_degrees": [
+              0,
+              0,
+              90,
+              0,
+              0
+            ],
+            "wing": "Left",
+            "component": "R21_leg"
+          },
+          {
+            "pose_degrees": [
+              0,
+              0,
+              90,
+              0,
+              0
+            ],
+            "wing": "Left",
+            "component": "R22_xl330"
+          }
+        ]
+      }
+    },
+    "right": {
+      "pitch_scan": {
+        "pose_count": 37,
+        "minimum_box_lower_bound_mm": 0.0,
+        "triangle_tests": 74,
+        "surface_contacts": [
+          {
+            "pose_degrees": [
+              0,
+              0,
+              -90,
+              0,
+              0
+            ],
+            "wing": "Right",
+            "component": "R59_xl330"
+          },
+          {
+            "pose_degrees": [
+              0,
+              0,
+              -90,
+              0,
+              0
+            ],
+            "wing": "Right",
+            "component": "R60_seeed_bearing__configuration__22x16x4"
+          },
+          {
+            "pose_degrees": [
+              0,
+              0,
+              -90,
+              0,
+              0
+            ],
+            "wing": "Right",
+            "component": "R61_upper_leg_rigidity_plate"
+          },
+          {
+            "pose_degrees": [
+              0,
+              0,
+              -90,
+              0,
+              0
+            ],
+            "wing": "Right",
+            "component": "R62_upper_leg_right"
+          },
+          {
+            "pose_degrees": [
+              0,
+              0,
+              -90,
+              0,
+              0
+            ],
+            "wing": "Right",
+            "component": "R64_xl330"
+          },
+          {
+            "pose_degrees": [
+              0,
+              0,
+              -85,
+              0,
+              0
+            ],
+            "wing": "Right",
+            "component": "R59_xl330"
+          },
+          {
+            "pose_degrees": [
+              0,
+              0,
+              -85,
+              0,
+              0
+            ],
+            "wing": "Right",
+            "component": "R61_upper_leg_rigidity_plate"
+          },
+          {
+            "pose_degrees": [
+              0,
+              0,
+              -85,
+              0,
+              0
+            ],
+            "wing": "Right",
+            "component": "R62_upper_leg_right"
+          },
+          {
+            "pose_degrees": [
+              0,
+              0,
+              -80,
+              0,
+              0
+            ],
+            "wing": "Right",
+            "component": "R59_xl330"
+          },
+          {
+            "pose_degrees": [
+              0,
+              0,
+              -80,
+              0,
+              0
+            ],
+            "wing": "Right",
+            "component": "R61_upper_leg_rigidity_plate"
+          },
+          {
+            "pose_degrees": [
+              0,
+              0,
+              -80,
+              0,
+              0
+            ],
+            "wing": "Right",
+            "component": "R62_upper_leg_right"
+          },
+          {
+            "pose_degrees": [
+              0,
+              0,
+              -75,
+              0,
+              0
+            ],
+            "wing": "Right",
+            "component": "R59_xl330"
+          },
+          {
+            "pose_degrees": [
+              0,
+              0,
+              -75,
+              0,
+              0
+            ],
+            "wing": "Right",
+            "component": "R61_upper_leg_rigidity_plate"
+          },
+          {
+            "pose_degrees": [
+              0,
+              0,
+              -75,
+              0,
+              0
+            ],
+            "wing": "Right",
+            "component": "R62_upper_leg_right"
+          },
+          {
+            "pose_degrees": [
+              0,
+              0,
+              -70,
+              0,
+              0
+            ],
+            "wing": "Right",
+            "component": "R59_xl330"
+          },
+          {
+            "pose_degrees": [
+              0,
+              0,
+              -70,
+              0,
+              0
+            ],
+            "wing": "Right",
+            "component": "R61_upper_leg_rigidity_plate"
+          },
+          {
+            "pose_degrees": [
+              0,
+              0,
+              -70,
+              0,
+              0
+            ],
+            "wing": "Right",
+            "component": "R62_upper_leg_right"
+          },
+          {
+            "pose_degrees": [
+              0,
+              0,
+              -65,
+              0,
+              0
+            ],
+            "wing": "Right",
+            "component": "R61_upper_leg_rigidity_plate"
+          },
+          {
+            "pose_degrees": [
+              0,
+              0,
+              -65,
+              0,
+              0
+            ],
+            "wing": "Right",
+            "component": "R62_upper_leg_right"
+          },
+          {
+            "pose_degrees": [
+              0,
+              0,
+              -60,
+              0,
+              0
+            ],
+            "wing": "Right",
+            "component": "R61_upper_leg_rigidity_plate"
+          },
+          {
+            "pose_degrees": [
+              0,
+              0,
+              -60,
+              0,
+              0
+            ],
+            "wing": "Right",
+            "component": "R62_upper_leg_right"
+          }
+        ]
+      },
+      "neutral": {
+        "pose_count": 1,
+        "minimum_box_lower_bound_mm": 14.89004190061061,
+        "triangle_tests": 0,
+        "surface_contacts": []
+      },
+      "moderate_hip_combinations": {
+        "pose_count": 27,
+        "minimum_box_lower_bound_mm": 0.0,
+        "triangle_tests": 24,
+        "surface_contacts": []
+      },
+      "representative_gait": {
+        "pose_count": 4,
+        "minimum_box_lower_bound_mm": 0.0,
+        "triangle_tests": 10,
+        "surface_contacts": []
+      },
+      "individual_stock_hip_extremes": {
+        "pose_count": 6,
+        "minimum_box_lower_bound_mm": 0.0,
+        "triangle_tests": 11,
+        "surface_contacts": [
+          {
+            "pose_degrees": [
+              0,
+              0,
+              -90,
+              0,
+              0
+            ],
+            "wing": "Right",
+            "component": "R59_xl330"
+          },
+          {
+            "pose_degrees": [
+              0,
+              0,
+              -90,
+              0,
+              0
+            ],
+            "wing": "Right",
+            "component": "R60_seeed_bearing__configuration__22x16x4"
+          },
+          {
+            "pose_degrees": [
+              0,
+              0,
+              -90,
+              0,
+              0
+            ],
+            "wing": "Right",
+            "component": "R61_upper_leg_rigidity_plate"
+          },
+          {
+            "pose_degrees": [
+              0,
+              0,
+              -90,
+              0,
+              0
+            ],
+            "wing": "Right",
+            "component": "R62_upper_leg_right"
+          },
+          {
+            "pose_degrees": [
+              0,
+              0,
+              -90,
+              0,
+              0
+            ],
+            "wing": "Right",
+            "component": "R64_xl330"
+          }
+        ]
+      }
+    }
+  },
+  "method": "Per named pose: transform each CAD triangle-mesh leg component neutral AABB by its MJCF joint-frame delta. All overlapping candidate boxes get VTK triangle contact filtering on 0.12 mm tessellation of native CAD solid surfaces. Both wings tested against each moving leg. Other leg and head stay neutral. Discrete poses do not certify intermediate or fully combined joint ranges."
+}
