@@ -1,0 +1,42 @@
+{
+  "2": {
+    "body_covered_pct": 30.41,
+    "wing_above_roof_pct": 60.7,
+    "outer_x_mm": 51.99,
+    "tip_x_mm": 32.51,
+    "z_range": [
+      38.48880327592857,
+      82.31179810414382
+    ]
+  },
+  "3": {
+    "body_covered_pct": 3.6,
+    "wing_above_roof_pct": 92.85,
+    "outer_x_mm": 57.42,
+    "tip_x_mm": 46.54,
+    "z_range": [
+      45.82179643768765,
+      86.41082935820104
+    ]
+  },
+  "4": {
+    "body_covered_pct": 5.48,
+    "wing_above_roof_pct": 84.64,
+    "outer_x_mm": 56.9,
+    "tip_x_mm": 46.7,
+    "z_range": [
+      45.82179643768816,
+      81.21276596590972
+    ]
+  },
+  "5": {
+    "body_covered_pct": 72.12,
+    "wing_above_roof_pct": 0.0,
+    "outer_x_mm": 47.45,
+    "tip_x_mm": 23.42,
+    "z_range": [
+      25.2312207954239,
+      58.51165348578767
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "before_mm3": 9127.26169458695,
+  "after_mm3": 6019.139423860003,
+  "reduction_pct": 34.05317361033116,
+  "cavity_clearance_before_windows_mm": 1.3207856560409577,
+  "nearest": [
+    [
+      [
+        20.4,
+        -21.917822918409136,
+        31.328451238028688
+      ],
+      [
+        19.450285626497596,
+        -21.912749686267976,
+        32.246324660828705
+      ]
+    ],
+    [
+      [
+        -20.4,
+        -21.917822918409115,
+        31.328451238028688
+      ],
+      [
+        -19.450285626497795,
+        -21.91274968626795,
+        32.24632466082864
+      ]
+    ]
+  ],
+  "raw_step_BOP": [
+    "Error in Face: BOPAlgo_InvalidCurveOnSurface",
+    "Error in Edge: BOPAlgo_InvalidCurveOnSurface"
+  ],
+  "brep_BOP": "pass",
+  "brep_minimum_tolerance_mm": 1e-05,
+  "step_closed": true,
+  "shells": 1,
+  "step_volume_mm3": 6019.139423910316
+}

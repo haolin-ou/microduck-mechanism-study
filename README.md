@@ -1,5 +1,13 @@
 # Microduck mechanism study
 
+## MicroDuck V5 · 貼身收翼 / Folded wings
+
+[下載整機、四件零件和姿態記錄 / Download CAD and pose checks](cad/folded-wings-v5/)
+
+外觀研究版，171 組延伸姿態有 62 組接觸。 / Static design study with contact in 62 of 171 extended poses.
+
+![V5 front, side and rear](cad/folded-wings-v5/fit.png)
+
 ## 抬翼與可拆胸甲 · Raised wings and removable breast cover
 
 [新版 FreeCAD 整機、三件 STEP 與檢查結果 · Download the assembly, three STEP parts and test results](cad/raised-wings/)

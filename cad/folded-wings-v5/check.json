@@ -1,0 +1,29 @@
+{
+  "valid": true,
+  "solids": 1,
+  "volume_mm3": 3113.2849265419145,
+  "bounds": [
+    [
+      -37.07523577902461,
+      -104.04027827568046,
+      117.74687568460064
+    ],
+    [
+      37.07523689941539,
+      -81.2783800920031,
+      127.09590479646859
+    ]
+  ],
+  "bond_gap_y_mm": [
+    0.39047999999999805,
+    0.3914400000000032
+  ],
+  "nominal_bond_z": [
+    120.5,
+    124.3
+  ],
+  "static_intersections": [],
+  "estimated_jaw_intersections": [],
+  "method": "VTK surface intersection against base and updated wings. Estimated opening 0..30 deg by 1 around X axis through y=-27.1 z=136.3 mm excluding R48_jaw and R40_jaw_soft. No separate joint in model. Angle measured downward from horizontal at y=-85.9 z=140.1 (bottom of lens box), actual optics unknown.",
+  "angle_deg": 43.21580721133358
+}
