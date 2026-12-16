@@ -1,6 +1,6 @@
 # Microduck Simulation & Design Lab
 
-[机械与外观设计 · CAD](cad/) · [参数编辑器 · Editor](model_editor/README.en.md) · [步态与负重 · Gait](gait/) · [English](README.en.md)
+[外观 · Design](visual-design/) · [外壳适配 · Fit](shell-fit/) · [机械 · CAD](cad/) · [参数编辑器 · Editor](model_editor/README.en.md) · [步态与负重 · Gait](gait/) · [English](README.en.md)
 
 ## Can Microduck walk with a 20 g shell?
 
@@ -28,6 +28,16 @@ The top row shows heading feedback alone. The bottom row adds a 0.40 m/s command
 Use [model_editor](model_editor/) for editor development. The copy under gait/experiments/mass-payload is a frozen snapshot for historical checks. Run `python -B audit_evidence.py` at the repository root and `python -B tools/audit.py` inside `gait/`. For physics runs follow the [standalone validation guide](gait/experiments/gait-validation/).
 
 [弯腿双足机器人 · Curved-leg Walking Lab](https://github.com/haolin-ou/curved-leg-walking-lab) explores a different leg joint layout in MuJoCo.
+
+## From Blender concepts to shell fit
+
+| [毛绒造型 · Plush concept](visual-design/) | [装配预览 · Assembly](shell-fit/assets/plush-shell-export/) | [离地间隙 · Clearance](shell-fit/) |
+| :---: | :---: | :---: |
+| [![Shark hood concept](visual-design/shark_duck_final/output/standing.png)](visual-design/shark_duck_final/output/standing.png) | [![Historical assembly preview](shell-fit/assets/plush-shell-export/preview-historical.png)](shell-fit/assets/plush-shell-export/preview-historical.png) | [![Foot shell clearance across 22 poses](shell-fit/figures/historical-floor-clearance.png)](shell-fit/figures/historical-floor-clearance.png) |
+
+The Blender concept at left is shown alongside an archived assembly and a clearance check. Across 22 saved poses, the foot shell reached 10.77 mm below ground. Fit remains unresolved. The 20 g walking trials above used a separate simplified shell.
+
+[设计迭代 · Design history](visual-design/EARLY_ITERATIONS.md) · [Blender 下载 · Original releases](https://github.com/haolin-ou/duck-visual-design-study/releases/tag/recovered-blender-scenes-2026-12-03) · [干涉记录 · Intersection counts](shell-fit/figures/historical-crossing-records.png)
 
 ## MicroDuck V5 · 貼身收翼 / Folded wings
 
