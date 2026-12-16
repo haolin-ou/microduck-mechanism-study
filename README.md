@@ -2,18 +2,32 @@
 
 [机械与外观设计 · CAD](cad/) · [参数编辑器 · Editor](model_editor/README.en.md) · [步态与负重 · Gait](gait/) · [English](README.en.md)
 
-## 加配重后，鸭子还能走吗？ / Walking with added mass
+## 加上 20 克外壳，还能走吗？
 
-| 实验 / Experiment | 结果 / Findings |
-| --- | --- |
-| [20 g 躯干测试壳 · Shell comparison](gait/experiments/gait-validation/REPORT.md) · [Replay](gait/experiments/gait-validation/replay/paired_seed_0_1x.gif) | 原装和带壳各通过 3/3 次基线仿真。Both configurations passed all three baseline trials. The simple test shell adds mass, inertia and contact geometry. It differs from the V5 CAD below. |
-| [起步优化 · Startup](gait/experiments/gait-validation/README.en.md) | 起步首秒提高速度指令，14 次仿真均在 0.40 秒首次合格抬脚，侧向漂移通常增大。All 14 trials reached first qualifying foot lift at 0.40 s, generally with more lateral drift. |
-| [20 g 嘴部负重 · Mouth payload](gait/experiments/mass-payload/) | 历史仿真使用可释放的固定约束。The simulated grip uses a weld. Hardware carrying capacity remains unmeasured. |
-| [企鹅步态 · Penguin gait](gait/experiments/penguin/) · [外观行走 · Costume](gait/experiments/costume-visual/) | 早期实验单独存档。The visual costume adds no mass or contact. |
+**能。在 MuJoCo 中，原装和带壳各通过 3 次基线试验。** 左侧是原装机，右侧加装了参与碰撞的 20 g 测试壳。这个壳是简化的盒形模型，与下方 V5 外壳的形状不同。
+
+<p align="center"><a href="gait/experiments/gait-validation/replay/paired_seed_0_1x.gif"><img src="gait/experiments/gait-validation/replay/paired_seed_0_1x.gif" width="800" alt="MuJoCo replay of the stock robot on the left and the 20 g test shell on the right"></a></p>
+
+[实验报告 · Report](gait/experiments/gait-validation/REPORT.md) · [步态分解 · Frames](gait/experiments/gait-validation/replay/contact_sheet_seed_0.png) · [仿真复现 · Run the simulation](gait/experiments/gait-validation/README.md) · [署名与许可 · CC BY-NC-SA 4.0](gait/experiments/gait-validation/THIRD_PARTY.md)
+
+### 带壳起步对比
+
+上排使用航向反馈，下排在起步首秒发送 0.40 m/s 的速度指令。采用新指令的 14 次仿真中，原装和带壳各 7 次，都在起步后 0.40 秒首次达到抬脚标准，但侧向漂移通常更大。点击下图查看带壳回放。
+
+[![Heading feedback and one-second launch pulse, with left and right foot lifts](gait/experiments/gait-validation/replay/contact_sheet_seed_0_startup_shell.png)](gait/experiments/gait-validation/replay/paired_seed_0_1x_startup_shell.gif)
+
+### 实机组装与另外两组仿真
+
+| 实机组装 | 嘴部负重仿真 | 外观行走仿真 |
+| :---: | :---: | :---: |
+| <a href="media/physical-prototype.jpg"><img src="media/physical-prototype.jpg" height="190" alt="White head shell and orange bill on the physical prototype"></a> | <a href="gait/experiments/mass-payload/"><img src="gait/experiments/mass-payload/evidence/holding-scene.png" height="190" alt="Simulated mouth payload"></a> | <a href="gait/experiments/costume-visual/"><img src="gait/media/costume-preview.gif" height="190" alt="Costume walking in MuJoCo"></a> |
+| 已装头壳和鸭嘴，可见颈部舵机与腿部连杆。 | 嘴部用可释放的固定约束夹持 20 g 物体，实机负重能力待测。 | 外观模型随机器人行走，不增加质量或碰撞。 |
+
+[企鹅步态 · Penguin gait](gait/experiments/penguin/) · [更多实验 · Experiment archive](gait/) · [编辑器 · Editor](model_editor/)
 
 Use [model_editor](model_editor/) for editor development. The copy under gait/experiments/mass-payload is a frozen snapshot for historical checks. Run `python -B audit_evidence.py` at the repository root and `python -B tools/audit.py` inside `gait/`. For physics runs follow the [standalone validation guide](gait/experiments/gait-validation/).
 
-[弯腿双足机器人 · Curved-leg Walking Lab](https://github.com/haolin-ou/curved-leg-walking-lab) is a separate MuJoCo study with a different joint layout.
+[弯腿双足机器人 · Curved-leg Walking Lab](https://github.com/haolin-ou/curved-leg-walking-lab) explores a different leg joint layout in MuJoCo.
 
 ## MicroDuck V5 · 貼身收翼 / Folded wings
 
@@ -38,12 +52,6 @@ Use [model_editor](model_editor/) for editor development. The copy under gait/ex
 上排為原版，下排為圓翼版。 / Previous wings above, revised wings below. High hip pitch still causes contact in CAD.
 
 ![MicroDuck wing comparison](cad/rounded-wings/MicroDuck.png)
-
-## 實機組裝進度 · Physical build
-
-<a href="media/physical-prototype.jpg"><img src="media/physical-prototype.jpg" width="420" alt="MicroDuck 原型，白色頭殼與橘色鴨嘴已裝上機身，下方可見頸部伺服馬達及雙腿連桿。"></a>
-
-The prototype has its white head shell and orange bill installed, with the neck servos and leg linkages visible below.
 
 ## 圓潤基礎版 CAD · Rounded base CAD
 

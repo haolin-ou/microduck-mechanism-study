@@ -2,18 +2,32 @@
 
 [机械与外观设计 · CAD](cad/) · [参数编辑器 · Editor](model_editor/README.en.md) · [步态与负重 · Gait](gait/) · [English](README.en.md)
 
-## 加配重后，鸭子还能走吗？ / Walking with added mass
+## Can Microduck walk with a 20 g shell?
 
-| 实验 / Experiment | 结果 / Findings |
-| --- | --- |
-| [20 g 躯干测试壳 · Shell comparison](gait/experiments/gait-validation/REPORT.md) · [Replay](gait/experiments/gait-validation/replay/paired_seed_0_1x.gif) | 原装和带壳各通过 3/3 次基线仿真。Both configurations passed all three baseline trials. The simple test shell adds mass, inertia and contact geometry. It differs from the V5 CAD below. |
-| [起步优化 · Startup](gait/experiments/gait-validation/README.en.md) | 起步首秒提高速度指令，14 次仿真均在 0.40 秒首次合格抬脚，侧向漂移通常增大。All 14 trials reached first qualifying foot lift at 0.40 s, generally with more lateral drift. |
-| [20 g 嘴部负重 · Mouth payload](gait/experiments/mass-payload/) | 历史仿真使用可释放的固定约束。The simulated grip uses a weld. Hardware carrying capacity remains unmeasured. |
-| [企鹅步态 · Penguin gait](gait/experiments/penguin/) · [外观行走 · Costume](gait/experiments/costume-visual/) | 早期实验单独存档。The visual costume adds no mass or contact. |
+**Both configurations passed all three baseline trials in MuJoCo.** The left side shows the stock robot. The right side adds a 20 g box shell with contact geometry and inertia. The V5 design below has a different shape.
+
+<p align="center"><a href="gait/experiments/gait-validation/replay/paired_seed_0_1x.gif"><img src="gait/experiments/gait-validation/replay/paired_seed_0_1x.gif" width="800" alt="MuJoCo replay of the stock robot on the left and the 20 g test shell on the right"></a></p>
+
+[实验报告 · Report](gait/experiments/gait-validation/REPORT.en.md) · [步态分解 · Frames](gait/experiments/gait-validation/replay/contact_sheet_seed_0.png) · [仿真复现 · Run the simulation](gait/experiments/gait-validation/README.en.md) · [署名与许可 · CC BY-NC-SA 4.0](gait/experiments/gait-validation/THIRD_PARTY.md)
+
+### Starting with the shell attached
+
+The top row shows heading feedback alone. The bottom row adds a 0.40 m/s command for the first second. Across seven stock and seven shell trials, the first qualifying foot lift occurred 0.40 s after command onset. Lateral drift generally increased. Select the image for the shell replay.
+
+[![Heading feedback and one-second launch pulse, with left and right foot lifts](gait/experiments/gait-validation/replay/contact_sheet_seed_0_startup_shell.png)](gait/experiments/gait-validation/replay/paired_seed_0_1x_startup_shell.gif)
+
+### Physical build and two separate simulations
+
+| Physical prototype | Mouth payload | Costume replay |
+| :---: | :---: | :---: |
+| <a href="media/physical-prototype.jpg"><img src="media/physical-prototype.jpg" height="190" alt="White head shell and orange bill on the physical prototype"></a> | <a href="gait/experiments/mass-payload/"><img src="gait/experiments/mass-payload/evidence/holding-scene.png" height="190" alt="Simulated mouth payload"></a> | <a href="gait/experiments/costume-visual/"><img src="gait/media/costume-preview.gif" height="190" alt="Costume walking in MuJoCo"></a> |
+| The head shell and bill are installed. Neck servos and leg linkages are visible. | A releasable weld holds a 20 g object. Physical capacity remains unmeasured. | The visual costume moves with the robot without adding mass or contact. |
+
+[企鹅步态 · Penguin gait](gait/experiments/penguin/) · [更多实验 · Experiment archive](gait/) · [编辑器 · Editor](model_editor/)
 
 Use [model_editor](model_editor/) for editor development. The copy under gait/experiments/mass-payload is a frozen snapshot for historical checks. Run `python -B audit_evidence.py` at the repository root and `python -B tools/audit.py` inside `gait/`. For physics runs follow the [standalone validation guide](gait/experiments/gait-validation/).
 
-[弯腿双足机器人 · Curved-leg Walking Lab](https://github.com/haolin-ou/curved-leg-walking-lab) is a separate MuJoCo study with a different joint layout.
+[弯腿双足机器人 · Curved-leg Walking Lab](https://github.com/haolin-ou/curved-leg-walking-lab) explores a different leg joint layout in MuJoCo.
 
 ## MicroDuck V5 · 貼身收翼 / Folded wings
 
