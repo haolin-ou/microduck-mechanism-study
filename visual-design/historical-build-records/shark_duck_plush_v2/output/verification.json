@@ -1,0 +1,35 @@
+{
+  "verifiedAt": "2026-10-13T12:40:33.011949+00:00",
+  "blend_reopened": true,
+  "reference_packed": true,
+  "native_curve_objects": 49,
+  "hair_strands": 626700,
+  "body_hair_length_95_percentile_mm": 28.63431181758642,
+  "images": {
+    "standing.png": {
+      "size": [
+        1800,
+        1800
+      ],
+      "bytes": 3015752
+    },
+    "small-step.png": {
+      "size": [
+        1800,
+        1800
+      ],
+      "bytes": 2748375
+    }
+  },
+  "scenes": [
+    "01 参考图重做 · 长绒小黄鸭",
+    "02 参考图重做 · 小步抬脚"
+  ],
+  "foot_lift_metres": [
+    0.01599999889731407,
+    0.0,
+    0.020999997854232788
+  ],
+  "sha256": "f2d225eaf53b48f355cfc178e99c473616d4c8c5b17966659dd55b5a92d63b90",
+  "physical_simulation_verified": false
+}

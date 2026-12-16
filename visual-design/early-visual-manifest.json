@@ -1,0 +1,114 @@
+[
+  {
+    "path": "shark_duck_blender/build_shark_duck.py",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_blender/build_shark_duck.py",
+    "source_sha256": "3298ae4c98615d806a05ecc6696a54bb2311e06715b9cf2e137c7961e5a81792",
+    "published_sha256": "3298ae4c98615d806a05ecc6696a54bb2311e06715b9cf2e137c7961e5a81792",
+    "bytes": 19672,
+    "changes": []
+  },
+  {
+    "path": "shark_duck_blender/output/small-step-preview.png",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_blender/output/small-step-preview.png",
+    "source_sha256": "d1f69f3ce495f353d0bd0fe5f321d7ce1890a583c06900dc5be14316921969ba",
+    "published_sha256": "d1f69f3ce495f353d0bd0fe5f321d7ce1890a583c06900dc5be14316921969ba",
+    "bytes": 574073,
+    "changes": []
+  },
+  {
+    "path": "shark_duck_blender/output/small-step.png",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_blender/output/small-step.png",
+    "source_sha256": "89f4f26d6a9442ded4bcc7dedadcf994653088037e0c3e8cacbbfeb96874ecd1",
+    "published_sha256": "89f4f26d6a9442ded4bcc7dedadcf994653088037e0c3e8cacbbfeb96874ecd1",
+    "bytes": 2260135,
+    "changes": []
+  },
+  {
+    "path": "shark_duck_blender/output/standing-preview.png",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_blender/output/standing-preview.png",
+    "source_sha256": "4de3c4b33edd103ed3c50da5d9104c3e0d5c91c0db5b7e4a2e2e825be7c5a072",
+    "published_sha256": "4de3c4b33edd103ed3c50da5d9104c3e0d5c91c0db5b7e4a2e2e825be7c5a072",
+    "bytes": 603461,
+    "changes": []
+  },
+  {
+    "path": "shark_duck_blender/output/standing.png",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_blender/output/standing.png",
+    "source_sha256": "55f76cf9ca3b1bcb9d65a1a1a50ae561f280eecb88d93b6201b41c4655d3ffed",
+    "published_sha256": "55f76cf9ca3b1bcb9d65a1a1a50ae561f280eecb88d93b6201b41c4655d3ffed",
+    "bytes": 2380738,
+    "changes": []
+  },
+  {
+    "path": "shark_duck_blender/verify_delivery.py",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_blender/verify_delivery.py",
+    "source_sha256": "88519454557076729d21d636f991d18d09cb77ae00cec46dee809209b4e06cf0",
+    "published_sha256": "88519454557076729d21d636f991d18d09cb77ae00cec46dee809209b4e06cf0",
+    "bytes": 2496,
+    "changes": []
+  },
+  {
+    "path": "shark_duck_reference_v3/build_reference.py",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_reference_v3/build_reference.py",
+    "source_sha256": "e6badd28addb8175a97eee94a3e99140b1bc7a3dace3cc0a0c2dc81de2a90209",
+    "published_sha256": "e6badd28addb8175a97eee94a3e99140b1bc7a3dace3cc0a0c2dc81de2a90209",
+    "bytes": 24962,
+    "changes": []
+  },
+  {
+    "path": "shark_duck_reference_v3/finish_detail.py",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_reference_v3/finish_detail.py",
+    "source_sha256": "622f7bc7b8aca2ae937bcf2c38fc0d4b694f07d47cd97cd1d1a654c21413a611",
+    "published_sha256": "622f7bc7b8aca2ae937bcf2c38fc0d4b694f07d47cd97cd1d1a654c21413a611",
+    "bytes": 2001,
+    "changes": []
+  },
+  {
+    "path": "shark_duck_reference_v3/output/preview.png",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_reference_v3/output/preview.png",
+    "source_sha256": "b02655ac38ca998159b4ae9ae29c4478e89cfc014c180f2c76db82d78fe81784",
+    "published_sha256": "b02655ac38ca998159b4ae9ae29c4478e89cfc014c180f2c76db82d78fe81784",
+    "bytes": 915094,
+    "changes": []
+  },
+  {
+    "path": "shark_duck_reference_v3/output/side-preview.png",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_reference_v3/output/side-preview.png",
+    "source_sha256": "57b47fb539135a18cd509b7a317d6bd8602f74e4f4040c62e67e5df7f8f9dfe2",
+    "published_sha256": "57b47fb539135a18cd509b7a317d6bd8602f74e4f4040c62e67e5df7f8f9dfe2",
+    "bytes": 839406,
+    "changes": []
+  },
+  {
+    "path": "shark_duck_reference_v3/output/small-step.png",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_reference_v3/output/small-step.png",
+    "source_sha256": "cc490cffa9045de8a3e583bed5f22bb2b253c0f37ff53bc527f4bf270f8fd1d4",
+    "published_sha256": "cc490cffa9045de8a3e583bed5f22bb2b253c0f37ff53bc527f4bf270f8fd1d4",
+    "bytes": 2803335,
+    "changes": []
+  },
+  {
+    "path": "shark_duck_reference_v3/output/standing.png",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_reference_v3/output/standing.png",
+    "source_sha256": "74bb0c4296379ee9d62aa9054f9fa4772709590b42a786a6b2a2bf9efac70585",
+    "published_sha256": "74bb0c4296379ee9d62aa9054f9fa4772709590b42a786a6b2a2bf9efac70585",
+    "bytes": 2998500,
+    "changes": []
+  },
+  {
+    "path": "shark_duck_reference_v3/refine_side.py",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_reference_v3/refine_side.py",
+    "source_sha256": "c8f11754de1767e473934b07e6c8f2a14d96a312c2c7603d7cbb9ba5fb16f5bb",
+    "published_sha256": "c8f11754de1767e473934b07e6c8f2a14d96a312c2c7603d7cbb9ba5fb16f5bb",
+    "bytes": 1542,
+    "changes": []
+  },
+  {
+    "path": "shark_duck_reference_v3/verify_delivery.py",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_reference_v3/verify_delivery.py",
+    "source_sha256": "da63a57b7822034c654b644e0a61b5d4a61bb9244c18279e88bb9e318fa1fbcd",
+    "published_sha256": "da63a57b7822034c654b644e0a61b5d4a61bb9244c18279e88bb9e318fa1fbcd",
+    "bytes": 2349,
+    "changes": []
+  }
+]

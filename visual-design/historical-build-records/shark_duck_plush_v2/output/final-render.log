@@ -1,0 +1,832 @@
+Blender 4.5.4 LTS (hash b3efe983cc58 built 2025-10-28 14:22:47)
+Warning: Path 'E:\4.5\datafiles\assets\brushes\essentials_brushes-gp_draw.blend' cannot be made relative for Material 'Dots Stroke'
+Warning: Path 'E:\4.5\datafiles\assets\brushes\essentials_brushes-gp_draw.blend' cannot be made relative for Material 'Material'
+Fra:1 Mem:646.86M (Peak 646.86M) | Time:00:00.26 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 身体 · 矮圆棉花肚
+Fra:1 Mem:647.38M (Peak 647.38M) | Time:00:00.26 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 身体 · 矮圆棉花肚 · 毛绒曲线
+Fra:1 Mem:683.62M (Peak 683.62M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 脸 · 小圆脸颊
+Fra:1 Mem:684.14M (Peak 684.14M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 脸 · 小圆脸颊 · 毛绒曲线
+Fra:1 Mem:698.64M (Peak 698.64M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 左眼 · 细棕边
+Fra:1 Mem:699.01M (Peak 699.01M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 左眼 · 黑亮圆眼
+Fra:1 Mem:699.39M (Peak 699.39M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 右眼 · 细棕边
+Fra:1 Mem:699.77M (Peak 699.77M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 右眼 · 黑亮圆眼
+Fra:1 Mem:700.40M (Peak 700.40M) | Time:00:00.46 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 左刺绣鳃 0
+Fra:1 Mem:700.59M (Peak 700.59M) | Time:00:00.46 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 小嘴 · 蜜桃上喙
+Fra:1 Mem:701.11M (Peak 701.11M) | Time:00:00.46 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 小嘴 · 下喙
+Fra:1 Mem:701.43M (Peak 701.43M) | Time:00:00.46 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 左翅膀 · 蓬松肩
+Fra:1 Mem:701.65M (Peak 701.65M) | Time:00:00.46 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 左翅膀 · 蓬松肩 · 毛绒曲线
+Fra:1 Mem:705.56M (Peak 705.56M) | Time:00:00.46 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 左翅膀 · 灰色羽尖 0
+Fra:1 Mem:705.69M (Peak 705.69M) | Time:00:00.46 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 左翅膀 · 灰色羽尖 0 · 毛绒曲线
+Fra:1 Mem:706.15M (Peak 706.15M) | Time:00:00.46 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 左翅膀 · 奶黄羽片 0
+Fra:1 Mem:706.28M (Peak 706.28M) | Time:00:00.46 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 左翅膀 · 奶黄羽片 0 · 毛绒曲线
+Fra:1 Mem:707.00M (Peak 707.00M) | Time:00:00.46 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 左翅膀 · 灰色羽尖 1
+Fra:1 Mem:707.13M (Peak 707.13M) | Time:00:00.46 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 左翅膀 · 灰色羽尖 1 · 毛绒曲线
+Fra:1 Mem:707.60M (Peak 707.60M) | Time:00:00.46 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 左翅膀 · 奶黄羽片 1
+Fra:1 Mem:707.76M (Peak 707.76M) | Time:00:00.46 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 左翅膀 · 奶黄羽片 1 · 毛绒曲线
+Fra:1 Mem:708.51M (Peak 708.51M) | Time:00:00.46 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 左翅膀 · 灰色羽尖 2
+Fra:1 Mem:708.63M (Peak 708.63M) | Time:00:00.46 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 左翅膀 · 灰色羽尖 2 · 毛绒曲线
+Fra:1 Mem:708.63M (Peak 708.63M) | Time:00:00.46 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 左翅膀 · 奶黄羽片 2
+Fra:1 Mem:708.76M (Peak 708.76M) | Time:00:00.46 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 左翅膀 · 奶黄羽片 2 · 毛绒曲线
+Fra:1 Mem:709.49M (Peak 709.49M) | Time:00:00.46 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 右翅膀 · 蓬松肩
+Fra:1 Mem:710.05M (Peak 710.05M) | Time:00:00.46 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 右翅膀 · 蓬松肩 · 毛绒曲线
+Fra:1 Mem:714.03M (Peak 714.03M) | Time:00:00.47 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 左刺绣鳃 1
+Fra:1 Mem:714.30M (Peak 714.30M) | Time:00:00.47 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 左刺绣鳃 2
+Fra:1 Mem:714.57M (Peak 714.57M) | Time:00:00.47 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 右刺绣鳃 0
+Fra:1 Mem:714.79M (Peak 714.79M) | Time:00:00.47 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 右翅膀 · 灰色羽尖 0
+Fra:1 Mem:715.04M (Peak 715.04M) | Time:00:00.47 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 右翅膀 · 灰色羽尖 0 · 毛绒曲线
+Fra:1 Mem:715.50M (Peak 715.50M) | Time:00:00.47 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 右翅膀 · 奶黄羽片 0
+Fra:1 Mem:715.66M (Peak 715.66M) | Time:00:00.47 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 右翅膀 · 奶黄羽片 0 · 毛绒曲线
+Fra:1 Mem:716.38M (Peak 716.38M) | Time:00:00.47 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 右翅膀 · 灰色羽尖 1
+Fra:1 Mem:716.51M (Peak 716.51M) | Time:00:00.47 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 右翅膀 · 灰色羽尖 1 · 毛绒曲线
+Fra:1 Mem:716.97M (Peak 716.97M) | Time:00:00.47 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 右翅膀 · 奶黄羽片 1
+Fra:1 Mem:717.12M (Peak 717.12M) | Time:00:00.47 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 右翅膀 · 奶黄羽片 1 · 毛绒曲线
+Fra:1 Mem:717.87M (Peak 717.87M) | Time:00:00.47 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 右翅膀 · 灰色羽尖 2
+Fra:1 Mem:717.96M (Peak 717.96M) | Time:00:00.47 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 右刺绣鳃 1
+Fra:1 Mem:718.19M (Peak 718.19M) | Time:00:00.47 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 右翅膀 · 灰色羽尖 2 · 毛绒曲线
+Fra:1 Mem:718.66M (Peak 718.66M) | Time:00:00.47 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 右翅膀 · 奶黄羽片 2
+Fra:1 Mem:718.83M (Peak 718.83M) | Time:00:00.47 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 右刺绣鳃 2
+Fra:1 Mem:719.09M (Peak 719.09M) | Time:00:00.47 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 毛边轮廓光
+Fra:1 Mem:719.09M (Peak 719.09M) | Time:00:00.47 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 弱补光
+Fra:1 Mem:719.09M (Peak 719.09M) | Time:00:00.47 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 大柔光箱
+Fra:1 Mem:719.09M (Peak 719.09M) | Time:00:00.47 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 白色摄影台
+Fra:1 Mem:719.09M (Peak 719.09M) | Time:00:00.47 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 右软侧鳍 · 毛绒曲线
+Fra:1 Mem:720.47M (Peak 720.47M) | Time:00:00.47 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 右软侧鳍
+Fra:1 Mem:720.48M (Peak 720.48M) | Time:00:00.47 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 右翅膀 · 奶黄羽片 2 · 毛绒曲线
+Fra:1 Mem:720.49M (Peak 720.49M) | Time:00:00.47 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 左软侧鳍 · 毛绒曲线
+Fra:1 Mem:722.60M (Peak 722.60M) | Time:00:00.47 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 左脚 · 薄软底
+Fra:1 Mem:722.92M (Peak 722.92M) | Time:00:00.47 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 左软侧鳍
+Fra:1 Mem:722.94M (Peak 722.94M) | Time:00:00.47 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 歪歪的软背鳍 · 毛绒曲线
+Fra:1 Mem:724.37M (Peak 724.37M) | Time:00:00.47 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 左脚 · 脚背
+Fra:1 Mem:724.59M (Peak 724.59M) | Time:00:00.47 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 左脚 · 脚背 · 毛绒曲线
+Fra:1 Mem:725.60M (Peak 725.60M) | Time:00:00.47 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 歪歪的软背鳍
+Fra:1 Mem:725.63M (Peak 725.63M) | Time:00:00.47 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 右黑眼
+Fra:1 Mem:725.95M (Peak 725.95M) | Time:00:00.47 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 左脚 · 圆脚趾 0
+Fra:1 Mem:726.10M (Peak 726.10M) | Time:00:00.47 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 左脚 · 圆脚趾 0 · 毛绒曲线
+Fra:1 Mem:726.08M (Peak 726.10M) | Time:00:00.47 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 左脚 · 圆脚趾 1
+Fra:1 Mem:726.64M (Peak 726.64M) | Time:00:00.47 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 左脚 · 圆脚趾 1 · 毛绒曲线
+Fra:1 Mem:726.64M (Peak 726.64M) | Time:00:00.47 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 左脚 · 圆脚趾 2
+Fra:1 Mem:727.17M (Peak 727.17M) | Time:00:00.47 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 左脚 · 圆脚趾 2 · 毛绒曲线
+Fra:1 Mem:727.64M (Peak 727.64M) | Time:00:00.47 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 右脚 · 薄软底
+Fra:1 Mem:727.85M (Peak 727.85M) | Time:00:00.47 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 右脚 · 脚背
+Fra:1 Mem:728.24M (Peak 728.24M) | Time:00:00.47 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 右脚 · 脚背 · 毛绒曲线
+Fra:1 Mem:728.24M (Peak 728.24M) | Time:00:00.47 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 右细眼圈
+Fra:1 Mem:728.61M (Peak 728.61M) | Time:00:00.47 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 右脚 · 圆脚趾 0
+Fra:1 Mem:728.68M (Peak 728.68M) | Time:00:00.47 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 右脚 · 圆脚趾 0 · 毛绒曲线
+Fra:1 Mem:728.68M (Peak 728.68M) | Time:00:00.47 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 右脚 · 圆脚趾 1
+Fra:1 Mem:728.70M (Peak 728.70M) | Time:00:00.47 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 右脚 · 圆脚趾 1 · 毛绒曲线
+Fra:1 Mem:729.14M (Peak 729.14M) | Time:00:00.47 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 右脚 · 圆脚趾 2
+Fra:1 Mem:729.26M (Peak 729.26M) | Time:00:00.47 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 右脚 · 圆脚趾 2 · 毛绒曲线
+Fra:1 Mem:730.71M (Peak 730.71M) | Time:00:00.47 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 柔软绒布帽
+Fra:1 Mem:731.12M (Peak 731.12M) | Time:00:00.47 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 柔软绒布帽 · 毛绒曲线
+Fra:1 Mem:745.50M (Peak 745.50M) | Time:00:00.48 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 毛绒软包边
+Fra:1 Mem:747.63M (Peak 747.63M) | Time:00:00.48 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 毛绒软包边 · 毛绒曲线
+Fra:1 Mem:751.08M (Peak 751.08M) | Time:00:00.48 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 01
+Fra:1 Mem:751.10M (Peak 751.10M) | Time:00:00.48 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 01 · 毛绒曲线
+Fra:1 Mem:751.44M (Peak 751.44M) | Time:00:00.48 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 02
+Fra:1 Mem:751.46M (Peak 751.46M) | Time:00:00.48 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 02 · 毛绒曲线
+Fra:1 Mem:751.25M (Peak 751.46M) | Time:00:00.48 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 03
+Fra:1 Mem:751.27M (Peak 751.46M) | Time:00:00.48 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 03 · 毛绒曲线
+Fra:1 Mem:751.34M (Peak 751.46M) | Time:00:00.48 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 04
+Fra:1 Mem:751.36M (Peak 751.46M) | Time:00:00.48 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 04 · 毛绒曲线
+Fra:1 Mem:751.43M (Peak 751.46M) | Time:00:00.48 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 05
+Fra:1 Mem:751.44M (Peak 751.46M) | Time:00:00.48 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 05 · 毛绒曲线
+Fra:1 Mem:751.55M (Peak 751.55M) | Time:00:00.48 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 06
+Fra:1 Mem:751.59M (Peak 751.59M) | Time:00:00.48 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 06 · 毛绒曲线
+Fra:1 Mem:751.66M (Peak 751.66M) | Time:00:00.48 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 07
+Fra:1 Mem:751.67M (Peak 751.67M) | Time:00:00.48 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 左黑眼
+Fra:1 Mem:751.67M (Peak 751.67M) | Time:00:00.48 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 07 · 毛绒曲线
+Fra:1 Mem:751.80M (Peak 751.80M) | Time:00:00.48 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 08
+Fra:1 Mem:751.98M (Peak 751.98M) | Time:00:00.48 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 08 · 毛绒曲线
+Fra:1 Mem:752.11M (Peak 752.11M) | Time:00:00.48 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 09
+Fra:1 Mem:752.12M (Peak 752.12M) | Time:00:00.48 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 09 · 毛绒曲线
+Fra:1 Mem:752.25M (Peak 752.25M) | Time:00:00.48 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 10
+Fra:1 Mem:752.27M (Peak 752.27M) | Time:00:00.48 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 10 · 毛绒曲线
+Fra:1 Mem:752.33M (Peak 752.33M) | Time:00:00.48 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 11
+Fra:1 Mem:752.34M (Peak 752.34M) | Time:00:00.48 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 11 · 毛绒曲线
+Fra:1 Mem:752.42M (Peak 752.42M) | Time:00:00.48 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 12
+Fra:1 Mem:752.43M (Peak 752.43M) | Time:00:00.48 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 12 · 毛绒曲线
+Fra:1 Mem:752.50M (Peak 752.50M) | Time:00:00.48 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 13
+Fra:1 Mem:752.52M (Peak 752.52M) | Time:00:00.48 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 13 · 毛绒曲线
+Fra:1 Mem:752.59M (Peak 752.59M) | Time:00:00.48 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 14
+Fra:1 Mem:752.64M (Peak 752.64M) | Time:00:00.48 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 14 · 毛绒曲线
+Fra:1 Mem:752.73M (Peak 752.73M) | Time:00:00.48 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 15
+Fra:1 Mem:752.75M (Peak 752.75M) | Time:00:00.48 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 15 · 毛绒曲线
+Fra:1 Mem:752.82M (Peak 752.82M) | Time:00:00.48 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 左细眼圈
+Fra:1 Mem:752.88M (Peak 752.88M) | Time:00:00.48 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 16
+Fra:1 Mem:752.89M (Peak 752.89M) | Time:00:00.48 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 16 · 毛绒曲线
+Fra:1 Mem:753.18M (Peak 753.18M) | Time:00:00.48 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 17
+Fra:1 Mem:753.19M (Peak 753.19M) | Time:00:00.48 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 17 · 毛绒曲线
+Fra:1 Mem:753.28M (Peak 753.28M) | Time:00:00.48 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 18
+Fra:1 Mem:753.34M (Peak 753.34M) | Time:00:00.48 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 18 · 毛绒曲线
+Fra:1 Mem:753.41M (Peak 753.41M) | Time:00:00.48 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 19
+Fra:1 Mem:753.42M (Peak 753.42M) | Time:00:00.48 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 19 · 毛绒曲线
+Fra:1 Mem:753.49M (Peak 753.49M) | Time:00:00.48 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 20
+Fra:1 Mem:753.50M (Peak 753.50M) | Time:00:00.48 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 20 · 毛绒曲线
+Fra:1 Mem:753.69M (Peak 753.69M) | Time:00:00.49 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Initializing
+Fra:1 Mem:743.84M (Peak 753.69M) | Time:00:00.49 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Waiting for render to start
+Fra:1 Mem:743.84M (Peak 753.69M) | Time:00:00.49 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Scene
+Fra:1 Mem:743.84M (Peak 753.69M) | Time:00:00.49 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Shaders
+Fra:1 Mem:743.84M (Peak 753.69M) | Time:00:00.49 | Mem:0.00M, Peak:0.00M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:743.96M (Peak 771.22M) | Time:00:00.62 | Mem:0.04M, Peak:0.04M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Procedurals
+Fra:1 Mem:743.96M (Peak 771.22M) | Time:00:00.62 | Mem:0.04M, Peak:0.04M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Background
+Fra:1 Mem:743.96M (Peak 771.22M) | Time:00:00.62 | Mem:0.04M, Peak:0.04M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Camera
+Fra:1 Mem:743.96M (Peak 771.22M) | Time:00:00.62 | Mem:0.04M, Peak:0.04M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:743.96M (Peak 771.22M) | Time:00:00.62 | Mem:0.04M, Peak:0.04M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Objects
+Fra:1 Mem:743.96M (Peak 771.22M) | Time:00:00.62 | Mem:0.04M, Peak:0.04M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:743.99M (Peak 771.22M) | Time:00:00.62 | Mem:0.07M, Peak:0.07M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Particle Systems
+Fra:1 Mem:743.99M (Peak 771.22M) | Time:00:00.62 | Mem:0.07M, Peak:0.07M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:743.99M (Peak 771.22M) | Time:00:00.62 | Mem:0.07M, Peak:0.07M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Meshes
+Fra:1 Mem:743.99M (Peak 771.22M) | Time:00:00.62 | Mem:0.07M, Peak:0.07M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:743.99M (Peak 771.22M) | Time:00:00.62 | Mem:0.07M, Peak:0.07M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:747.98M (Peak 771.22M) | Time:00:00.63 | Mem:0.07M, Peak:0.07M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.64 | Mem:4.05M, Peak:4.05M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere 2/1 | Building BVH
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.64 | Mem:4.05M, Peak:4.05M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere 2/1 | Building OptiX acceleration structure
+Fra:1 Mem:748.20M (Peak 771.22M) | Time:00:00.64 | Mem:4.05M, Peak:4.05M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH light 122/121 | Building BVH
+Fra:1 Mem:748.20M (Peak 771.22M) | Time:00:00.64 | Mem:4.19M, Peak:4.19M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH light 122/121 | Building OptiX acceleration structure
+Fra:1 Mem:748.20M (Peak 771.22M) | Time:00:00.64 | Mem:4.19M, Peak:4.19M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 毛边轮廓光 121/121 | Building BVH
+Fra:1 Mem:748.20M (Peak 771.22M) | Time:00:00.64 | Mem:4.19M, Peak:4.19M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 毛边轮廓光 121/121 | Building OptiX acceleration structure
+Fra:1 Mem:748.20M (Peak 771.22M) | Time:00:00.64 | Mem:4.19M, Peak:4.19M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 弱补光 120/121 | Building BVH
+Fra:1 Mem:748.20M (Peak 771.22M) | Time:00:00.64 | Mem:4.28M, Peak:4.28M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 弱补光 120/121 | Building OptiX acceleration structure
+Fra:1 Mem:748.20M (Peak 771.22M) | Time:00:00.64 | Mem:4.28M, Peak:4.28M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 大柔光箱 119/121 | Building BVH
+Fra:1 Mem:748.20M (Peak 771.22M) | Time:00:00.64 | Mem:4.28M, Peak:4.28M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 大柔光箱 119/121 | Building OptiX acceleration structure
+Fra:1 Mem:748.20M (Peak 771.22M) | Time:00:00.64 | Mem:4.28M, Peak:4.28M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Plane 118/121 | Building BVH
+Fra:1 Mem:748.20M (Peak 771.22M) | Time:00:00.64 | Mem:4.28M, Peak:4.28M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Plane 118/121 | Building OptiX acceleration structure
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.64 | Mem:4.35M, Peak:5.24M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.001 4/121 | Building BVH
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.64 | Mem:4.35M, Peak:5.24M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.001 4/121 | Building OptiX acceleration structure
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.64 | Mem:4.64M, Peak:5.75M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 右软侧鳍 · 分层梳理长绒 117/121 | Building BVH
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.64 | Mem:4.64M, Peak:5.75M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 右软侧鳍 · 分层梳理长绒 117/121 | Building OptiX acceleration structure
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.65 | Mem:6.46M, Peak:12.15M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 右软侧鳍 Mesh 116/121 | Building BVH
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.65 | Mem:6.46M, Peak:12.15M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 右软侧鳍 Mesh 116/121 | Building OptiX acceleration structure
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.65 | Mem:6.48M, Peak:12.15M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 左软侧鳍 · 分层梳理长绒 115/121 | Building BVH
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.65 | Mem:6.48M, Peak:12.15M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 左软侧鳍 · 分层梳理长绒 115/121 | Building OptiX acceleration structure
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.66 | Mem:8.29M, Peak:13.98M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 左软侧鳍 Mesh 114/121 | Building BVH
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.66 | Mem:8.29M, Peak:13.98M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 左软侧鳍 Mesh 114/121 | Building OptiX acceleration structure
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.67 | Mem:8.30M, Peak:13.98M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 歪歪的软背鳍 · 分层梳理长绒 113/121 | Building BVH
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.67 | Mem:8.30M, Peak:13.98M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 歪歪的软背鳍 · 分层梳理长绒 113/121 | Building OptiX acceleration structure
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.67 | Mem:10.15M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 歪歪的软背鳍 Mesh 112/121 | Building BVH
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.67 | Mem:10.15M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 歪歪的软背鳍 Mesh 112/121 | Building OptiX acceleration structure
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.67 | Mem:10.17M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 右刺绣鳃 2 111/121 | Building BVH
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.67 | Mem:10.17M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 右刺绣鳃 2 111/121 | Building OptiX acceleration structure
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.67 | Mem:10.24M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 右刺绣鳃 1 110/121 | Building BVH
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.67 | Mem:10.24M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 右刺绣鳃 1 110/121 | Building OptiX acceleration structure
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.67 | Mem:10.31M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 右刺绣鳃 0 109/121 | Building BVH
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.67 | Mem:10.31M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 右刺绣鳃 0 109/121 | Building OptiX acceleration structure
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.68 | Mem:10.39M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.034 108/121 | Building BVH
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.68 | Mem:10.39M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.034 108/121 | Building OptiX acceleration structure
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.68 | Mem:10.50M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.033 107/121 | Building BVH
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.68 | Mem:10.50M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.033 107/121 | Building OptiX acceleration structure
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.68 | Mem:10.61M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 左刺绣鳃 2 106/121 | Building BVH
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.68 | Mem:10.61M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 左刺绣鳃 2 106/121 | Building OptiX acceleration structure
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.68 | Mem:10.69M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 左刺绣鳃 1 105/121 | Building BVH
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.68 | Mem:10.69M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 左刺绣鳃 1 105/121 | Building OptiX acceleration structure
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.68 | Mem:10.76M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 左刺绣鳃 0 104/121 | Building BVH
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.68 | Mem:10.76M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 左刺绣鳃 0 104/121 | Building OptiX acceleration structure
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.68 | Mem:10.83M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.032 103/121 | Building BVH
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.68 | Mem:10.83M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.032 103/121 | Building OptiX acceleration structure
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.68 | Mem:10.94M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.031 102/121 | Building BVH
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.68 | Mem:10.94M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.031 102/121 | Building OptiX acceleration structure
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.68 | Mem:11.06M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 20 · 分层梳理长绒 101/121 | Building BVH
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.68 | Mem:11.06M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 20 · 分层梳理长绒 101/121 | Building OptiX acceleration structure
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.69 | Mem:11.15M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 20 Mesh 100/121 | Building BVH
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.69 | Mem:11.15M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 20 Mesh 100/121 | Building OptiX acceleration structure
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.69 | Mem:11.16M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 19 · 分层梳理长绒 99/121 | Building BVH
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.69 | Mem:11.16M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 19 · 分层梳理长绒 99/121 | Building OptiX acceleration structure
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.69 | Mem:11.26M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 19 Mesh 98/121 | Building BVH
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.69 | Mem:11.26M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 19 Mesh 98/121 | Building OptiX acceleration structure
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.69 | Mem:11.27M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 18 · 分层梳理长绒 97/121 | Building BVH
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.69 | Mem:11.27M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 18 · 分层梳理长绒 97/121 | Building OptiX acceleration structure
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.69 | Mem:11.36M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 18 Mesh 96/121 | Building BVH
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.69 | Mem:11.36M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 18 Mesh 96/121 | Building OptiX acceleration structure
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.69 | Mem:11.37M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 17 · 分层梳理长绒 95/121 | Building BVH
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.69 | Mem:11.37M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 17 · 分层梳理长绒 95/121 | Building OptiX acceleration structure
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.69 | Mem:11.46M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 17 Mesh 94/121 | Building BVH
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.69 | Mem:11.46M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 17 Mesh 94/121 | Building OptiX acceleration structure
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.69 | Mem:11.47M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 16 · 分层梳理长绒 93/121 | Building BVH
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.69 | Mem:11.47M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 16 · 分层梳理长绒 93/121 | Building OptiX acceleration structure
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.69 | Mem:11.56M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 16 Mesh 92/121 | Building BVH
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.69 | Mem:11.56M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 16 Mesh 92/121 | Building OptiX acceleration structure
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.69 | Mem:11.57M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 15 · 分层梳理长绒 91/121 | Building BVH
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.69 | Mem:11.57M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 15 · 分层梳理长绒 91/121 | Building OptiX acceleration structure
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.69 | Mem:11.67M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 15 Mesh 90/121 | Building BVH
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.69 | Mem:11.67M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 15 Mesh 90/121 | Building OptiX acceleration structure
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.69 | Mem:11.68M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 14 · 分层梳理长绒 89/121 | Building BVH
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.69 | Mem:11.68M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 14 · 分层梳理长绒 89/121 | Building OptiX acceleration structure
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.70 | Mem:11.77M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 14 Mesh 88/121 | Building BVH
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.70 | Mem:11.77M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 14 Mesh 88/121 | Building OptiX acceleration structure
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.70 | Mem:11.78M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 13 · 分层梳理长绒 87/121 | Building BVH
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.70 | Mem:11.78M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 13 · 分层梳理长绒 87/121 | Building OptiX acceleration structure
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.70 | Mem:11.87M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 13 Mesh 86/121 | Building BVH
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.70 | Mem:11.87M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 13 Mesh 86/121 | Building OptiX acceleration structure
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.70 | Mem:11.88M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 12 · 分层梳理长绒 85/121 | Building BVH
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.70 | Mem:11.88M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 12 · 分层梳理长绒 85/121 | Building OptiX acceleration structure
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.71 | Mem:11.98M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 12 Mesh 84/121 | Building BVH
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.71 | Mem:11.98M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 12 Mesh 84/121 | Building OptiX acceleration structure
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.71 | Mem:11.99M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 11 · 分层梳理长绒 83/121 | Building BVH
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.71 | Mem:11.99M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 11 · 分层梳理长绒 83/121 | Building OptiX acceleration structure
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.71 | Mem:12.08M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 11 Mesh 82/121 | Building BVH
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.71 | Mem:12.08M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 11 Mesh 82/121 | Building OptiX acceleration structure
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.71 | Mem:12.09M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 10 · 分层梳理长绒 81/121 | Building BVH
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.71 | Mem:12.09M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 10 · 分层梳理长绒 81/121 | Building OptiX acceleration structure
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.71 | Mem:12.18M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 10 Mesh 80/121 | Building BVH
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.71 | Mem:12.18M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 10 Mesh 80/121 | Building OptiX acceleration structure
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.71 | Mem:12.19M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 09 · 分层梳理长绒 79/121 | Building BVH
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.71 | Mem:12.19M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 09 · 分层梳理长绒 79/121 | Building OptiX acceleration structure
+Fra:1 Mem:748.04M (Peak 771.22M) | Time:00:00.71 | Mem:12.19M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.002 6/121 | Building BVH
+Fra:1 Mem:748.04M (Peak 771.22M) | Time:00:00.71 | Mem:12.19M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.002 6/121 | Building OptiX acceleration structure
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.71 | Mem:12.39M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 09 Mesh 78/121 | Building BVH
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.71 | Mem:12.39M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 09 Mesh 78/121 | Building OptiX acceleration structure
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.71 | Mem:12.40M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 08 · 分层梳理长绒 77/121 | Building BVH
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.71 | Mem:12.40M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 08 · 分层梳理长绒 77/121 | Building OptiX acceleration structure
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.71 | Mem:12.50M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 08 Mesh 76/121 | Building BVH
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.71 | Mem:12.50M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 08 Mesh 76/121 | Building OptiX acceleration structure
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.71 | Mem:12.51M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 07 · 分层梳理长绒 75/121 | Building BVH
+Fra:1 Mem:747.97M (Peak 771.22M) | Time:00:00.71 | Mem:12.51M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 07 · 分层梳理长绒 75/121 | Building OptiX acceleration structure
+Fra:1 Mem:748.04M (Peak 771.22M) | Time:00:00.72 | Mem:12.91M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.003 7/121 | Building BVH
+Fra:1 Mem:748.04M (Peak 771.22M) | Time:00:00.72 | Mem:12.91M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.003 7/121 | Building OptiX acceleration structure
+Fra:1 Mem:748.09M (Peak 771.22M) | Time:00:00.72 | Mem:12.91M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.004 8/121 | Building BVH
+Fra:1 Mem:748.13M (Peak 771.22M) | Time:00:00.72 | Mem:12.91M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.004 8/121 | Building OptiX acceleration structure
+Fra:1 Mem:748.23M (Peak 771.22M) | Time:00:00.72 | Mem:12.97M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.005 9/121 | Building BVH
+Fra:1 Mem:748.23M (Peak 771.22M) | Time:00:00.72 | Mem:12.97M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.005 9/121 | Building OptiX acceleration structure
+Fra:1 Mem:748.32M (Peak 771.22M) | Time:00:00.72 | Mem:12.97M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 脸 · 小圆脸颊 · 分层梳理长绒 5/121 | Building BVH
+Fra:1 Mem:748.32M (Peak 771.22M) | Time:00:00.72 | Mem:12.97M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 脸 · 小圆脸颊 · 分层梳理长绒 5/121 | Building OptiX acceleration structure
+Fra:1 Mem:761.99M (Peak 771.22M) | Time:00:00.72 | Mem:12.89M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 07 Mesh 74/121 | Building BVH
+Fra:1 Mem:761.99M (Peak 771.22M) | Time:00:00.72 | Mem:12.89M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 07 Mesh 74/121 | Building OptiX acceleration structure
+Fra:1 Mem:761.90M (Peak 771.22M) | Time:00:00.72 | Mem:13.40M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Mesh 10/121 | Building BVH
+Fra:1 Mem:761.90M (Peak 771.22M) | Time:00:00.72 | Mem:13.40M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Mesh 10/121 | Building OptiX acceleration structure
+Fra:1 Mem:762.03M (Peak 771.22M) | Time:00:00.72 | Mem:13.53M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.006 11/121 | Building BVH
+Fra:1 Mem:762.03M (Peak 771.22M) | Time:00:00.72 | Mem:13.53M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.006 11/121 | Building OptiX acceleration structure
+Fra:1 Mem:762.03M (Peak 771.22M) | Time:00:00.72 | Mem:13.15M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.007 12/121 | Building BVH
+Fra:1 Mem:762.03M (Peak 771.22M) | Time:00:00.72 | Mem:13.15M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.007 12/121 | Building OptiX acceleration structure
+Fra:1 Mem:762.02M (Peak 771.22M) | Time:00:00.72 | Mem:13.93M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 06 · 分层梳理长绒 73/121 | Building BVH
+Fra:1 Mem:762.02M (Peak 771.22M) | Time:00:00.72 | Mem:13.93M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 06 · 分层梳理长绒 73/121 | Building OptiX acceleration structure
+Fra:1 Mem:761.96M (Peak 771.22M) | Time:00:00.72 | Mem:13.34M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 身体 · 矮圆棉花肚 · 分层梳理长绒 3/121 | Building BVH
+Fra:1 Mem:761.96M (Peak 771.22M) | Time:00:00.72 | Mem:13.34M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 身体 · 矮圆棉花肚 · 分层梳理长绒 3/121 | Building OptiX acceleration structure
+Fra:1 Mem:796.10M (Peak 796.29M) | Time:00:00.73 | Mem:13.38M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 左翅膀 · 蓬松肩 · 分层梳理长绒 13/121 | Building BVH
+Fra:1 Mem:796.10M (Peak 796.29M) | Time:00:00.73 | Mem:13.38M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.008 14/121 | Building OptiX acceleration structure
+Fra:1 Mem:799.81M (Peak 799.81M) | Time:00:00.73 | Mem:13.38M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 左翅膀 · 灰色羽尖 0 · 分层梳理长绒 15/121 | Building BVH
+Fra:1 Mem:799.81M (Peak 799.81M) | Time:00:00.73 | Mem:13.38M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 左翅膀 · 灰色羽尖 0 · 分层梳理长绒 15/121 | Building OptiX acceleration structure
+Fra:1 Mem:800.24M (Peak 800.24M) | Time:00:00.73 | Mem:13.90M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 06 Mesh 72/121 | Building BVH
+Fra:1 Mem:800.24M (Peak 800.24M) | Time:00:00.73 | Mem:14.03M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 06 Mesh 72/121 | Building OptiX acceleration structure
+Fra:1 Mem:800.19M (Peak 800.24M) | Time:00:00.74 | Mem:13.92M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.009 16/121 | Building BVH
+Fra:1 Mem:800.19M (Peak 800.24M) | Time:00:00.74 | Mem:13.92M, Peak:15.81M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.009 16/121 | Building OptiX acceleration structure
+Fra:1 Mem:800.18M (Peak 800.24M) | Time:00:00.74 | Mem:19.80M, Peak:19.80M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 05 · 分层梳理长绒 71/121 | Building BVH
+Fra:1 Mem:800.18M (Peak 800.24M) | Time:00:00.74 | Mem:19.80M, Peak:19.80M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 05 · 分层梳理长绒 71/121 | Building OptiX acceleration structure
+Fra:1 Mem:800.25M (Peak 800.25M) | Time:00:00.74 | Mem:19.09M, Peak:19.86M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 左翅膀 · 奶黄羽片 0 · 分层梳理长绒 17/121 | Building BVH
+Fra:1 Mem:800.25M (Peak 800.25M) | Time:00:00.74 | Mem:19.09M, Peak:19.86M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 左翅膀 · 奶黄羽片 0 · 分层梳理长绒 17/121 | Building OptiX acceleration structure
+Fra:1 Mem:800.50M (Peak 800.50M) | Time:00:00.74 | Mem:18.39M, Peak:19.86M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.010 18/121 | Building BVH
+Fra:1 Mem:800.50M (Peak 800.50M) | Time:00:00.74 | Mem:18.39M, Peak:19.86M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.010 18/121 | Building OptiX acceleration structure
+Fra:1 Mem:800.55M (Peak 800.55M) | Time:00:00.74 | Mem:35.63M, Peak:35.63M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 左翅膀 · 灰色羽尖 1 · 分层梳理长绒 19/121 | Building BVH
+Fra:1 Mem:800.55M (Peak 800.55M) | Time:00:00.74 | Mem:35.63M, Peak:35.63M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 左翅膀 · 灰色羽尖 1 · 分层梳理长绒 19/121 | Building OptiX acceleration structure
+Fra:1 Mem:797.28M (Peak 800.55M) | Time:00:00.74 | Mem:20.18M, Peak:36.32M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.011 20/121 | Building BVH
+Fra:1 Mem:797.28M (Peak 800.55M) | Time:00:00.74 | Mem:20.29M, Peak:36.32M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.011 20/121 | Building OptiX acceleration structure
+Fra:1 Mem:797.27M (Peak 800.55M) | Time:00:00.74 | Mem:20.04M, Peak:36.32M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 05 Mesh 70/121 | Building BVH
+Fra:1 Mem:797.27M (Peak 800.55M) | Time:00:00.74 | Mem:20.04M, Peak:36.32M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 05 Mesh 70/121 | Building OptiX acceleration structure
+Fra:1 Mem:797.22M (Peak 800.55M) | Time:00:00.75 | Mem:23.33M, Peak:36.32M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.012 22/121 | Building BVH
+Fra:1 Mem:797.22M (Peak 800.55M) | Time:00:00.75 | Mem:23.33M, Peak:36.32M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.012 22/121 | Building OptiX acceleration structure
+Fra:1 Mem:797.28M (Peak 800.55M) | Time:00:00.75 | Mem:23.36M, Peak:36.32M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 左翅膀 · 灰色羽尖 2 · 分层梳理长绒 23/121 | Building BVH
+Fra:1 Mem:797.28M (Peak 800.55M) | Time:00:00.75 | Mem:23.36M, Peak:36.32M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 左翅膀 · 灰色羽尖 2 · 分层梳理长绒 23/121 | Building OptiX acceleration structure
+Fra:1 Mem:797.03M (Peak 800.55M) | Time:00:00.76 | Mem:20.77M, Peak:36.32M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.013 24/121 | Building BVH
+Fra:1 Mem:797.03M (Peak 800.55M) | Time:00:00.76 | Mem:20.77M, Peak:36.32M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.013 24/121 | Building OptiX acceleration structure
+Fra:1 Mem:796.65M (Peak 800.55M) | Time:00:00.76 | Mem:21.00M, Peak:36.32M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 左翅膀 · 奶黄羽片 2 · 分层梳理长绒 25/121 | Building BVH
+Fra:1 Mem:796.65M (Peak 800.55M) | Time:00:00.76 | Mem:21.00M, Peak:36.32M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 左翅膀 · 奶黄羽片 2 · 分层梳理长绒 25/121 | Building OptiX acceleration structure
+Fra:1 Mem:796.65M (Peak 800.55M) | Time:00:00.76 | Mem:21.89M, Peak:36.32M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.014 26/121 | Building BVH
+Fra:1 Mem:796.65M (Peak 800.55M) | Time:00:00.76 | Mem:21.89M, Peak:36.32M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.014 26/121 | Building OptiX acceleration structure
+Fra:1 Mem:796.21M (Peak 800.55M) | Time:00:00.77 | Mem:22.19M, Peak:36.32M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.015 28/121 | Building BVH
+Fra:1 Mem:796.21M (Peak 800.55M) | Time:00:00.77 | Mem:22.19M, Peak:36.32M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.015 28/121 | Building OptiX acceleration structure
+Fra:1 Mem:796.15M (Peak 800.55M) | Time:00:00.77 | Mem:22.27M, Peak:36.32M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.016 30/121 | Building BVH
+Fra:1 Mem:796.15M (Peak 800.55M) | Time:00:00.77 | Mem:22.27M, Peak:36.32M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.016 30/121 | Building OptiX acceleration structure
+Fra:1 Mem:796.21M (Peak 800.55M) | Time:00:00.77 | Mem:22.30M, Peak:36.32M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 右翅膀 · 灰色羽尖 0 · 分层梳理长绒 29/121 | Building BVH
+Fra:1 Mem:796.21M (Peak 800.55M) | Time:00:00.77 | Mem:22.62M, Peak:36.32M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 右翅膀 · 灰色羽尖 0 · 分层梳理长绒 29/121 | Building OptiX acceleration structure
+Fra:1 Mem:796.59M (Peak 800.55M) | Time:00:00.77 | Mem:22.82M, Peak:36.32M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.017 32/121 | Building BVH
+Fra:1 Mem:796.59M (Peak 800.55M) | Time:00:00.78 | Mem:22.82M, Peak:36.32M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.017 32/121 | Building OptiX acceleration structure
+Fra:1 Mem:797.33M (Peak 800.55M) | Time:00:00.78 | Mem:23.13M, Peak:36.32M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 04 · 分层梳理长绒 69/121 | Building BVH
+Fra:1 Mem:797.33M (Peak 800.55M) | Time:00:00.78 | Mem:23.13M, Peak:36.32M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 04 · 分层梳理长绒 69/121 | Building OptiX acceleration structure
+Fra:1 Mem:797.34M (Peak 800.55M) | Time:00:00.78 | Mem:22.91M, Peak:36.32M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 左翅膀 · 奶黄羽片 1 · 分层梳理长绒 21/121 | Building BVH
+Fra:1 Mem:797.34M (Peak 800.55M) | Time:00:00.78 | Mem:22.91M, Peak:36.32M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 左翅膀 · 奶黄羽片 1 · 分层梳理长绒 21/121 | Building OptiX acceleration structure
+Fra:1 Mem:797.97M (Peak 800.55M) | Time:00:00.78 | Mem:25.38M, Peak:36.32M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 右翅膀 · 灰色羽尖 1 · 分层梳理长绒 33/121 | Building BVH
+Fra:1 Mem:797.97M (Peak 800.55M) | Time:00:00.78 | Mem:25.38M, Peak:36.32M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 右翅膀 · 灰色羽尖 1 · 分层梳理长绒 33/121 | Building OptiX acceleration structure
+Fra:1 Mem:797.72M (Peak 800.55M) | Time:00:00.78 | Mem:24.51M, Peak:36.32M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.018 34/121 | Building BVH
+Fra:1 Mem:797.72M (Peak 800.55M) | Time:00:00.78 | Mem:24.64M, Peak:36.32M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.018 34/121 | Building OptiX acceleration structure
+Fra:1 Mem:797.72M (Peak 800.55M) | Time:00:00.78 | Mem:26.33M, Peak:36.32M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 右翅膀 · 奶黄羽片 1 · 分层梳理长绒 35/121 | Building BVH
+Fra:1 Mem:797.72M (Peak 800.55M) | Time:00:00.78 | Mem:26.33M, Peak:36.32M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 右翅膀 · 奶黄羽片 1 · 分层梳理长绒 35/121 | Building OptiX acceleration structure
+Fra:1 Mem:797.97M (Peak 800.55M) | Time:00:00.78 | Mem:27.97M, Peak:36.32M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.019 36/121 | Building BVH
+Fra:1 Mem:797.97M (Peak 800.55M) | Time:00:00.78 | Mem:27.97M, Peak:36.32M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.019 36/121 | Building OptiX acceleration structure
+Fra:1 Mem:797.59M (Peak 800.55M) | Time:00:00.78 | Mem:26.12M, Peak:36.32M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 右翅膀 · 蓬松肩 · 分层梳理长绒 27/121 | Building BVH
+Fra:1 Mem:797.59M (Peak 800.55M) | Time:00:00.78 | Mem:26.12M, Peak:36.32M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 右翅膀 · 蓬松肩 · 分层梳理长绒 27/121 | Building OptiX acceleration structure
+Fra:1 Mem:800.61M (Peak 801.30M) | Time:00:00.79 | Mem:26.33M, Peak:36.32M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 右翅膀 · 灰色羽尖 2 · 分层梳理长绒 37/121 | Building BVH
+Fra:1 Mem:800.61M (Peak 801.30M) | Time:00:00.79 | Mem:26.33M, Peak:36.32M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 右翅膀 · 灰色羽尖 2 · 分层梳理长绒 37/121 | Building OptiX acceleration structure
+Fra:1 Mem:800.54M (Peak 801.30M) | Time:00:00.80 | Mem:26.97M, Peak:36.32M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 04 Mesh 68/121 | Building BVH
+Fra:1 Mem:800.54M (Peak 801.30M) | Time:00:00.80 | Mem:26.97M, Peak:36.32M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 04 Mesh 68/121 | Building OptiX acceleration structure
+Fra:1 Mem:800.55M (Peak 801.30M) | Time:00:00.81 | Mem:26.97M, Peak:36.32M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.020 38/121 | Building BVH
+Fra:1 Mem:800.55M (Peak 801.30M) | Time:00:00.81 | Mem:26.97M, Peak:36.32M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.020 38/121 | Building OptiX acceleration structure
+Fra:1 Mem:799.86M (Peak 801.30M) | Time:00:00.83 | Mem:44.99M, Peak:47.74M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.021 40/121 | Building BVH
+Fra:1 Mem:799.86M (Peak 801.30M) | Time:00:00.83 | Mem:44.86M, Peak:47.74M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.021 40/121 | Building OptiX acceleration structure
+Fra:1 Mem:799.90M (Peak 801.30M) | Time:00:00.83 | Mem:44.80M, Peak:47.74M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.022 41/121 | Building BVH
+Fra:1 Mem:799.90M (Peak 801.30M) | Time:00:00.83 | Mem:44.80M, Peak:47.74M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.022 41/121 | Building OptiX acceleration structure
+Fra:1 Mem:799.99M (Peak 801.30M) | Time:00:00.83 | Mem:44.80M, Peak:47.74M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 右翅膀 · 奶黄羽片 2 · 分层梳理长绒 39/121 | Building BVH
+Fra:1 Mem:799.99M (Peak 801.30M) | Time:00:00.83 | Mem:44.80M, Peak:47.74M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 右翅膀 · 奶黄羽片 2 · 分层梳理长绒 39/121 | Building OptiX acceleration structure
+Fra:1 Mem:783.24M (Peak 801.30M) | Time:00:00.84 | Mem:51.18M, Peak:110.83M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.023 43/121 | Building BVH
+Fra:1 Mem:783.24M (Peak 801.30M) | Time:00:00.84 | Mem:51.21M, Peak:110.83M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.023 43/121 | Building OptiX acceleration structure
+Fra:1 Mem:783.29M (Peak 801.30M) | Time:00:00.84 | Mem:51.53M, Peak:110.83M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 03 · 分层梳理长绒 67/121 | Building BVH
+Fra:1 Mem:783.29M (Peak 801.30M) | Time:00:00.84 | Mem:51.53M, Peak:110.83M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 03 · 分层梳理长绒 67/121 | Building OptiX acceleration structure
+Fra:1 Mem:783.30M (Peak 801.30M) | Time:00:00.84 | Mem:51.80M, Peak:110.83M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.024 45/121 | Building BVH
+Fra:1 Mem:783.30M (Peak 801.30M) | Time:00:00.84 | Mem:51.80M, Peak:110.83M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.024 45/121 | Building OptiX acceleration structure
+Fra:1 Mem:783.26M (Peak 801.30M) | Time:00:00.84 | Mem:51.79M, Peak:110.83M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.025 47/121 | Building BVH
+Fra:1 Mem:783.17M (Peak 801.30M) | Time:00:00.84 | Mem:51.42M, Peak:110.83M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.025 47/121 | Building OptiX acceleration structure
+Fra:1 Mem:783.23M (Peak 801.30M) | Time:00:00.84 | Mem:54.74M, Peak:110.83M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.026 49/121 | Building BVH
+Fra:1 Mem:783.23M (Peak 801.30M) | Time:00:00.84 | Mem:54.74M, Peak:110.83M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.026 49/121 | Building OptiX acceleration structure
+Fra:1 Mem:783.32M (Peak 801.30M) | Time:00:00.84 | Mem:54.80M, Peak:110.83M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.027 50/121 | Building BVH
+Fra:1 Mem:783.32M (Peak 801.30M) | Time:00:00.84 | Mem:54.80M, Peak:110.83M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.027 50/121 | Building OptiX acceleration structure
+Fra:1 Mem:782.67M (Peak 801.30M) | Time:00:00.85 | Mem:51.89M, Peak:110.83M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.028 52/121 | Building BVH
+Fra:1 Mem:782.67M (Peak 801.30M) | Time:00:00.85 | Mem:52.22M, Peak:110.83M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.028 52/121 | Building OptiX acceleration structure
+Fra:1 Mem:782.66M (Peak 801.30M) | Time:00:00.85 | Mem:51.97M, Peak:110.83M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 03 Mesh 66/121 | Building BVH
+Fra:1 Mem:782.66M (Peak 801.30M) | Time:00:00.85 | Mem:52.10M, Peak:110.83M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 03 Mesh 66/121 | Building OptiX acceleration structure
+Fra:1 Mem:782.55M (Peak 801.30M) | Time:00:00.85 | Mem:52.00M, Peak:110.83M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 左脚 · 圆脚趾 1 · 分层梳理长绒 46/121 | Building BVH
+Fra:1 Mem:782.55M (Peak 801.30M) | Time:00:00.85 | Mem:52.49M, Peak:110.83M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 左脚 · 圆脚趾 1 · 分层梳理长绒 46/121 | Building OptiX acceleration structure
+Fra:1 Mem:782.97M (Peak 801.30M) | Time:00:00.85 | Mem:52.49M, Peak:110.83M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 右脚 · 脚背 · 分层梳理长绒 51/121 | Building BVH
+Fra:1 Mem:782.97M (Peak 801.30M) | Time:00:00.85 | Mem:52.49M, Peak:110.83M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 右脚 · 脚背 · 分层梳理长绒 51/121 | Building OptiX acceleration structure
+Fra:1 Mem:783.93M (Peak 801.30M) | Time:00:00.85 | Mem:52.39M, Peak:110.83M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 右脚 · 圆脚趾 0 · 分层梳理长绒 53/121 | Building BVH
+Fra:1 Mem:783.93M (Peak 801.30M) | Time:00:00.85 | Mem:52.39M, Peak:110.83M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 右脚 · 圆脚趾 0 · 分层梳理长绒 53/121 | Building OptiX acceleration structure
+Fra:1 Mem:784.24M (Peak 801.30M) | Time:00:00.85 | Mem:52.02M, Peak:110.83M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.029 54/121 | Building BVH
+Fra:1 Mem:784.24M (Peak 801.30M) | Time:00:00.85 | Mem:52.02M, Peak:110.83M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.029 54/121 | Building OptiX acceleration structure
+Fra:1 Mem:784.24M (Peak 801.30M) | Time:00:00.85 | Mem:54.16M, Peak:110.83M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 右脚 · 圆脚趾 1 · 分层梳理长绒 55/121 | Building BVH
+Fra:1 Mem:784.24M (Peak 801.30M) | Time:00:00.85 | Mem:54.16M, Peak:110.83M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 右脚 · 圆脚趾 1 · 分层梳理长绒 55/121 | Building OptiX acceleration structure
+Fra:1 Mem:784.24M (Peak 801.30M) | Time:00:00.85 | Mem:53.09M, Peak:110.83M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.030 56/121 | Building BVH
+Fra:1 Mem:784.24M (Peak 801.30M) | Time:00:00.85 | Mem:53.11M, Peak:110.83M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH Sphere.030 56/121 | Building OptiX acceleration structure
+Fra:1 Mem:784.29M (Peak 801.30M) | Time:00:00.85 | Mem:55.02M, Peak:110.83M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 02 · 分层梳理长绒 65/121 | Building BVH
+Fra:1 Mem:784.29M (Peak 801.30M) | Time:00:00.85 | Mem:55.02M, Peak:110.83M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 02 · 分层梳理长绒 65/121 | Building OptiX acceleration structure
+Fra:1 Mem:784.27M (Peak 801.30M) | Time:00:00.85 | Mem:54.62M, Peak:110.83M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 左脚 · 圆脚趾 2 · 分层梳理长绒 48/121 | Building BVH
+Fra:1 Mem:784.27M (Peak 801.30M) | Time:00:00.85 | Mem:54.62M, Peak:110.83M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 左脚 · 圆脚趾 2 · 分层梳理长绒 48/121 | Building OptiX acceleration structure
+Fra:1 Mem:784.27M (Peak 801.30M) | Time:00:00.85 | Mem:54.80M, Peak:110.83M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 左脚 · 圆脚趾 0 · 分层梳理长绒 44/121 | Building BVH
+Fra:1 Mem:784.27M (Peak 801.30M) | Time:00:00.85 | Mem:55.09M, Peak:110.83M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 左脚 · 圆脚趾 0 · 分层梳理长绒 44/121 | Building OptiX acceleration structure
+Fra:1 Mem:784.62M (Peak 801.30M) | Time:00:00.86 | Mem:55.87M, Peak:110.83M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 右脚 · 圆脚趾 2 · 分层梳理长绒 57/121 | Building BVH
+Fra:1 Mem:784.62M (Peak 801.30M) | Time:00:00.86 | Mem:55.87M, Peak:110.83M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 右脚 · 圆脚趾 2 · 分层梳理长绒 57/121 | Building OptiX acceleration structure
+Fra:1 Mem:784.98M (Peak 801.30M) | Time:00:00.86 | Mem:55.65M, Peak:110.83M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 柔软绒布帽 Mesh 58/121 | Building BVH
+Fra:1 Mem:784.98M (Peak 801.30M) | Time:00:00.86 | Mem:55.65M, Peak:110.83M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 柔软绒布帽 Mesh 58/121 | Building OptiX acceleration structure
+Fra:1 Mem:784.29M (Peak 801.30M) | Time:00:00.88 | Mem:91.98M, Peak:110.83M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 毛绒软包边 60/121 | Building BVH
+Fra:1 Mem:784.29M (Peak 801.30M) | Time:00:00.88 | Mem:91.98M, Peak:110.83M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 毛绒软包边 60/121 | Building OptiX acceleration structure
+Fra:1 Mem:785.20M (Peak 801.30M) | Time:00:00.88 | Mem:92.65M, Peak:110.83M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 02 Mesh 64/121 | Building BVH
+Fra:1 Mem:785.20M (Peak 801.30M) | Time:00:00.88 | Mem:93.96M, Peak:110.83M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 02 Mesh 64/121 | Building OptiX acceleration structure
+Fra:1 Mem:784.38M (Peak 801.30M) | Time:00:00.88 | Mem:93.01M, Peak:110.83M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 左脚 · 脚背 · 分层梳理长绒 42/121 | Building BVH
+Fra:1 Mem:784.38M (Peak 801.30M) | Time:00:00.88 | Mem:93.01M, Peak:110.83M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 左脚 · 脚背 · 分层梳理长绒 42/121 | Building OptiX acceleration structure
+Fra:1 Mem:784.24M (Peak 801.30M) | Time:00:00.89 | Mem:203.36M, Peak:203.36M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 01 Mesh 62/121 | Building BVH
+Fra:1 Mem:784.24M (Peak 801.30M) | Time:00:00.89 | Mem:203.36M, Peak:203.36M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 01 Mesh 62/121 | Building OptiX acceleration structure
+Fra:1 Mem:784.25M (Peak 801.30M) | Time:00:00.90 | Mem:203.36M, Peak:203.36M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 01 · 分层梳理长绒 63/121 | Building BVH
+Fra:1 Mem:784.25M (Peak 801.30M) | Time:00:00.90 | Mem:203.36M, Peak:203.36M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 01 · 分层梳理长绒 63/121 | Building OptiX acceleration structure
+Fra:1 Mem:784.32M (Peak 801.30M) | Time:00:00.90 | Mem:203.36M, Peak:203.36M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 毛绒软包边 · 分层梳理长绒 61/121 | Building BVH
+Fra:1 Mem:784.32M (Peak 801.30M) | Time:00:00.90 | Mem:203.36M, Peak:203.36M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 毛绒软包边 · 分层梳理长绒 61/121 | Building OptiX acceleration structure
+Fra:1 Mem:748.04M (Peak 801.30M) | Time:00:00.93 | Mem:105.48M, Peak:260.09M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 柔软绒布帽 · 分层梳理长绒 59/121 | Building BVH
+Fra:1 Mem:748.04M (Peak 801.30M) | Time:00:00.93 | Mem:105.81M, Peak:260.09M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 柔软绒布帽 · 分层梳理长绒 59/121 | Building OptiX acceleration structure
+Fra:1 Mem:747.97M (Peak 801.30M) | Time:00:00.98 | Mem:122.38M, Peak:260.09M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:747.97M (Peak 801.30M) | Time:00:00.98 | Mem:122.38M, Peak:260.09M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Scene BVH | Building OptiX acceleration structure
+Fra:1 Mem:747.97M (Peak 801.30M) | Time:00:00.98 | Mem:122.40M, Peak:260.09M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:747.97M (Peak 801.30M) | Time:00:00.98 | Mem:122.40M, Peak:260.09M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:755.35M (Peak 801.30M) | Time:00:00.98 | Mem:122.40M, Peak:260.09M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:755.35M (Peak 801.30M) | Time:00:00.99 | Mem:129.78M, Peak:260.09M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Mesh | Copying Curves to device
+Fra:1 Mem:860.54M (Peak 860.54M) | Time:00:01.06 | Mem:234.97M, Peak:260.09M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Objects Flags
+Fra:1 Mem:860.54M (Peak 860.54M) | Time:00:01.06 | Mem:234.97M, Peak:260.09M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:860.54M (Peak 860.54M) | Time:00:01.06 | Mem:234.97M, Peak:260.09M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Images
+Fra:1 Mem:860.54M (Peak 860.54M) | Time:00:01.06 | Mem:234.97M, Peak:260.09M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Camera Volume
+Fra:1 Mem:860.54M (Peak 860.54M) | Time:00:01.06 | Mem:234.97M, Peak:260.09M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:860.54M (Peak 860.54M) | Time:00:01.06 | Mem:235.05M, Peak:260.09M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Lights
+Fra:1 Mem:860.54M (Peak 860.54M) | Time:00:01.06 | Mem:235.05M, Peak:260.09M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:860.54M (Peak 860.54M) | Time:00:01.06 | Mem:235.05M, Peak:260.09M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Integrator
+Fra:1 Mem:860.54M (Peak 860.54M) | Time:00:01.06 | Mem:235.05M, Peak:260.09M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Film
+Fra:1 Mem:860.54M (Peak 860.54M) | Time:00:01.06 | Mem:234.97M, Peak:260.09M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:860.54M (Peak 860.54M) | Time:00:01.06 | Mem:235.06M, Peak:260.09M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Baking
+Fra:1 Mem:860.54M (Peak 860.54M) | Time:00:01.06 | Mem:235.06M, Peak:260.09M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:860.55M (Peak 860.55M) | Time:00:01.06 | Mem:235.06M, Peak:260.09M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:864.80M (Peak 864.80M) | Time:00:01.14 | Mem:609.06M, Peak:609.06M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Sample 0/192
+Fra:1 Mem:1285.04M (Peak 1285.04M) | Time:00:01.88 | Remaining:02:21.99 | Mem:1029.29M, Peak:1029.29M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Sample 1/192
+Fra:1 Mem:1285.04M (Peak 1285.04M) | Time:00:21.67 | Remaining:01:38.89 | Mem:1029.30M, Peak:1029.30M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Sample 33/192
+Fra:1 Mem:1285.04M (Peak 1285.04M) | Time:00:47.05 | Remaining:01:31.82 | Mem:1029.30M, Peak:1029.30M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Sample 64/192
+Fra:1 Mem:1285.04M (Peak 1285.04M) | Time:00:59.59 | Remaining:01:21.83 | Mem:1029.30M, Peak:1029.30M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Sample 80/192
+Fra:1 Mem:1285.04M (Peak 1285.04M) | Time:01:12.36 | Remaining:01:11.22 | Mem:1029.30M, Peak:1029.30M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Sample 96/192
+Fra:1 Mem:1285.04M (Peak 1285.04M) | Time:01:24.84 | Remaining:00:59.78 | Mem:1029.30M, Peak:1029.30M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Sample 112/192
+Fra:1 Mem:1285.04M (Peak 1285.04M) | Time:01:36.95 | Remaining:00:47.90 | Mem:1029.30M, Peak:1029.30M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Sample 128/192
+Fra:1 Mem:1285.04M (Peak 1285.04M) | Time:01:48.43 | Remaining:00:35.76 | Mem:1029.30M, Peak:1029.30M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Sample 144/192
+Fra:1 Mem:1285.04M (Peak 1285.04M) | Time:01:59.97 | Remaining:00:23.76 | Mem:1029.30M, Peak:1029.30M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Sample 160/192
+Fra:1 Mem:1285.04M (Peak 1285.04M) | Time:02:12.51 | Remaining:00:11.94 | Mem:1029.30M, Peak:1029.30M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Sample 176/192
+Fra:1 Mem:1383.92M (Peak 1532.24M) | Time:02:52.36 | Mem:1029.30M, Peak:1029.30M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Sample 192/192
+Fra:1 Mem:1383.92M (Peak 1532.24M) | Time:02:52.36 | Mem:1029.30M, Peak:1029.30M | 01 参考图重做 · 长绒小黄鸭, ViewLayer | Finished
+Fra:1 Mem:741.03M (Peak 1532.24M) | Time:02:52.82 | Compositing
+Saved: '<project-root>/shark_duck_plush_v2\output\standing.png'
+Time: 02:53.50 (Saving: 00:00.63)
+
+Fra:24 Mem:797.82M (Peak 797.82M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 身体 · 矮圆棉花肚
+Fra:24 Mem:798.29M (Peak 798.29M) | Time:00:00.18 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 身体 · 矮圆棉花肚 · 毛绒曲线
+Fra:24 Mem:834.53M (Peak 835.49M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 脸 · 小圆脸颊
+Fra:24 Mem:835.01M (Peak 835.49M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 脸 · 小圆脸颊 · 毛绒曲线
+Fra:24 Mem:849.50M (Peak 849.50M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 左眼 · 细棕边
+Fra:24 Mem:849.70M (Peak 849.70M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 左眼 · 黑亮圆眼
+Fra:24 Mem:849.89M (Peak 849.89M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 右眼 · 细棕边
+Fra:24 Mem:850.09M (Peak 850.09M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 右眼 · 黑亮圆眼
+Fra:24 Mem:850.52M (Peak 850.52M) | Time:00:00.40 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 小嘴 · 蜜桃上喙
+Fra:24 Mem:851.05M (Peak 851.05M) | Time:00:00.40 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 小嘴 · 下喙
+Fra:24 Mem:851.25M (Peak 851.25M) | Time:00:00.40 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 左翅膀 · 蓬松肩
+Fra:24 Mem:851.44M (Peak 851.44M) | Time:00:00.40 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 左翅膀 · 蓬松肩 · 毛绒曲线
+Fra:24 Mem:855.36M (Peak 855.36M) | Time:00:00.40 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 左翅膀 · 灰色羽尖 0
+Fra:24 Mem:855.47M (Peak 855.47M) | Time:00:00.40 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 左翅膀 · 灰色羽尖 0 · 毛绒曲线
+Fra:24 Mem:855.94M (Peak 855.94M) | Time:00:00.40 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 左翅膀 · 奶黄羽片 0
+Fra:24 Mem:856.05M (Peak 856.05M) | Time:00:00.40 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 左翅膀 · 奶黄羽片 0 · 毛绒曲线
+Fra:24 Mem:856.78M (Peak 856.78M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 左刺绣鳃 0
+Fra:24 Mem:857.05M (Peak 857.05M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 左刺绣鳃 1
+Fra:24 Mem:857.32M (Peak 857.32M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 左刺绣鳃 2
+Fra:24 Mem:857.58M (Peak 857.58M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 右刺绣鳃 0
+Fra:24 Mem:857.62M (Peak 857.62M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 左翅膀 · 灰色羽尖 1
+Fra:24 Mem:857.89M (Peak 857.89M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 左翅膀 · 灰色羽尖 1 · 毛绒曲线
+Fra:24 Mem:858.39M (Peak 858.39M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 左翅膀 · 奶黄羽片 1
+Fra:24 Mem:858.55M (Peak 858.55M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 左翅膀 · 奶黄羽片 1 · 毛绒曲线
+Fra:24 Mem:859.27M (Peak 859.27M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 右刺绣鳃 1
+Fra:24 Mem:859.50M (Peak 859.50M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 左翅膀 · 灰色羽尖 2
+Fra:24 Mem:859.61M (Peak 859.61M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 左翅膀 · 灰色羽尖 2 · 毛绒曲线
+Fra:24 Mem:860.12M (Peak 860.12M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 左翅膀 · 奶黄羽片 2
+Fra:24 Mem:860.23M (Peak 860.23M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 右刺绣鳃 2
+Fra:24 Mem:860.27M (Peak 860.27M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 左翅膀 · 奶黄羽片 2 · 毛绒曲线
+Fra:24 Mem:861.18M (Peak 861.18M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 右翅膀 · 蓬松肩
+Fra:24 Mem:861.41M (Peak 861.41M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 右翅膀 · 蓬松肩 · 毛绒曲线
+Fra:24 Mem:865.34M (Peak 865.34M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 毛边轮廓光
+Fra:24 Mem:865.34M (Peak 865.34M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 弱补光
+Fra:24 Mem:865.34M (Peak 865.34M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 大柔光箱
+Fra:24 Mem:865.34M (Peak 865.34M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 白色摄影台
+Fra:24 Mem:865.34M (Peak 865.34M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 右软侧鳍 · 毛绒曲线
+Fra:24 Mem:866.71M (Peak 866.71M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 右软侧鳍
+Fra:24 Mem:866.73M (Peak 866.73M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 左软侧鳍 · 毛绒曲线
+Fra:24 Mem:868.11M (Peak 868.11M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 左软侧鳍
+Fra:24 Mem:868.13M (Peak 868.13M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 歪歪的软背鳍 · 毛绒曲线
+Fra:24 Mem:869.51M (Peak 869.51M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 右翅膀 · 灰色羽尖 0
+Fra:24 Mem:869.62M (Peak 869.62M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 右翅膀 · 灰色羽尖 0 · 毛绒曲线
+Fra:24 Mem:870.09M (Peak 870.09M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 右翅膀 · 奶黄羽片 0
+Fra:24 Mem:870.20M (Peak 870.20M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 右翅膀 · 奶黄羽片 0 · 毛绒曲线
+Fra:24 Mem:870.93M (Peak 870.93M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 歪歪的软背鳍
+Fra:24 Mem:870.95M (Peak 870.95M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 右黑眼
+Fra:24 Mem:871.15M (Peak 871.15M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 右细眼圈
+Fra:24 Mem:871.35M (Peak 871.35M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 左黑眼
+Fra:24 Mem:871.54M (Peak 871.54M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 左细眼圈
+Fra:24 Mem:871.74M (Peak 871.74M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 20 · 毛绒曲线
+Fra:24 Mem:871.81M (Peak 871.81M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 20
+Fra:24 Mem:871.82M (Peak 871.82M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 19 · 毛绒曲线
+Fra:24 Mem:871.89M (Peak 871.89M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 19
+Fra:24 Mem:871.91M (Peak 871.91M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 18 · 毛绒曲线
+Fra:24 Mem:871.98M (Peak 871.98M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 18
+Fra:24 Mem:871.99M (Peak 871.99M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 17 · 毛绒曲线
+Fra:24 Mem:872.07M (Peak 872.07M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 17
+Fra:24 Mem:872.08M (Peak 872.08M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 16 · 毛绒曲线
+Fra:24 Mem:872.15M (Peak 872.15M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 右翅膀 · 灰色羽尖 1
+Fra:24 Mem:872.22M (Peak 872.22M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 16
+Fra:24 Mem:872.28M (Peak 872.28M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 15 · 毛绒曲线
+Fra:24 Mem:872.35M (Peak 872.35M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 15
+Fra:24 Mem:872.37M (Peak 872.37M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 14 · 毛绒曲线
+Fra:24 Mem:872.44M (Peak 872.44M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 14
+Fra:24 Mem:872.45M (Peak 872.45M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 13 · 毛绒曲线
+Fra:24 Mem:872.52M (Peak 872.52M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 13
+Fra:24 Mem:872.54M (Peak 872.54M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 右翅膀 · 灰色羽尖 1 · 毛绒曲线
+Fra:24 Mem:873.00M (Peak 873.00M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 12 · 毛绒曲线
+Fra:24 Mem:873.07M (Peak 873.07M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 12
+Fra:24 Mem:873.09M (Peak 873.09M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 11 · 毛绒曲线
+Fra:24 Mem:873.16M (Peak 873.16M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 11
+Fra:24 Mem:873.17M (Peak 873.17M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 右翅膀 · 奶黄羽片 1 · 毛绒曲线
+Fra:24 Mem:873.90M (Peak 873.90M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 10 · 毛绒曲线
+Fra:24 Mem:873.97M (Peak 873.97M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 10
+Fra:24 Mem:873.98M (Peak 873.98M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 09 · 毛绒曲线
+Fra:24 Mem:874.06M (Peak 874.06M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 09
+Fra:24 Mem:874.07M (Peak 874.07M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 08 · 毛绒曲线
+Fra:24 Mem:874.14M (Peak 874.14M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 08
+Fra:24 Mem:874.17M (Peak 874.17M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 07 · 毛绒曲线
+Fra:24 Mem:874.23M (Peak 874.23M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 右翅膀 · 灰色羽尖 2
+Fra:24 Mem:874.32M (Peak 874.32M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 07
+Fra:24 Mem:874.36M (Peak 874.36M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 06 · 毛绒曲线
+Fra:24 Mem:874.43M (Peak 874.43M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 右翅膀 · 灰色羽尖 2 · 毛绒曲线
+Fra:24 Mem:874.89M (Peak 874.89M) | Time:00:00.42 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 06
+Fra:24 Mem:874.91M (Peak 874.91M) | Time:00:00.42 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 05 · 毛绒曲线
+Fra:24 Mem:874.98M (Peak 874.98M) | Time:00:00.42 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 05
+Fra:24 Mem:874.99M (Peak 874.99M) | Time:00:00.42 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 04 · 毛绒曲线
+Fra:24 Mem:875.06M (Peak 875.06M) | Time:00:00.42 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 04
+Fra:24 Mem:875.08M (Peak 875.08M) | Time:00:00.42 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 03 · 毛绒曲线
+Fra:24 Mem:875.15M (Peak 875.15M) | Time:00:00.42 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 右翅膀 · 奶黄羽片 2
+Fra:24 Mem:875.15M (Peak 875.15M) | Time:00:00.42 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 03
+Fra:24 Mem:875.26M (Peak 875.26M) | Time:00:00.42 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 02 · 毛绒曲线
+Fra:24 Mem:875.35M (Peak 875.35M) | Time:00:00.42 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 02
+Fra:24 Mem:875.37M (Peak 875.37M) | Time:00:00.42 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 01 · 毛绒曲线
+Fra:24 Mem:875.44M (Peak 875.44M) | Time:00:00.42 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 白色软牙 01
+Fra:24 Mem:875.45M (Peak 875.45M) | Time:00:00.42 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 毛绒软包边 · 毛绒曲线
+Fra:24 Mem:878.06M (Peak 878.06M) | Time:00:00.42 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 右翅膀 · 奶黄羽片 2 · 毛绒曲线
+Fra:24 Mem:878.79M (Peak 878.79M) | Time:00:00.42 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 左脚 · 薄软底
+Fra:24 Mem:878.98M (Peak 878.98M) | Time:00:00.42 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 左脚 · 脚背
+Fra:24 Mem:879.18M (Peak 879.18M) | Time:00:00.42 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 左脚 · 脚背 · 毛绒曲线
+Fra:24 Mem:880.19M (Peak 880.19M) | Time:00:00.42 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 毛绒软包边
+Fra:24 Mem:881.80M (Peak 881.80M) | Time:00:00.42 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 左脚 · 圆脚趾 0
+Fra:24 Mem:881.92M (Peak 881.92M) | Time:00:00.42 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 左脚 · 圆脚趾 0 · 毛绒曲线
+Fra:24 Mem:882.74M (Peak 882.74M) | Time:00:00.42 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 左脚 · 圆脚趾 1
+Fra:24 Mem:882.86M (Peak 882.86M) | Time:00:00.42 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 左脚 · 圆脚趾 1 · 毛绒曲线
+Fra:24 Mem:883.69M (Peak 883.69M) | Time:00:00.42 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 左脚 · 圆脚趾 2
+Fra:24 Mem:883.30M (Peak 883.69M) | Time:00:00.42 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 右翅膀 · 奶黄羽片 1
+Fra:24 Mem:895.73M (Peak 895.73M) | Time:00:00.42 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 左脚 · 圆脚趾 2 · 毛绒曲线
+Fra:24 Mem:896.17M (Peak 896.17M) | Time:00:00.42 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 右脚 · 薄软底
+Fra:24 Mem:896.36M (Peak 896.36M) | Time:00:00.42 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 右脚 · 脚背
+Fra:24 Mem:896.56M (Peak 896.56M) | Time:00:00.42 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 右脚 · 脚背 · 毛绒曲线
+Fra:24 Mem:897.57M (Peak 897.57M) | Time:00:00.42 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 右脚 · 圆脚趾 0
+Fra:24 Mem:897.69M (Peak 897.69M) | Time:00:00.42 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 右脚 · 圆脚趾 0 · 毛绒曲线
+Fra:24 Mem:898.13M (Peak 898.13M) | Time:00:00.42 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 右脚 · 圆脚趾 1
+Fra:24 Mem:898.24M (Peak 898.24M) | Time:00:00.42 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 右脚 · 圆脚趾 1 · 毛绒曲线
+Fra:24 Mem:898.68M (Peak 898.68M) | Time:00:00.42 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 右脚 · 圆脚趾 2
+Fra:24 Mem:898.79M (Peak 898.79M) | Time:00:00.42 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 右脚 · 圆脚趾 2 · 毛绒曲线
+Fra:24 Mem:899.23M (Peak 899.23M) | Time:00:00.42 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Synchronizing object | 鲨鱼帽 · 柔软绒布帽
+Fra:24 Mem:902.04M (Peak 902.04M) | Time:00:00.42 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Initializing
+Fra:24 Mem:892.20M (Peak 902.04M) | Time:00:00.42 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Waiting for render to start
+Fra:24 Mem:892.20M (Peak 902.04M) | Time:00:00.42 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Scene
+Fra:24 Mem:892.20M (Peak 902.04M) | Time:00:00.42 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Shaders
+Fra:24 Mem:892.20M (Peak 902.04M) | Time:00:00.42 | Mem:0.00M, Peak:0.00M | 02 参考图重做 · 小步抬脚, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:24 Mem:892.31M (Peak 919.57M) | Time:00:00.55 | Mem:0.04M, Peak:0.04M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Procedurals
+Fra:24 Mem:892.31M (Peak 919.57M) | Time:00:00.55 | Mem:0.04M, Peak:0.04M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Background
+Fra:24 Mem:892.31M (Peak 919.57M) | Time:00:00.55 | Mem:0.04M, Peak:0.04M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Camera
+Fra:24 Mem:892.31M (Peak 919.57M) | Time:00:00.55 | Mem:0.04M, Peak:0.04M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Meshes Flags
+Fra:24 Mem:892.31M (Peak 919.57M) | Time:00:00.55 | Mem:0.04M, Peak:0.04M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Objects
+Fra:24 Mem:892.31M (Peak 919.57M) | Time:00:00.55 | Mem:0.04M, Peak:0.04M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:24 Mem:892.34M (Peak 919.57M) | Time:00:00.55 | Mem:0.07M, Peak:0.07M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Particle Systems
+Fra:24 Mem:892.34M (Peak 919.57M) | Time:00:00.55 | Mem:0.07M, Peak:0.07M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:24 Mem:892.34M (Peak 919.57M) | Time:00:00.55 | Mem:0.07M, Peak:0.07M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Meshes
+Fra:24 Mem:892.34M (Peak 919.57M) | Time:00:00.55 | Mem:0.07M, Peak:0.07M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:24 Mem:892.34M (Peak 919.57M) | Time:00:00.55 | Mem:0.07M, Peak:0.07M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Mesh | Computing attributes
+Fra:24 Mem:896.33M (Peak 919.57M) | Time:00:00.55 | Mem:0.07M, Peak:0.07M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:24 Mem:896.32M (Peak 919.57M) | Time:00:00.56 | Mem:4.05M, Peak:4.05M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere 2/1 | Building BVH
+Fra:24 Mem:896.32M (Peak 919.57M) | Time:00:00.56 | Mem:4.05M, Peak:4.05M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere 2/1 | Building OptiX acceleration structure
+Fra:24 Mem:896.32M (Peak 919.57M) | Time:00:00.56 | Mem:4.35M, Peak:5.24M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH light 122/121 | Building BVH
+Fra:24 Mem:896.32M (Peak 919.57M) | Time:00:00.56 | Mem:4.35M, Peak:5.24M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH light 122/121 | Building OptiX acceleration structure
+Fra:24 Mem:896.32M (Peak 919.57M) | Time:00:00.56 | Mem:4.35M, Peak:5.24M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 毛边轮廓光 121/121 | Building BVH
+Fra:24 Mem:896.32M (Peak 919.57M) | Time:00:00.56 | Mem:4.35M, Peak:5.24M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 毛边轮廓光 121/121 | Building OptiX acceleration structure
+Fra:24 Mem:896.32M (Peak 919.57M) | Time:00:00.56 | Mem:4.35M, Peak:5.24M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 弱补光 120/121 | Building BVH
+Fra:24 Mem:896.32M (Peak 919.57M) | Time:00:00.56 | Mem:4.35M, Peak:5.24M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 弱补光 120/121 | Building OptiX acceleration structure
+Fra:24 Mem:896.32M (Peak 919.57M) | Time:00:00.56 | Mem:4.35M, Peak:5.24M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 大柔光箱 119/121 | Building BVH
+Fra:24 Mem:896.32M (Peak 919.57M) | Time:00:00.56 | Mem:4.35M, Peak:5.24M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 大柔光箱 119/121 | Building OptiX acceleration structure
+Fra:24 Mem:896.32M (Peak 919.57M) | Time:00:00.56 | Mem:4.35M, Peak:5.24M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Plane 118/121 | Building BVH
+Fra:24 Mem:896.32M (Peak 919.57M) | Time:00:00.56 | Mem:4.35M, Peak:5.24M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Plane 118/121 | Building OptiX acceleration structure
+Fra:24 Mem:896.32M (Peak 919.57M) | Time:00:00.56 | Mem:4.35M, Peak:5.24M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 右软侧鳍 · 分层梳理长绒 117/121 | Building BVH
+Fra:24 Mem:896.32M (Peak 919.57M) | Time:00:00.56 | Mem:4.35M, Peak:5.24M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 右软侧鳍 · 分层梳理长绒 117/121 | Building OptiX acceleration structure
+Fra:24 Mem:897.63M (Peak 919.57M) | Time:00:00.57 | Mem:4.35M, Peak:5.24M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.001 4/121 | Building BVH
+Fra:24 Mem:897.63M (Peak 919.57M) | Time:00:00.57 | Mem:4.35M, Peak:5.24M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.001 4/121 | Building OptiX acceleration structure
+Fra:24 Mem:897.63M (Peak 919.57M) | Time:00:00.57 | Mem:10.08M, Peak:10.08M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.002 6/121 | Building BVH
+Fra:24 Mem:897.63M (Peak 919.57M) | Time:00:00.57 | Mem:10.08M, Peak:10.08M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.002 6/121 | Building OptiX acceleration structure
+Fra:24 Mem:897.72M (Peak 919.57M) | Time:00:00.59 | Mem:10.08M, Peak:10.08M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.003 7/121 | Building BVH
+Fra:24 Mem:897.72M (Peak 919.57M) | Time:00:00.59 | Mem:10.08M, Peak:10.08M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.003 7/121 | Building OptiX acceleration structure
+Fra:24 Mem:897.82M (Peak 919.57M) | Time:00:00.59 | Mem:10.08M, Peak:10.08M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.004 8/121 | Building BVH
+Fra:24 Mem:897.82M (Peak 919.57M) | Time:00:00.59 | Mem:10.08M, Peak:10.08M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.004 8/121 | Building OptiX acceleration structure
+Fra:24 Mem:897.91M (Peak 919.57M) | Time:00:00.59 | Mem:10.08M, Peak:10.08M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.005 9/121 | Building BVH
+Fra:24 Mem:897.91M (Peak 919.57M) | Time:00:00.59 | Mem:10.08M, Peak:10.08M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.005 9/121 | Building OptiX acceleration structure
+Fra:24 Mem:898.01M (Peak 919.57M) | Time:00:00.60 | Mem:10.08M, Peak:10.08M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Mesh 10/121 | Building BVH
+Fra:24 Mem:898.01M (Peak 919.57M) | Time:00:00.60 | Mem:10.08M, Peak:10.08M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Mesh 10/121 | Building OptiX acceleration structure
+Fra:24 Mem:898.14M (Peak 919.57M) | Time:00:00.60 | Mem:10.08M, Peak:10.08M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.006 11/121 | Building BVH
+Fra:24 Mem:898.14M (Peak 919.57M) | Time:00:00.60 | Mem:10.08M, Peak:10.08M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.006 11/121 | Building OptiX acceleration structure
+Fra:24 Mem:898.23M (Peak 919.57M) | Time:00:00.60 | Mem:10.08M, Peak:10.08M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.007 12/121 | Building BVH
+Fra:24 Mem:898.23M (Peak 919.57M) | Time:00:00.60 | Mem:10.08M, Peak:10.08M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.007 12/121 | Building OptiX acceleration structure
+Fra:24 Mem:897.02M (Peak 919.57M) | Time:00:00.60 | Mem:7.00M, Peak:12.57M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 右软侧鳍 Mesh 116/121 | Building BVH
+Fra:24 Mem:897.02M (Peak 919.57M) | Time:00:00.60 | Mem:7.56M, Peak:12.57M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 右软侧鳍 Mesh 116/121 | Building OptiX acceleration structure
+Fra:24 Mem:896.94M (Peak 919.57M) | Time:00:00.61 | Mem:7.19M, Peak:12.57M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 脸 · 小圆脸颊 · 分层梳理长绒 5/121 | Building BVH
+Fra:24 Mem:896.94M (Peak 919.57M) | Time:00:00.61 | Mem:7.19M, Peak:12.57M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 脸 · 小圆脸颊 · 分层梳理长绒 5/121 | Building OptiX acceleration structure
+Fra:24 Mem:910.48M (Peak 919.57M) | Time:00:00.61 | Mem:7.21M, Peak:12.57M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.008 14/121 | Building BVH
+Fra:24 Mem:910.48M (Peak 919.57M) | Time:00:00.61 | Mem:7.21M, Peak:12.57M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.008 14/121 | Building OptiX acceleration structure
+Fra:24 Mem:910.44M (Peak 919.57M) | Time:00:00.61 | Mem:7.28M, Peak:12.57M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 身体 · 矮圆棉花肚 · 分层梳理长绒 3/42 | Building BVH
+Fra:24 Mem:910.44M (Peak 919.57M) | Time:00:00.61 | Mem:7.50M, Peak:12.57M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 身体 · 矮圆棉花肚 · 分层梳理长绒 3/42 | Building OptiX acceleration structure
+Fra:24 Mem:944.58M (Peak 944.78M) | Time:00:00.61 | Mem:7.32M, Peak:12.57M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 左翅膀 · 灰色羽尖 0 · 分层梳理长绒 15/121 | Building BVH
+Fra:24 Mem:944.58M (Peak 944.78M) | Time:00:00.61 | Mem:7.32M, Peak:12.57M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 左翅膀 · 灰色羽尖 0 · 分层梳理长绒 15/121 | Building OptiX acceleration structure
+Fra:24 Mem:945.02M (Peak 945.02M) | Time:00:00.61 | Mem:7.76M, Peak:12.57M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.009 16/121 | Building BVH
+Fra:24 Mem:945.02M (Peak 945.02M) | Time:00:00.61 | Mem:7.76M, Peak:12.57M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.009 16/121 | Building OptiX acceleration structure
+Fra:24 Mem:944.94M (Peak 945.02M) | Time:00:00.61 | Mem:8.13M, Peak:12.57M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 左翅膀 · 蓬松肩 · 分层梳理长绒 13/121 | Building BVH
+Fra:24 Mem:944.94M (Peak 945.02M) | Time:00:00.61 | Mem:8.13M, Peak:12.57M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 左翅膀 · 蓬松肩 · 分层梳理长绒 13/121 | Building OptiX acceleration structure
+Fra:24 Mem:948.59M (Peak 948.65M) | Time:00:00.61 | Mem:7.85M, Peak:12.57M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.010 18/121 | Building BVH
+Fra:24 Mem:948.59M (Peak 948.65M) | Time:00:00.61 | Mem:7.85M, Peak:12.57M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.010 18/121 | Building OptiX acceleration structure
+Fra:24 Mem:948.59M (Peak 948.65M) | Time:00:00.62 | Mem:7.92M, Peak:12.57M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 左翅膀 · 奶黄羽片 0 · 分层梳理长绒 17/121 | Building BVH
+Fra:24 Mem:948.59M (Peak 948.65M) | Time:00:00.62 | Mem:7.92M, Peak:12.57M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 左翅膀 · 奶黄羽片 0 · 分层梳理长绒 17/121 | Building OptiX acceleration structure
+Fra:24 Mem:948.59M (Peak 948.65M) | Time:00:00.62 | Mem:7.92M, Peak:12.57M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 左翅膀 · 灰色羽尖 1 · 分层梳理长绒 19/121 | Building BVH
+Fra:24 Mem:949.28M (Peak 949.28M) | Time:00:00.62 | Mem:7.92M, Peak:12.57M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 左翅膀 · 灰色羽尖 1 · 分层梳理长绒 19/121 | Building OptiX acceleration structure
+Fra:24 Mem:949.72M (Peak 949.72M) | Time:00:00.62 | Mem:7.92M, Peak:12.57M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 左软侧鳍 · 分层梳理长绒 115/121 | Building BVH
+Fra:24 Mem:949.72M (Peak 949.72M) | Time:00:00.62 | Mem:7.92M, Peak:12.57M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 左软侧鳍 · 分层梳理长绒 115/121 | Building OptiX acceleration structure
+Fra:24 Mem:950.58M (Peak 951.02M) | Time:00:00.62 | Mem:9.22M, Peak:12.57M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.011 20/121 | Building BVH
+Fra:24 Mem:950.58M (Peak 951.02M) | Time:00:00.62 | Mem:9.22M, Peak:12.57M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.011 20/121 | Building OptiX acceleration structure
+Fra:24 Mem:950.09M (Peak 951.02M) | Time:00:00.63 | Mem:10.79M, Peak:12.69M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.012 22/121 | Building BVH
+Fra:24 Mem:950.09M (Peak 951.02M) | Time:00:00.63 | Mem:10.79M, Peak:12.69M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.012 22/121 | Building OptiX acceleration structure
+Fra:24 Mem:950.14M (Peak 951.02M) | Time:00:00.63 | Mem:14.85M, Peak:14.85M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 左翅膀 · 奶黄羽片 1 · 分层梳理长绒 21/121 | Building BVH
+Fra:24 Mem:950.14M (Peak 951.02M) | Time:00:00.63 | Mem:14.85M, Peak:14.85M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 左翅膀 · 奶黄羽片 1 · 分层梳理长绒 21/121 | Building OptiX acceleration structure
+Fra:24 Mem:949.47M (Peak 951.02M) | Time:00:00.63 | Mem:15.76M, Peak:21.51M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 左软侧鳍 Mesh 114/121 | Building BVH
+Fra:24 Mem:949.47M (Peak 951.02M) | Time:00:00.63 | Mem:15.76M, Peak:21.51M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 左软侧鳍 Mesh 114/121 | Building OptiX acceleration structure
+Fra:24 Mem:949.48M (Peak 951.02M) | Time:00:00.63 | Mem:15.83M, Peak:21.51M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 左翅膀 · 灰色羽尖 2 · 分层梳理长绒 23/121 | Building BVH
+Fra:24 Mem:949.48M (Peak 951.02M) | Time:00:00.63 | Mem:15.83M, Peak:21.51M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 左翅膀 · 灰色羽尖 2 · 分层梳理长绒 23/121 | Building OptiX acceleration structure
+Fra:24 Mem:949.47M (Peak 951.02M) | Time:00:00.63 | Mem:16.39M, Peak:21.51M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.013 24/121 | Building BVH
+Fra:24 Mem:949.47M (Peak 951.02M) | Time:00:00.63 | Mem:16.39M, Peak:21.51M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.013 24/121 | Building OptiX acceleration structure
+Fra:24 Mem:949.47M (Peak 951.02M) | Time:00:00.64 | Mem:16.46M, Peak:21.51M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 歪歪的软背鳍 · 分层梳理长绒 113/121 | Building BVH
+Fra:24 Mem:949.47M (Peak 951.02M) | Time:00:00.64 | Mem:16.46M, Peak:21.51M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 歪歪的软背鳍 · 分层梳理长绒 113/121 | Building OptiX acceleration structure
+Fra:24 Mem:950.77M (Peak 951.02M) | Time:00:00.64 | Mem:18.85M, Peak:21.51M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 左翅膀 · 奶黄羽片 2 · 分层梳理长绒 25/121 | Building BVH
+Fra:24 Mem:950.77M (Peak 951.02M) | Time:00:00.64 | Mem:18.85M, Peak:21.51M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 左翅膀 · 奶黄羽片 2 · 分层梳理长绒 25/121 | Building OptiX acceleration structure
+Fra:24 Mem:950.77M (Peak 951.02M) | Time:00:00.64 | Mem:17.96M, Peak:21.51M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.014 26/121 | Building BVH
+Fra:24 Mem:950.77M (Peak 951.02M) | Time:00:00.64 | Mem:17.96M, Peak:21.51M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.014 26/121 | Building OptiX acceleration structure
+Fra:24 Mem:948.88M (Peak 951.02M) | Time:00:00.65 | Mem:19.50M, Peak:25.16M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 歪歪的软背鳍 Mesh 112/121 | Building BVH
+Fra:24 Mem:948.88M (Peak 951.02M) | Time:00:00.65 | Mem:19.50M, Peak:25.16M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 歪歪的软背鳍 Mesh 112/121 | Building OptiX acceleration structure
+Fra:24 Mem:948.88M (Peak 951.02M) | Time:00:00.65 | Mem:19.52M, Peak:25.16M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 右刺绣鳃 2 111/121 | Building BVH
+Fra:24 Mem:948.88M (Peak 951.02M) | Time:00:00.65 | Mem:19.52M, Peak:25.16M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 右刺绣鳃 2 111/121 | Building OptiX acceleration structure
+Fra:24 Mem:948.88M (Peak 951.02M) | Time:00:00.65 | Mem:19.59M, Peak:25.16M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 右刺绣鳃 1 110/121 | Building BVH
+Fra:24 Mem:948.88M (Peak 951.02M) | Time:00:00.65 | Mem:19.59M, Peak:25.16M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 右刺绣鳃 1 110/121 | Building OptiX acceleration structure
+Fra:24 Mem:948.88M (Peak 951.02M) | Time:00:00.65 | Mem:19.67M, Peak:25.16M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 右刺绣鳃 0 109/121 | Building BVH
+Fra:24 Mem:948.88M (Peak 951.02M) | Time:00:00.65 | Mem:19.67M, Peak:25.16M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 右刺绣鳃 0 109/121 | Building OptiX acceleration structure
+Fra:24 Mem:948.88M (Peak 951.02M) | Time:00:00.65 | Mem:19.74M, Peak:25.16M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.034 108/121 | Building BVH
+Fra:24 Mem:948.88M (Peak 951.02M) | Time:00:00.65 | Mem:19.74M, Peak:25.16M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.034 108/121 | Building OptiX acceleration structure
+Fra:24 Mem:948.88M (Peak 951.02M) | Time:00:00.65 | Mem:19.85M, Peak:25.16M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.033 107/121 | Building BVH
+Fra:24 Mem:948.88M (Peak 951.02M) | Time:00:00.65 | Mem:19.85M, Peak:25.16M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.033 107/121 | Building OptiX acceleration structure
+Fra:24 Mem:948.88M (Peak 951.02M) | Time:00:00.65 | Mem:19.96M, Peak:25.16M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 左刺绣鳃 2 106/121 | Building BVH
+Fra:24 Mem:948.88M (Peak 951.02M) | Time:00:00.65 | Mem:19.96M, Peak:25.16M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 左刺绣鳃 2 106/121 | Building OptiX acceleration structure
+Fra:24 Mem:948.88M (Peak 951.02M) | Time:00:00.65 | Mem:20.04M, Peak:25.16M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 左刺绣鳃 1 105/121 | Building BVH
+Fra:24 Mem:948.88M (Peak 951.02M) | Time:00:00.65 | Mem:20.04M, Peak:25.16M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 左刺绣鳃 1 105/121 | Building OptiX acceleration structure
+Fra:24 Mem:948.88M (Peak 951.02M) | Time:00:00.66 | Mem:20.11M, Peak:25.16M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 左刺绣鳃 0 104/121 | Building BVH
+Fra:24 Mem:948.88M (Peak 951.02M) | Time:00:00.66 | Mem:20.11M, Peak:25.16M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 左刺绣鳃 0 104/121 | Building OptiX acceleration structure
+Fra:24 Mem:948.88M (Peak 951.02M) | Time:00:00.66 | Mem:20.18M, Peak:25.16M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.032 103/121 | Building BVH
+Fra:24 Mem:948.88M (Peak 951.02M) | Time:00:00.66 | Mem:20.18M, Peak:25.16M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.032 103/121 | Building OptiX acceleration structure
+Fra:24 Mem:948.97M (Peak 951.02M) | Time:00:00.66 | Mem:20.77M, Peak:25.16M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 右翅膀 · 蓬松肩 · 分层梳理长绒 27/121 | Building BVH
+Fra:24 Mem:948.97M (Peak 951.02M) | Time:00:00.66 | Mem:20.77M, Peak:25.16M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 右翅膀 · 蓬松肩 · 分层梳理长绒 27/121 | Building OptiX acceleration structure
+Fra:24 Mem:952.58M (Peak 952.68M) | Time:00:00.66 | Mem:20.30M, Peak:25.16M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.031 102/121 | Building BVH
+Fra:24 Mem:952.58M (Peak 952.68M) | Time:00:00.66 | Mem:20.30M, Peak:25.16M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.031 102/121 | Building OptiX acceleration structure
+Fra:24 Mem:952.58M (Peak 952.68M) | Time:00:00.66 | Mem:20.41M, Peak:25.16M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 20 · 分层梳理长绒 101/121 | Building BVH
+Fra:24 Mem:952.58M (Peak 952.68M) | Time:00:00.66 | Mem:20.41M, Peak:25.16M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 20 · 分层梳理长绒 101/121 | Building OptiX acceleration structure
+Fra:24 Mem:952.58M (Peak 952.68M) | Time:00:00.66 | Mem:20.50M, Peak:25.16M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 20 Mesh 100/121 | Building BVH
+Fra:24 Mem:952.58M (Peak 952.68M) | Time:00:00.66 | Mem:20.50M, Peak:25.16M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 20 Mesh 100/121 | Building OptiX acceleration structure
+Fra:24 Mem:952.58M (Peak 952.68M) | Time:00:00.66 | Mem:20.51M, Peak:25.16M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 19 · 分层梳理长绒 99/121 | Building BVH
+Fra:24 Mem:952.58M (Peak 952.68M) | Time:00:00.66 | Mem:20.51M, Peak:25.16M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 19 · 分层梳理长绒 99/121 | Building OptiX acceleration structure
+Fra:24 Mem:952.58M (Peak 952.68M) | Time:00:00.66 | Mem:20.61M, Peak:25.16M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 19 Mesh 98/121 | Building BVH
+Fra:24 Mem:952.58M (Peak 952.68M) | Time:00:00.66 | Mem:20.61M, Peak:25.16M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 19 Mesh 98/121 | Building OptiX acceleration structure
+Fra:24 Mem:952.58M (Peak 952.68M) | Time:00:00.66 | Mem:20.62M, Peak:25.16M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 18 · 分层梳理长绒 97/121 | Building BVH
+Fra:24 Mem:952.58M (Peak 952.68M) | Time:00:00.66 | Mem:20.62M, Peak:25.16M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 18 · 分层梳理长绒 97/121 | Building OptiX acceleration structure
+Fra:24 Mem:952.58M (Peak 952.68M) | Time:00:00.66 | Mem:20.71M, Peak:25.16M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 18 Mesh 96/121 | Building BVH
+Fra:24 Mem:952.58M (Peak 952.68M) | Time:00:00.66 | Mem:20.71M, Peak:25.16M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 18 Mesh 96/121 | Building OptiX acceleration structure
+Fra:24 Mem:952.58M (Peak 952.68M) | Time:00:00.66 | Mem:20.72M, Peak:25.16M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 17 · 分层梳理长绒 95/121 | Building BVH
+Fra:24 Mem:952.58M (Peak 952.68M) | Time:00:00.66 | Mem:20.72M, Peak:25.16M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 17 · 分层梳理长绒 95/121 | Building OptiX acceleration structure
+Fra:24 Mem:952.58M (Peak 952.68M) | Time:00:00.66 | Mem:20.81M, Peak:25.16M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 17 Mesh 94/121 | Building BVH
+Fra:24 Mem:952.58M (Peak 952.68M) | Time:00:00.67 | Mem:20.81M, Peak:25.16M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 17 Mesh 94/121 | Building OptiX acceleration structure
+Fra:24 Mem:952.58M (Peak 952.68M) | Time:00:00.67 | Mem:20.82M, Peak:25.16M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 16 · 分层梳理长绒 93/121 | Building BVH
+Fra:24 Mem:952.59M (Peak 952.68M) | Time:00:00.67 | Mem:20.82M, Peak:25.16M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 16 · 分层梳理长绒 93/121 | Building OptiX acceleration structure
+Fra:24 Mem:952.59M (Peak 952.68M) | Time:00:00.67 | Mem:20.91M, Peak:25.16M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 16 Mesh 92/121 | Building BVH
+Fra:24 Mem:952.59M (Peak 952.68M) | Time:00:00.67 | Mem:20.91M, Peak:25.16M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 16 Mesh 92/121 | Building OptiX acceleration structure
+Fra:24 Mem:952.59M (Peak 952.68M) | Time:00:00.67 | Mem:20.92M, Peak:25.16M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 15 · 分层梳理长绒 91/121 | Building BVH
+Fra:24 Mem:952.59M (Peak 952.68M) | Time:00:00.67 | Mem:20.92M, Peak:25.16M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 15 · 分层梳理长绒 91/121 | Building OptiX acceleration structure
+Fra:24 Mem:952.59M (Peak 952.68M) | Time:00:00.67 | Mem:38.46M, Peak:38.64M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 15 Mesh 90/121 | Building BVH
+Fra:24 Mem:952.59M (Peak 952.68M) | Time:00:00.67 | Mem:38.46M, Peak:38.64M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 15 Mesh 90/121 | Building OptiX acceleration structure
+Fra:24 Mem:948.88M (Peak 952.68M) | Time:00:00.68 | Mem:39.29M, Peak:56.09M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.015 28/121 | Building BVH
+Fra:24 Mem:948.88M (Peak 952.68M) | Time:00:00.68 | Mem:39.29M, Peak:56.09M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.015 28/121 | Building OptiX acceleration structure
+Fra:24 Mem:948.16M (Peak 952.68M) | Time:00:00.68 | Mem:39.57M, Peak:56.09M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.016 30/121 | Building BVH
+Fra:24 Mem:948.16M (Peak 952.68M) | Time:00:00.68 | Mem:39.57M, Peak:56.09M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.016 30/121 | Building OptiX acceleration structure
+Fra:24 Mem:948.22M (Peak 952.68M) | Time:00:00.68 | Mem:104.85M, Peak:104.85M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 右翅膀 · 灰色羽尖 0 · 分层梳理长绒 29/121 | Building BVH
+Fra:24 Mem:948.22M (Peak 952.68M) | Time:00:00.68 | Mem:104.85M, Peak:104.85M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 右翅膀 · 灰色羽尖 0 · 分层梳理长绒 29/121 | Building OptiX acceleration structure
+Fra:24 Mem:934.92M (Peak 952.68M) | Time:00:00.70 | Mem:44.84M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.017 32/121 | Building BVH
+Fra:24 Mem:934.92M (Peak 952.68M) | Time:00:00.70 | Mem:44.84M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.017 32/121 | Building OptiX acceleration structure
+Fra:24 Mem:934.92M (Peak 952.68M) | Time:00:00.70 | Mem:44.91M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.018 34/121 | Building BVH
+Fra:24 Mem:934.92M (Peak 952.68M) | Time:00:00.70 | Mem:44.91M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.018 34/121 | Building OptiX acceleration structure
+Fra:24 Mem:934.92M (Peak 952.68M) | Time:00:00.70 | Mem:44.98M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 右翅膀 · 灰色羽尖 1 · 分层梳理长绒 33/121 | Building BVH
+Fra:24 Mem:934.92M (Peak 952.68M) | Time:00:00.70 | Mem:44.98M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 右翅膀 · 灰色羽尖 1 · 分层梳理长绒 33/121 | Building OptiX acceleration structure
+Fra:24 Mem:935.36M (Peak 952.68M) | Time:00:00.70 | Mem:57.19M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 右翅膀 · 奶黄羽片 1 · 分层梳理长绒 35/121 | Building BVH
+Fra:24 Mem:935.36M (Peak 952.68M) | Time:00:00.70 | Mem:57.19M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 右翅膀 · 奶黄羽片 1 · 分层梳理长绒 35/121 | Building OptiX acceleration structure
+Fra:24 Mem:932.34M (Peak 952.68M) | Time:00:00.70 | Mem:47.05M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.019 36/121 | Building BVH
+Fra:24 Mem:932.34M (Peak 952.68M) | Time:00:00.70 | Mem:47.21M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.019 36/121 | Building OptiX acceleration structure
+Fra:24 Mem:932.34M (Peak 952.68M) | Time:00:00.71 | Mem:46.99M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 右翅膀 · 灰色羽尖 2 · 分层梳理长绒 37/121 | Building BVH
+Fra:24 Mem:932.34M (Peak 952.68M) | Time:00:00.71 | Mem:46.99M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 右翅膀 · 灰色羽尖 2 · 分层梳理长绒 37/121 | Building OptiX acceleration structure
+Fra:24 Mem:932.34M (Peak 952.68M) | Time:00:00.71 | Mem:47.62M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.020 38/121 | Building BVH
+Fra:24 Mem:932.34M (Peak 952.68M) | Time:00:00.71 | Mem:47.62M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.020 38/121 | Building OptiX acceleration structure
+Fra:24 Mem:932.33M (Peak 952.68M) | Time:00:00.71 | Mem:49.78M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 14 · 分层梳理长绒 89/121 | Building BVH
+Fra:24 Mem:932.33M (Peak 952.68M) | Time:00:00.71 | Mem:49.78M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 14 · 分层梳理长绒 89/121 | Building OptiX acceleration structure
+Fra:24 Mem:931.96M (Peak 952.68M) | Time:00:00.71 | Mem:47.94M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 右翅膀 · 奶黄羽片 0 · 分层梳理长绒 31/121 | Building BVH
+Fra:24 Mem:931.96M (Peak 952.68M) | Time:00:00.71 | Mem:47.94M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 右翅膀 · 奶黄羽片 0 · 分层梳理长绒 31/121 | Building OptiX acceleration structure
+Fra:24 Mem:931.91M (Peak 952.68M) | Time:00:00.72 | Mem:48.84M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.021 40/121 | Building BVH
+Fra:24 Mem:931.91M (Peak 952.68M) | Time:00:00.72 | Mem:48.84M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.021 40/121 | Building OptiX acceleration structure
+Fra:24 Mem:932.00M (Peak 952.68M) | Time:00:00.72 | Mem:49.42M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 右翅膀 · 奶黄羽片 2 · 分层梳理长绒 39/121 | Building BVH
+Fra:24 Mem:932.00M (Peak 952.68M) | Time:00:00.72 | Mem:49.42M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 右翅膀 · 奶黄羽片 2 · 分层梳理长绒 39/121 | Building OptiX acceleration structure
+Fra:24 Mem:932.59M (Peak 952.68M) | Time:00:00.72 | Mem:49.64M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.022 41/121 | Building BVH
+Fra:24 Mem:932.59M (Peak 952.68M) | Time:00:00.72 | Mem:49.64M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.022 41/121 | Building OptiX acceleration structure
+Fra:24 Mem:932.52M (Peak 952.68M) | Time:00:00.73 | Mem:49.79M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 14 Mesh 88/121 | Building BVH
+Fra:24 Mem:932.52M (Peak 952.68M) | Time:00:00.73 | Mem:49.79M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 14 Mesh 88/121 | Building OptiX acceleration structure
+Fra:24 Mem:932.53M (Peak 952.68M) | Time:00:00.73 | Mem:53.06M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 左脚 · 脚背 · 分层梳理长绒 42/121 | Building BVH
+Fra:24 Mem:932.53M (Peak 952.68M) | Time:00:00.73 | Mem:53.06M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 左脚 · 脚背 · 分层梳理长绒 42/121 | Building OptiX acceleration structure
+Fra:24 Mem:932.81M (Peak 952.68M) | Time:00:00.73 | Mem:50.00M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.023 43/121 | Building BVH
+Fra:24 Mem:932.81M (Peak 952.68M) | Time:00:00.73 | Mem:50.00M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.023 43/121 | Building OptiX acceleration structure
+Fra:24 Mem:932.42M (Peak 952.68M) | Time:00:00.73 | Mem:54.47M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 左脚 · 圆脚趾 0 · 分层梳理长绒 44/121 | Building BVH
+Fra:24 Mem:932.42M (Peak 952.68M) | Time:00:00.73 | Mem:54.47M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 左脚 · 圆脚趾 0 · 分层梳理长绒 44/121 | Building OptiX acceleration structure
+Fra:24 Mem:932.15M (Peak 952.68M) | Time:00:00.73 | Mem:51.41M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.024 45/121 | Building BVH
+Fra:24 Mem:932.15M (Peak 952.68M) | Time:00:00.73 | Mem:51.41M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.024 45/121 | Building OptiX acceleration structure
+Fra:24 Mem:932.15M (Peak 952.68M) | Time:00:00.73 | Mem:51.93M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.025 47/121 | Building BVH
+Fra:24 Mem:932.15M (Peak 952.68M) | Time:00:00.73 | Mem:51.93M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.025 47/121 | Building OptiX acceleration structure
+Fra:24 Mem:932.20M (Peak 952.68M) | Time:00:00.74 | Mem:52.24M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 13 · 分层梳理长绒 87/121 | Building BVH
+Fra:24 Mem:932.20M (Peak 952.68M) | Time:00:00.74 | Mem:52.24M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 13 · 分层梳理长绒 87/121 | Building OptiX acceleration structure
+Fra:24 Mem:932.27M (Peak 952.68M) | Time:00:00.74 | Mem:52.31M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 左脚 · 圆脚趾 1 · 分层梳理长绒 46/121 | Building BVH
+Fra:24 Mem:932.27M (Peak 952.68M) | Time:00:00.74 | Mem:52.31M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 左脚 · 圆脚趾 1 · 分层梳理长绒 46/121 | Building OptiX acceleration structure
+Fra:24 Mem:932.62M (Peak 952.68M) | Time:00:00.74 | Mem:56.60M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 左脚 · 圆脚趾 2 · 分层梳理长绒 48/121 | Building BVH
+Fra:24 Mem:932.62M (Peak 952.68M) | Time:00:00.74 | Mem:56.60M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 左脚 · 圆脚趾 2 · 分层梳理长绒 48/121 | Building OptiX acceleration structure
+Fra:24 Mem:932.07M (Peak 952.68M) | Time:00:00.74 | Mem:53.14M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.026 49/121 | Building BVH
+Fra:24 Mem:932.07M (Peak 952.68M) | Time:00:00.74 | Mem:53.02M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.026 49/121 | Building OptiX acceleration structure
+Fra:24 Mem:932.11M (Peak 952.68M) | Time:00:00.74 | Mem:53.37M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.027 50/121 | Building BVH
+Fra:24 Mem:932.11M (Peak 952.68M) | Time:00:00.74 | Mem:53.37M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.027 50/121 | Building OptiX acceleration structure
+Fra:24 Mem:931.74M (Peak 952.68M) | Time:00:00.74 | Mem:53.65M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.028 52/121 | Building BVH
+Fra:24 Mem:931.74M (Peak 952.68M) | Time:00:00.74 | Mem:53.98M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.028 52/121 | Building OptiX acceleration structure
+Fra:24 Mem:931.73M (Peak 952.68M) | Time:00:00.74 | Mem:53.73M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 13 Mesh 86/121 | Building BVH
+Fra:24 Mem:931.73M (Peak 952.68M) | Time:00:00.74 | Mem:53.73M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 13 Mesh 86/121 | Building OptiX acceleration structure
+Fra:24 Mem:931.32M (Peak 952.68M) | Time:00:00.75 | Mem:55.21M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.029 54/121 | Building BVH
+Fra:24 Mem:931.32M (Peak 952.68M) | Time:00:00.75 | Mem:55.87M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.029 54/121 | Building OptiX acceleration structure
+Fra:24 Mem:930.97M (Peak 952.68M) | Time:00:00.75 | Mem:54.35M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 右脚 · 圆脚趾 0 · 分层梳理长绒 53/121 | Building BVH
+Fra:24 Mem:930.97M (Peak 952.68M) | Time:00:00.75 | Mem:54.35M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 右脚 · 圆脚趾 0 · 分层梳理长绒 53/121 | Building OptiX acceleration structure
+Fra:24 Mem:931.38M (Peak 952.68M) | Time:00:00.75 | Mem:54.54M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 右脚 · 圆脚趾 1 · 分层梳理长绒 55/121 | Building BVH
+Fra:24 Mem:931.28M (Peak 952.68M) | Time:00:00.75 | Mem:54.22M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 右脚 · 圆脚趾 1 · 分层梳理长绒 55/121 | Building OptiX acceleration structure
+Fra:24 Mem:931.69M (Peak 952.68M) | Time:00:00.75 | Mem:54.17M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.030 56/121 | Building BVH
+Fra:24 Mem:931.69M (Peak 952.68M) | Time:00:00.75 | Mem:54.38M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH Sphere.030 56/121 | Building OptiX acceleration structure
+Fra:24 Mem:931.60M (Peak 952.68M) | Time:00:00.75 | Mem:55.10M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 柔软绒布帽 Mesh 58/121 | Building BVH
+Fra:24 Mem:931.60M (Peak 952.68M) | Time:00:00.75 | Mem:55.12M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 柔软绒布帽 Mesh 58/121 | Building OptiX acceleration structure
+Fra:24 Mem:932.28M (Peak 952.68M) | Time:00:00.75 | Mem:55.53M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 右脚 · 圆脚趾 2 · 分层梳理长绒 57/121 | Building BVH
+Fra:24 Mem:932.28M (Peak 952.68M) | Time:00:00.75 | Mem:55.53M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 右脚 · 圆脚趾 2 · 分层梳理长绒 57/121 | Building OptiX acceleration structure
+Fra:24 Mem:932.69M (Peak 952.68M) | Time:00:00.75 | Mem:56.06M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 12 · 分层梳理长绒 85/121 | Building BVH
+Fra:24 Mem:932.69M (Peak 952.68M) | Time:00:00.75 | Mem:56.06M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 12 · 分层梳理长绒 85/121 | Building OptiX acceleration structure
+Fra:24 Mem:932.64M (Peak 952.68M) | Time:00:00.75 | Mem:56.27M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 毛绒软包边 60/121 | Building BVH
+Fra:24 Mem:932.64M (Peak 952.68M) | Time:00:00.75 | Mem:56.27M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 毛绒软包边 60/121 | Building OptiX acceleration structure
+Fra:24 Mem:933.21M (Peak 952.68M) | Time:00:00.75 | Mem:57.43M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 右脚 · 脚背 · 分层梳理长绒 51/121 | Building BVH
+Fra:24 Mem:933.21M (Peak 952.68M) | Time:00:00.75 | Mem:58.74M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 右脚 · 脚背 · 分层梳理长绒 51/121 | Building OptiX acceleration structure
+Fra:24 Mem:933.00M (Peak 952.68M) | Time:00:00.76 | Mem:58.85M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 12 Mesh 84/121 | Building BVH
+Fra:24 Mem:933.00M (Peak 952.68M) | Time:00:00.76 | Mem:58.85M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 12 Mesh 84/121 | Building OptiX acceleration structure
+Fra:24 Mem:933.01M (Peak 952.68M) | Time:00:00.77 | Mem:58.85M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 01 Mesh 62/121 | Building BVH
+Fra:24 Mem:933.01M (Peak 952.68M) | Time:00:00.77 | Mem:58.85M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 01 Mesh 62/121 | Building OptiX acceleration structure
+Fra:24 Mem:933.02M (Peak 952.68M) | Time:00:00.77 | Mem:58.85M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 柔软绒布帽 · 分层梳理长绒 59/121 | Building BVH
+Fra:24 Mem:933.02M (Peak 952.68M) | Time:00:00.77 | Mem:58.85M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 柔软绒布帽 · 分层梳理长绒 59/121 | Building OptiX acceleration structure
+Fra:24 Mem:944.69M (Peak 952.68M) | Time:00:00.77 | Mem:58.85M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 毛绒软包边 · 分层梳理长绒 61/121 | Building BVH
+Fra:24 Mem:944.69M (Peak 952.68M) | Time:00:00.77 | Mem:58.85M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 毛绒软包边 · 分层梳理长绒 61/121 | Building OptiX acceleration structure
+Fra:24 Mem:946.75M (Peak 952.68M) | Time:00:00.79 | Mem:66.46M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 01 · 分层梳理长绒 63/121 | Building BVH
+Fra:24 Mem:946.75M (Peak 952.68M) | Time:00:00.79 | Mem:66.46M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 01 · 分层梳理长绒 63/121 | Building OptiX acceleration structure
+Fra:24 Mem:945.84M (Peak 952.68M) | Time:00:00.79 | Mem:61.68M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 02 Mesh 64/121 | Building BVH
+Fra:24 Mem:945.84M (Peak 952.68M) | Time:00:00.79 | Mem:61.68M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 02 Mesh 64/121 | Building OptiX acceleration structure
+Fra:24 Mem:944.89M (Peak 952.68M) | Time:00:00.79 | Mem:69.93M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 02 · 分层梳理长绒 65/121 | Building BVH
+Fra:24 Mem:944.89M (Peak 952.68M) | Time:00:00.79 | Mem:73.83M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 02 · 分层梳理长绒 65/121 | Building OptiX acceleration structure
+Fra:24 Mem:942.48M (Peak 952.68M) | Time:00:00.79 | Mem:63.21M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 03 Mesh 66/121 | Building BVH
+Fra:24 Mem:942.48M (Peak 952.68M) | Time:00:00.79 | Mem:63.23M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 03 Mesh 66/121 | Building OptiX acceleration structure
+Fra:24 Mem:942.48M (Peak 952.68M) | Time:00:00.80 | Mem:63.22M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 03 · 分层梳理长绒 67/121 | Building BVH
+Fra:24 Mem:942.48M (Peak 952.68M) | Time:00:00.80 | Mem:63.22M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 03 · 分层梳理长绒 67/121 | Building OptiX acceleration structure
+Fra:24 Mem:942.55M (Peak 952.68M) | Time:00:00.80 | Mem:63.60M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 11 · 分层梳理长绒 83/121 | Building BVH
+Fra:24 Mem:942.55M (Peak 952.68M) | Time:00:00.80 | Mem:63.60M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 11 · 分层梳理长绒 83/121 | Building OptiX acceleration structure
+Fra:24 Mem:942.55M (Peak 952.68M) | Time:00:00.80 | Mem:63.37M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 04 Mesh 68/121 | Building BVH
+Fra:24 Mem:942.55M (Peak 952.68M) | Time:00:00.80 | Mem:63.37M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 04 Mesh 68/121 | Building OptiX acceleration structure
+Fra:24 Mem:942.55M (Peak 952.68M) | Time:00:00.80 | Mem:63.70M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 04 · 分层梳理长绒 69/121 | Building BVH
+Fra:24 Mem:942.55M (Peak 952.68M) | Time:00:00.80 | Mem:63.70M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 04 · 分层梳理长绒 69/121 | Building OptiX acceleration structure
+Fra:24 Mem:942.55M (Peak 952.68M) | Time:00:00.80 | Mem:63.47M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 05 Mesh 70/121 | Building BVH
+Fra:24 Mem:942.55M (Peak 952.68M) | Time:00:00.80 | Mem:63.47M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 05 Mesh 70/121 | Building OptiX acceleration structure
+Fra:24 Mem:942.55M (Peak 952.68M) | Time:00:00.80 | Mem:63.81M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 05 · 分层梳理长绒 71/121 | Building BVH
+Fra:24 Mem:942.55M (Peak 952.68M) | Time:00:00.80 | Mem:63.81M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 05 · 分层梳理长绒 71/121 | Building OptiX acceleration structure
+Fra:24 Mem:942.55M (Peak 952.68M) | Time:00:00.80 | Mem:63.50M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 06 Mesh 72/121 | Building BVH
+Fra:24 Mem:942.55M (Peak 952.68M) | Time:00:00.80 | Mem:63.83M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 06 Mesh 72/121 | Building OptiX acceleration structure
+Fra:24 Mem:942.48M (Peak 952.68M) | Time:00:00.80 | Mem:63.60M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 11 Mesh 82/121 | Building BVH
+Fra:24 Mem:942.48M (Peak 952.68M) | Time:00:00.80 | Mem:63.62M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 11 Mesh 82/121 | Building OptiX acceleration structure
+Fra:24 Mem:942.48M (Peak 952.68M) | Time:00:00.80 | Mem:63.94M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 06 · 分层梳理长绒 73/121 | Building BVH
+Fra:24 Mem:942.48M (Peak 952.68M) | Time:00:00.80 | Mem:63.94M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 06 · 分层梳理长绒 73/121 | Building OptiX acceleration structure
+Fra:24 Mem:942.48M (Peak 952.68M) | Time:00:00.81 | Mem:63.70M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 07 Mesh 74/121 | Building BVH
+Fra:24 Mem:942.48M (Peak 952.68M) | Time:00:00.81 | Mem:63.72M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 07 Mesh 74/121 | Building OptiX acceleration structure
+Fra:24 Mem:942.48M (Peak 952.68M) | Time:00:00.81 | Mem:64.04M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 07 · 分层梳理长绒 75/121 | Building BVH
+Fra:24 Mem:942.48M (Peak 952.68M) | Time:00:00.81 | Mem:64.04M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 07 · 分层梳理长绒 75/121 | Building OptiX acceleration structure
+Fra:24 Mem:942.48M (Peak 952.68M) | Time:00:00.81 | Mem:63.81M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 08 Mesh 76/121 | Building BVH
+Fra:24 Mem:942.48M (Peak 952.68M) | Time:00:00.81 | Mem:63.81M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 08 Mesh 76/121 | Building OptiX acceleration structure
+Fra:24 Mem:942.49M (Peak 952.68M) | Time:00:00.82 | Mem:98.15M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 08 · 分层梳理长绒 77/121 | Building BVH
+Fra:24 Mem:942.49M (Peak 952.68M) | Time:00:00.82 | Mem:98.15M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 08 · 分层梳理长绒 77/121 | Building OptiX acceleration structure
+Fra:24 Mem:942.49M (Peak 952.68M) | Time:00:00.83 | Mem:98.25M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 09 Mesh 78/121 | Building BVH
+Fra:24 Mem:942.49M (Peak 952.68M) | Time:00:00.83 | Mem:98.25M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 09 Mesh 78/121 | Building OptiX acceleration structure
+Fra:24 Mem:942.49M (Peak 952.68M) | Time:00:00.83 | Mem:98.59M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 09 · 分层梳理长绒 79/121 | Building BVH
+Fra:24 Mem:942.49M (Peak 952.68M) | Time:00:00.83 | Mem:98.59M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 09 · 分层梳理长绒 79/121 | Building OptiX acceleration structure
+Fra:24 Mem:942.49M (Peak 952.68M) | Time:00:00.83 | Mem:98.35M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 10 Mesh 80/121 | Building BVH
+Fra:24 Mem:942.49M (Peak 952.68M) | Time:00:00.83 | Mem:98.57M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 10 Mesh 80/121 | Building OptiX acceleration structure
+Fra:24 Mem:942.42M (Peak 952.68M) | Time:00:00.83 | Mem:98.38M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 10 · 分层梳理长绒 81/121 | Building BVH
+Fra:24 Mem:942.42M (Peak 952.68M) | Time:00:00.83 | Mem:98.38M, Peak:104.88M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Geometry BVH 鲨鱼帽 · 白色软牙 10 · 分层梳理长绒 81/121 | Building OptiX acceleration structure
+Fra:24 Mem:896.32M (Peak 952.68M) | Time:00:00.87 | Mem:122.38M, Peak:273.28M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Scene BVH | Building
+Fra:24 Mem:896.32M (Peak 952.68M) | Time:00:00.87 | Mem:122.38M, Peak:273.28M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Scene BVH | Building OptiX acceleration structure
+Fra:24 Mem:896.32M (Peak 952.68M) | Time:00:00.87 | Mem:122.40M, Peak:273.28M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:24 Mem:896.32M (Peak 952.68M) | Time:00:00.87 | Mem:122.40M, Peak:273.28M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Mesh | Computing normals
+Fra:24 Mem:903.70M (Peak 952.68M) | Time:00:00.88 | Mem:122.40M, Peak:273.28M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:24 Mem:903.70M (Peak 952.68M) | Time:00:00.88 | Mem:129.78M, Peak:273.28M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Mesh | Copying Curves to device
+Fra:24 Mem:1008.89M (Peak 1008.89M) | Time:00:00.97 | Mem:234.97M, Peak:273.28M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Objects Flags
+Fra:24 Mem:1008.89M (Peak 1008.89M) | Time:00:00.97 | Mem:234.97M, Peak:273.28M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Primitive Offsets
+Fra:24 Mem:1008.89M (Peak 1008.89M) | Time:00:00.97 | Mem:234.97M, Peak:273.28M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Images
+Fra:24 Mem:1008.89M (Peak 1008.89M) | Time:00:00.97 | Mem:234.97M, Peak:273.28M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Camera Volume
+Fra:24 Mem:1008.89M (Peak 1008.89M) | Time:00:00.97 | Mem:234.97M, Peak:273.28M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Lookup Tables
+Fra:24 Mem:1008.89M (Peak 1008.89M) | Time:00:00.97 | Mem:235.05M, Peak:273.28M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Lights
+Fra:24 Mem:1008.89M (Peak 1008.89M) | Time:00:00.97 | Mem:235.05M, Peak:273.28M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Lights | Computing tree
+Fra:24 Mem:1008.89M (Peak 1008.89M) | Time:00:00.97 | Mem:235.05M, Peak:273.28M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Integrator
+Fra:24 Mem:1008.89M (Peak 1008.89M) | Time:00:00.97 | Mem:235.05M, Peak:273.28M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Film
+Fra:24 Mem:1008.90M (Peak 1008.90M) | Time:00:00.97 | Mem:234.97M, Peak:273.28M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Lookup Tables
+Fra:24 Mem:1008.90M (Peak 1008.90M) | Time:00:00.97 | Mem:235.06M, Peak:273.28M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Baking
+Fra:24 Mem:1008.90M (Peak 1008.90M) | Time:00:00.97 | Mem:235.06M, Peak:273.28M | 02 参考图重做 · 小步抬脚, ViewLayer | Updating Device | Writing constant memory
+Fra:24 Mem:1008.90M (Peak 1008.90M) | Time:00:00.97 | Mem:235.06M, Peak:273.28M | 02 参考图重做 · 小步抬脚, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:24 Mem:1013.16M (Peak 1013.16M) | Time:00:01.04 | Mem:609.06M, Peak:609.06M | 02 参考图重做 · 小步抬脚, ViewLayer | Sample 0/192
+Fra:24 Mem:1433.39M (Peak 1433.39M) | Time:00:01.72 | Remaining:02:10.92 | Mem:1029.29M, Peak:1029.29M | 02 参考图重做 · 小步抬脚, ViewLayer | Sample 1/192
+Fra:24 Mem:1433.40M (Peak 1433.40M) | Time:00:22.05 | Remaining:01:41.24 | Mem:1029.29M, Peak:1029.29M | 02 参考图重做 · 小步抬脚, ViewLayer | Sample 33/192
+Fra:24 Mem:1433.40M (Peak 1433.40M) | Time:00:51.01 | Remaining:01:39.94 | Mem:1029.30M, Peak:1029.30M | 02 参考图重做 · 小步抬脚, ViewLayer | Sample 64/192
+Fra:24 Mem:1433.40M (Peak 1433.40M) | Time:01:03.59 | Remaining:01:27.56 | Mem:1029.30M, Peak:1029.30M | 02 参考图重做 · 小步抬脚, ViewLayer | Sample 80/192
+Fra:24 Mem:1433.40M (Peak 1433.40M) | Time:01:15.84 | Remaining:01:14.80 | Mem:1029.30M, Peak:1029.30M | 02 参考图重做 · 小步抬脚, ViewLayer | Sample 96/192
+Fra:24 Mem:1433.40M (Peak 1433.40M) | Time:01:27.03 | Remaining:01:01.42 | Mem:1029.30M, Peak:1029.30M | 02 参考图重做 · 小步抬脚, ViewLayer | Sample 112/192
+Fra:24 Mem:1433.40M (Peak 1433.40M) | Time:01:38.28 | Remaining:00:48.62 | Mem:1029.30M, Peak:1029.30M | 02 参考图重做 · 小步抬脚, ViewLayer | Sample 128/192
+Fra:24 Mem:1433.40M (Peak 1433.40M) | Time:01:49.58 | Remaining:00:36.17 | Mem:1029.30M, Peak:1029.30M | 02 参考图重做 · 小步抬脚, ViewLayer | Sample 144/192
+Fra:24 Mem:1433.40M (Peak 1433.40M) | Time:02:00.30 | Remaining:00:23.85 | Mem:1029.30M, Peak:1029.30M | 02 参考图重做 · 小步抬脚, ViewLayer | Sample 160/192
+Fra:24 Mem:1433.40M (Peak 1433.40M) | Time:02:10.89 | Remaining:00:11.80 | Mem:1029.30M, Peak:1029.30M | 02 参考图重做 · 小步抬脚, ViewLayer | Sample 176/192
+Fra:24 Mem:1532.28M (Peak 1680.60M) | Time:02:49.84 | Mem:1029.30M, Peak:1029.30M | 02 参考图重做 · 小步抬脚, ViewLayer | Sample 192/192
+Fra:24 Mem:1532.28M (Peak 1680.60M) | Time:02:49.84 | Mem:1029.30M, Peak:1029.30M | 02 参考图重做 · 小步抬脚, ViewLayer | Finished
+Fra:24 Mem:889.38M (Peak 1680.60M) | Time:02:50.08 | Compositing
+Saved: '<project-root>/shark_duck_plush_v2\output\small-step.png'
+Time: 02:50.51 (Saving: 00:00.36)
+
+Info: Saved as "shark_duck_plush_v2.blend"
+PLUSH_RENDER_COMPLETE {"createdAt": "2026-10-13T12:25:58.608451+00:00", "mode": "final", "blender": "4.5.4 LTS", "objects": 129, "hair_curve_objects": 49, "hair_strands": 626700, "image": "<project-root>/shark_duck_plush_v2\\output\\standing.png", "reference_packed": true}
+
+Blender quit

@@ -1,0 +1,15 @@
+{
+  "createdAt": "2026-10-13T11:31:50.163022+00:00",
+  "blender": "4.5.4 LTS",
+  "render_engine": "Cycles",
+  "device": "GPU",
+  "mode": "final",
+  "scenes": [
+    "01 站立 · 鲨鱼帽小黄鸭",
+    "02 小步抬脚 · 侧面"
+  ],
+  "objects": 81,
+  "particle_systems": 28,
+  "source_reference_packed": true,
+  "internal_mechanics_validated": false
+}

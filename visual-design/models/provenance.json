@@ -1,0 +1,30 @@
+{
+  "archive": "portfolio-all-found-2026-11-25.zip",
+  "blend": [
+    {
+      "file": "curved_robot.blend",
+      "source_sha256": "a013e65536c90df5654a2ca84459266dc325712d938e275f6120b273f5dd97a2",
+      "published_sha256": "f4f882ec90f183bcd9f687293bb98af7a10203103847eb66ebf8fcd6e8b96ef9",
+      "bytes": 424454,
+      "contents": {
+        "objects": 1638,
+        "scenes": 2,
+        "actions": 11
+      },
+      "private_text_lines_replaced": 0,
+      "changes": [
+        "Render output paths made scene-relative",
+        "Text auto-execution disabled",
+        "Saved with Blender compression"
+      ],
+      "reopened": true,
+      "new_physics_or_render_run": false
+    }
+  ],
+  "glb": {
+    "sha256": "8b9af21d88452f7bfa29fb2f4505bba7ef22bb941147cdd2ca71b56cd5ee7dc5",
+    "bytes": 13657264,
+    "valid_glb_container": true,
+    "mesh_count": 395
+  }
+}

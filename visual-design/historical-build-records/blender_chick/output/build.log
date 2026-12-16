@@ -1,0 +1,24 @@
+Blender 4.5.4 LTS (hash b3efe983cc58 built 2025-10-28 14:22:47)
+Warning: Path 'E:\4.5\datafiles\assets\brushes\essentials_brushes-gp_draw.blend' cannot be made relative for Material 'Dots Stroke'
+Warning: Path 'E:\4.5\datafiles\assets\brushes\essentials_brushes-gp_draw.blend' cannot be made relative for Material 'Material'
+Fra:1 Mem:342.97M (Peak 416.18M) | Time:00:01.62 | Rendering 1 / 96 samples
+Fra:1 Mem:342.97M (Peak 416.18M) | Time:00:01.99 | Rendering 25 / 96 samples
+Fra:1 Mem:342.97M (Peak 416.18M) | Time:00:02.42 | Rendering 50 / 96 samples
+Fra:1 Mem:342.97M (Peak 416.18M) | Time:00:02.69 | Rendering 75 / 96 samples
+Fra:1 Mem:342.97M (Peak 416.18M) | Time:00:02.89 | Rendering 96 / 96 samples
+Saved: '<project-root>/blender_chick\output\chick-with-shark-hat.png'
+Time: 00:03.36 (Saving: 00:00.40)
+
+Fra:1 Mem:440.71M (Peak 471.32M) | Time:00:00.37 | Rendering 1 / 96 samples
+Fra:1 Mem:440.71M (Peak 471.32M) | Time:00:00.37 | Rendering 25 / 96 samples
+Fra:1 Mem:440.71M (Peak 471.32M) | Time:00:00.37 | Rendering 50 / 96 samples
+Fra:1 Mem:440.71M (Peak 471.32M) | Time:00:00.37 | Rendering 75 / 96 samples
+Fra:1 Mem:440.71M (Peak 471.32M) | Time:00:00.37 | Rendering 96 / 96 samples
+Saved: '<project-root>/blender_chick\output\chick-without-hat.png'
+Time: 00:01.13 (Saving: 00:00.23)
+
+Info: Saved as "chick_exterior.blend"
+Info: Saved as "chick_exterior.blend"
+CHICK_EXTERIOR_DONE {"blender_version": "4.5.4 LTS", "file": "<project-root>/blender_chick\\output\\chick_exterior.blend", "scenes": ["01 小鸡 · 鲨鱼帽", "02 小鸡 · 不戴帽"], "mesh_objects": 41, "fur_curve_objects": 19, "collections": ["01 小鸡身体", "02 脸与五官", "03 左翅膀", "04 右翅膀", "05 左脚", "06 右脚", "07 鲨鱼帽 · 可隐藏", "08 小鸡冠毛 · 脱帽用", "09 摄影棚"], "reference_packed": true, "physics_verified": false, "hardware_fitted": false}
+
+Blender quit

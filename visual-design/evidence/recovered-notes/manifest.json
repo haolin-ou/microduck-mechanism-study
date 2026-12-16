@@ -1,0 +1,62 @@
+[
+  {
+    "path": "blender_chick__README.txt",
+    "archive_entry": "Portfolio/robot-simulation/blender_chick/README.md",
+    "source_sha256": "5f9c29c6ce1bc4692ee5d3836cf8467191483c9ad197bbaf116a5a3432e9d7c9",
+    "published_sha256": "0dc0a9f5f0939f816af57bf857f1d6a398a36acf4539d6d9006415da1435beb0",
+    "bytes": 800,
+    "changes": [
+      "Normalized line endings; private source prefix redacted where present; Markdown stored as historical text"
+    ]
+  },
+  {
+    "path": "shark_duck_blender__README.txt",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_blender/README.md",
+    "source_sha256": "9064bd6ed890f4e4f02ac3696ff648b2fb91c8a844021a77b801fa278c7cfcd6",
+    "published_sha256": "be45b99c8405f2e8f2a1cc75be110cb24e162de3e29efcf0968f14a5630cd302",
+    "bytes": 1235,
+    "changes": [
+      "Normalized line endings; private source prefix redacted where present; Markdown stored as historical text"
+    ]
+  },
+  {
+    "path": "shark_duck_plush_v2__README.txt",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/README.md",
+    "source_sha256": "560330a694dee2e0c66952b007a9765d42b865c24d4a8d920dcc51368bb2ad6a",
+    "published_sha256": "41ae6ddd711919737ecebc17f80f00d7a5e135481cd6e0c72f74b8c4bfa5b9d9",
+    "bytes": 1053,
+    "changes": [
+      "Normalized line endings; private source prefix redacted where present; Markdown stored as historical text"
+    ]
+  },
+  {
+    "path": "shark_duck_rebuild_v4__\u8bf4\u660e.txt",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_rebuild_v4/\u8bf4\u660e.txt",
+    "source_sha256": "a541ee4b57372af1b639df184d8c60897484171eea88164e24cb8b9f71e81aa5",
+    "published_sha256": "3e99b95d6b7400543ddce0d0cae63ec3be77b7f1f31fa25d40d07ebe5a4d6a20",
+    "bytes": 833,
+    "changes": [
+      "Normalized line endings; private source prefix redacted where present; Markdown stored as historical text"
+    ]
+  },
+  {
+    "path": "shark_duck_reference_v3__\u8bf4\u660e.txt",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_reference_v3/\u8bf4\u660e.txt",
+    "source_sha256": "c22662f70dd92434dfe651a4385c7a213c56e2e18a886d388635e8733f57f6a7",
+    "published_sha256": "211b99272755088e08631d52297b958a28fb894bfa8b2dabcc2a9ddef355df5b",
+    "bytes": 1030,
+    "changes": [
+      "Normalized line endings; private source prefix redacted where present; Markdown stored as historical text"
+    ]
+  },
+  {
+    "path": "shark_duck_studio__\u4f7f\u7528\u8bf4\u660e.txt",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_studio/\u4f7f\u7528\u8bf4\u660e.txt",
+    "source_sha256": "416550dbc99d26713d3bbee3b1f129bb1002671720f8c15a61d4ef39c016f1f5",
+    "published_sha256": "14af49b147322389c0fb657c49bde7a59e54b5ed5968a9d0fb2ee53b914915c1",
+    "bytes": 849,
+    "changes": [
+      "Normalized line endings; private source prefix redacted where present; Markdown stored as historical text"
+    ]
+  }
+]

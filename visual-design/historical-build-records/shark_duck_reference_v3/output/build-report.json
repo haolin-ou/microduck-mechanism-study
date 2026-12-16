@@ -1,0 +1,10 @@
+{
+  "createdAt": "2026-10-14T05:49:29.545994+00:00",
+  "mode": "final",
+  "blender": "4.5.4 LTS",
+  "objects": 118,
+  "hair_curve_objects": 43,
+  "hair_strands": 901200,
+  "image": "<project-root>/shark_duck_reference_v3\\output\\standing.png",
+  "reference_packed": true
+}

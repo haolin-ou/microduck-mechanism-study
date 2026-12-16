@@ -1,0 +1,309 @@
+{
+  "repository": "haolin-ou/duck-visual-design-study",
+  "owner_id": 345661989,
+  "release_id": 467533634,
+  "tag": "recovered-blender-scenes-2026-12-03",
+  "models": [
+    {
+      "name": "shark_duck_final__output__shark_duck.blend",
+      "size": 115297653,
+      "sha256": "0a3ca8d28e9dcf98ea6c574c3f89a5c5a4dd8a570c574214a2a5240ea8d5924d",
+      "parts": [
+        {
+          "name": "shark_duck_final__output__shark_duck.blend.part001",
+          "size": 20971520,
+          "sha256": "7b5326b551c3facbde1e2ff3986d43472dc9485807d5c8e53f5e039045020a14"
+        },
+        {
+          "name": "shark_duck_final__output__shark_duck.blend.part002.seg01",
+          "size": 4194304,
+          "sha256": "6ceb588712c8cde3893edbb40647057ee730ace0e0b3ea62526ae10039da7b91"
+        },
+        {
+          "name": "shark_duck_final__output__shark_duck.blend.part002.seg02",
+          "size": 4194304,
+          "sha256": "14b42ed81660c963838fbf6ef98d87807dbeb807d749bd0a3b9560d68017d453"
+        },
+        {
+          "name": "shark_duck_final__output__shark_duck.blend.part002.seg03",
+          "size": 4194304,
+          "sha256": "aae4c2c57ed17d04be6afa682cbb1bce52a2a92925454cd18a49ee2f5f87a760"
+        },
+        {
+          "name": "shark_duck_final__output__shark_duck.blend.part002.seg04",
+          "size": 4194304,
+          "sha256": "ced1e12a60b25e0134a2dbfbc2ab62b80e5f58c26b1ae41bfa5bb46d288cefbb"
+        },
+        {
+          "name": "shark_duck_final__output__shark_duck.blend.part002.seg05",
+          "size": 4194304,
+          "sha256": "71d660293c73be313576328203941c38f3a148bbe91a4d0031a499c0f622bb78"
+        },
+        {
+          "name": "shark_duck_final__output__shark_duck.blend.part003.seg01",
+          "size": 4194304,
+          "sha256": "0d8454fa1e2e82c3ef86d58ba5ad40d2d2572dd9744fe1f0c31a67e830899107"
+        },
+        {
+          "name": "shark_duck_final__output__shark_duck.blend.part003.seg02",
+          "size": 4194304,
+          "sha256": "2dfa04f3a27910c92ced1ec69915315a15239cdd5e3133275313a3c7dd296700"
+        },
+        {
+          "name": "shark_duck_final__output__shark_duck.blend.part003.seg03",
+          "size": 4194304,
+          "sha256": "3bdb0b68481d6b28bed4aa892878cf21217586d6215ca5da0f98828645c3f0b0"
+        },
+        {
+          "name": "shark_duck_final__output__shark_duck.blend.part003.seg04",
+          "size": 4194304,
+          "sha256": "537c3efe29c99beec31f96bc40d009d4dd977c8586b1f3525f58e8ce2aaa3205"
+        },
+        {
+          "name": "shark_duck_final__output__shark_duck.blend.part003.seg05",
+          "size": 4194304,
+          "sha256": "ad1eaf95921f8af47f6468d0014d63b3dbe5a7a3cfc34a8b0d9a10acaf598e1d"
+        },
+        {
+          "name": "shark_duck_final__output__shark_duck.blend.part004.seg01",
+          "size": 4194304,
+          "sha256": "4ff900a0e26215b5bb754772685ea25578d12a326d887deccb3ea2511dd7bd63"
+        },
+        {
+          "name": "shark_duck_final__output__shark_duck.blend.part004.seg02",
+          "size": 4194304,
+          "sha256": "ae820bf4fb51d86b6e9cc0a77ba9fe971d39fbb42b2b176f73da2281893db8b5"
+        },
+        {
+          "name": "shark_duck_final__output__shark_duck.blend.part004.seg03",
+          "size": 4194304,
+          "sha256": "d14894d61ad806aa44e351058c0aad2e3fbb9c9c0b2a8e8dc2d8771cc7616795"
+        },
+        {
+          "name": "shark_duck_final__output__shark_duck.blend.part004.seg04",
+          "size": 4194304,
+          "sha256": "dddf31fbe77ce0f30a3869527950319ca4c5446b47acaff267857e534e75ec8c"
+        },
+        {
+          "name": "shark_duck_final__output__shark_duck.blend.part004.seg05",
+          "size": 4194304,
+          "sha256": "d0180e6d7ae0cbef83de0a1a3b78d22ffcd88289a6bc265b7cca44796c5e9c12"
+        },
+        {
+          "name": "shark_duck_final__output__shark_duck.blend.part005.seg01",
+          "size": 4194304,
+          "sha256": "e8c9ffb994e2b207bd3d3735b314f9cc20fedc217b444ff5eb8274cfb017d754"
+        },
+        {
+          "name": "shark_duck_final__output__shark_duck.blend.part005.seg02",
+          "size": 4194304,
+          "sha256": "2bb26c76eb3167e4f86d7aa708f9b2f72f28e040cc369ea6ca2cbd875b855741"
+        },
+        {
+          "name": "shark_duck_final__output__shark_duck.blend.part005.seg03",
+          "size": 4194304,
+          "sha256": "9278808c7bb32554254c378dd26960008739dae7ace7207f0eb0359e5628d367"
+        },
+        {
+          "name": "shark_duck_final__output__shark_duck.blend.part005.seg04",
+          "size": 4194304,
+          "sha256": "f720b56a6d6893e47cd1f5fc3f0dc0fad38ba78819bb8e0aef25a509a15d90ee"
+        },
+        {
+          "name": "shark_duck_final__output__shark_duck.blend.part005.seg05",
+          "size": 4194304,
+          "sha256": "eb9bf805c08d4200146a49361486f95e012f433026c91f55411421f60a753b91"
+        },
+        {
+          "name": "shark_duck_final__output__shark_duck.blend.part006.seg01",
+          "size": 4194304,
+          "sha256": "268b374c54cf9e51a6b083c1276c9c01eb0a31b96f9d2273df6af0fa2de22393"
+        },
+        {
+          "name": "shark_duck_final__output__shark_duck.blend.part006.seg02",
+          "size": 4194304,
+          "sha256": "6d3bbf2a90a48e8207174d0ada3c74cca6bba658365738d039ebb0773da6b59a"
+        },
+        {
+          "name": "shark_duck_final__output__shark_duck.blend.part006.seg03",
+          "size": 2051445,
+          "sha256": "704bd54ba882c4879de0d5ebd01230aaa0a6bad25264c4c8c8fb2c0289f5317b"
+        }
+      ]
+    },
+    {
+      "name": "shark_duck_reference_v3__output__shark_duck_reference_v3.blend",
+      "size": 112180905,
+      "sha256": "314d80aed98e527ca900ca04f1c5a0ecb3346ada53234dac19a1e90a8d1f9d2c",
+      "parts": [
+        {
+          "name": "shark_duck_reference_v3__output__shark_duck_reference_v3.blend.part001.seg01",
+          "size": 4194304,
+          "sha256": "74cdd1485d39e3853e69500bd6e86dc1357e9f822fb8868477fcd20b8f565a76"
+        },
+        {
+          "name": "shark_duck_reference_v3__output__shark_duck_reference_v3.blend.part001.seg02",
+          "size": 4194304,
+          "sha256": "067d93016adcef6aa19f2c280acd6b567fecd16898a5c9a9ca42f931ea8d32d9"
+        },
+        {
+          "name": "shark_duck_reference_v3__output__shark_duck_reference_v3.blend.part001.seg03",
+          "size": 4194304,
+          "sha256": "00203151f30ea6964c72c0365172a4153c6e9b9d9673581ebbb5a14d70f689dc"
+        },
+        {
+          "name": "shark_duck_reference_v3__output__shark_duck_reference_v3.blend.part001.seg04",
+          "size": 4194304,
+          "sha256": "07341764f287aeed1ebb309cbbf13cc688ac6780e58f39e2261057f088ae87af"
+        },
+        {
+          "name": "shark_duck_reference_v3__output__shark_duck_reference_v3.blend.part001.seg05",
+          "size": 4194304,
+          "sha256": "b8ad06ab22497e1226ee9a1e9f67cfe34e7f23daaf3f9f598789d1d93f9903ee"
+        },
+        {
+          "name": "shark_duck_reference_v3__output__shark_duck_reference_v3.blend.part002.seg01",
+          "size": 4194304,
+          "sha256": "bf85c6dec814c60f7607243439f7af9648412d7331f08ae17b2c756aeacc1923"
+        },
+        {
+          "name": "shark_duck_reference_v3__output__shark_duck_reference_v3.blend.part002.seg02",
+          "size": 4194304,
+          "sha256": "dbd61e6be0f9ab22f3a13a01fa42dce5934d269488b1b18470db1409297bc457"
+        },
+        {
+          "name": "shark_duck_reference_v3__output__shark_duck_reference_v3.blend.part002.seg03",
+          "size": 4194304,
+          "sha256": "959c2cbf65c3fc426fd2b456e67bd4aceab3fa77f1e308bc8c10bc15418c2ffc"
+        },
+        {
+          "name": "shark_duck_reference_v3__output__shark_duck_reference_v3.blend.part002.seg04",
+          "size": 4194304,
+          "sha256": "063fd2fe67921553915ee2ef123b52d7da968314ac2c3ee4feefe8b3a608df5e"
+        },
+        {
+          "name": "shark_duck_reference_v3__output__shark_duck_reference_v3.blend.part002.seg05",
+          "size": 4194304,
+          "sha256": "7b379ce16116174c917a0c184ec065e103561c180d685f3217da74527aec2b3e"
+        },
+        {
+          "name": "shark_duck_reference_v3__output__shark_duck_reference_v3.blend.part003.seg01",
+          "size": 4194304,
+          "sha256": "1b6ee8abbe02a78e4d1a11f1d1c3504a165e25e4483b9f3403780afcb28ce8c8"
+        },
+        {
+          "name": "shark_duck_reference_v3__output__shark_duck_reference_v3.blend.part003.seg02",
+          "size": 4194304,
+          "sha256": "71538eaf58b150aa37ce9c3b8bd7e2242bb10c3e15c85338582a35a87b1ba5ec"
+        },
+        {
+          "name": "shark_duck_reference_v3__output__shark_duck_reference_v3.blend.part003.seg03",
+          "size": 4194304,
+          "sha256": "5301d4a2bb778bbd9642ecf45a4c0a24498a446115adaed2d8c322db23c232e6"
+        },
+        {
+          "name": "shark_duck_reference_v3__output__shark_duck_reference_v3.blend.part003.seg04",
+          "size": 4194304,
+          "sha256": "85f28faee7995be2b0ce1873ef7e64570d31656f95c8fae1f6f42ca4e23eac11"
+        },
+        {
+          "name": "shark_duck_reference_v3__output__shark_duck_reference_v3.blend.part003.seg05",
+          "size": 4194304,
+          "sha256": "43fe391accb40a98963d67f1a96cb1454bae667d96ada2ce213bb9fddf949642"
+        },
+        {
+          "name": "shark_duck_reference_v3__output__shark_duck_reference_v3.blend.part004.seg01",
+          "size": 4194304,
+          "sha256": "b36217efe8308ecf054ad5afc74abdc40688941ee943c27e7a7cd6c27c1cfac8"
+        },
+        {
+          "name": "shark_duck_reference_v3__output__shark_duck_reference_v3.blend.part004.seg02",
+          "size": 4194304,
+          "sha256": "bb4f5aa5a69b3cf6a46880e7443f67500ed9c5991314e0304aa4a3f455da5133"
+        },
+        {
+          "name": "shark_duck_reference_v3__output__shark_duck_reference_v3.blend.part004.seg03",
+          "size": 4194304,
+          "sha256": "68cd148e1c83e75f7e23938026f3f8186928c9de911d4875e9a8186454d8a572"
+        },
+        {
+          "name": "shark_duck_reference_v3__output__shark_duck_reference_v3.blend.part004.seg04",
+          "size": 4194304,
+          "sha256": "128da0a3f01a6db50a2928119338f422da349626e736eeb8d0eeaac08fc7f294"
+        },
+        {
+          "name": "shark_duck_reference_v3__output__shark_duck_reference_v3.blend.part004.seg05",
+          "size": 4194304,
+          "sha256": "5254152d9893a6acdcfc049b6f50ee1d031b080340b3013f18ac91d26358f668"
+        },
+        {
+          "name": "shark_duck_reference_v3__output__shark_duck_reference_v3.blend.part005.seg01",
+          "size": 4194304,
+          "sha256": "ba4f195b13e2242d9f3c4d45793a401a5116bdd4f640bcb0d7bdee75c1435b9a"
+        },
+        {
+          "name": "shark_duck_reference_v3__output__shark_duck_reference_v3.blend.part005.seg02",
+          "size": 4194304,
+          "sha256": "3adb46d16c3594ccd3500ea1107c2941df0cec7896875d96b3b5b7f9fd1492a0"
+        },
+        {
+          "name": "shark_duck_reference_v3__output__shark_duck_reference_v3.blend.part005.seg03",
+          "size": 4194304,
+          "sha256": "398b739abe4f8d3b2b140dc10b3c3bae458cb17affe1047d154a89a42155d323"
+        },
+        {
+          "name": "shark_duck_reference_v3__output__shark_duck_reference_v3.blend.part005.seg04",
+          "size": 4194304,
+          "sha256": "23dfce6199a72afb652d4407e2389d5f5c464a2e3f7ee2e5266011db5ac47c69"
+        },
+        {
+          "name": "shark_duck_reference_v3__output__shark_duck_reference_v3.blend.part005.seg05",
+          "size": 4194304,
+          "sha256": "b501c32e733f10af9564125e4471b337d5d9d8401d2e4d64464800c0405888a7"
+        },
+        {
+          "name": "shark_duck_reference_v3__output__shark_duck_reference_v3.blend.part006.seg01",
+          "size": 4194304,
+          "sha256": "b2b1a64b98cf2dca6a92a5757c1d3823a4ddc39d06826b0fa7362966379c29b2"
+        },
+        {
+          "name": "shark_duck_reference_v3__output__shark_duck_reference_v3.blend.part006.seg02",
+          "size": 3129001,
+          "sha256": "16758d97e75637d02952aaedfb936490c4130dc9ccebbc23dfda9b4ebf361751"
+        }
+      ]
+    }
+  ],
+  "all_models": [
+    {
+      "name": "shark_duck_final__output__shark_duck.blend",
+      "size": 115297653,
+      "sha256": "0a3ca8d28e9dcf98ea6c574c3f89a5c5a4dd8a570c574214a2a5240ea8d5924d"
+    },
+    {
+      "name": "shark_duck_plush_v2__output__shark_duck_plush_v2.blend",
+      "size": 68052303,
+      "sha256": "b0c4fe7c1a8646e27a36b2f437c66b0a45159eaf45596cffbdda009fa95e2bf2"
+    },
+    {
+      "name": "shark_duck_rebuild_v4__output__shark_duck_rebuilt.blend",
+      "size": 115298314,
+      "sha256": "fd6c4e808a1f79f2d3e3e9d907326d92134e12f673c6fab3a0a0be9f4e00dbc3"
+    },
+    {
+      "name": "shark_duck_reference_v3__output__shark_duck_reference_v3.blend",
+      "size": 112180905,
+      "sha256": "314d80aed98e527ca900ca04f1c5a0ecb3346ada53234dac19a1e90a8d1f9d2c"
+    },
+    {
+      "name": "shark_duck_studio__output__shape.blend",
+      "size": 6009572,
+      "sha256": "ecf2112f2b8c4cddd740afa45e6c2693b6184284e770fa265165a47a25b70bd8"
+    },
+    {
+      "name": "shark_duck_studio__output__shark_duck.blend",
+      "size": 99576357,
+      "sha256": "6618ad6514532f182e78ae1689cc4d41ac592a79917bf23957f2e6ae6d27fdb0"
+    }
+  ]
+}

@@ -1,0 +1,440 @@
+[
+  {
+    "path": "blender_chick/output/build.log",
+    "archive_entry": "Portfolio/robot-simulation/blender_chick/output/build.log",
+    "source_sha256": "4a76b225c2e09fe20566a78ba30ef85f45b329a3b396dfebf036379aee205588",
+    "published_sha256": "fbf9c728876f5e92f7a1cb7344a880963f02c8dd5312f14cf8bd2ccb573a7ff4",
+    "bytes": 1891,
+    "changes": [
+      "Replaced private absolute project prefix",
+      "Replaced private absolute project prefix",
+      "Normalized UTF-8/newlines and JSON formatting where applicable"
+    ]
+  },
+  {
+    "path": "blender_chick/output/reopen.log",
+    "archive_entry": "Portfolio/robot-simulation/blender_chick/output/reopen.log",
+    "source_sha256": "c14a2b6a7445fd569276290a2c020a223810929b934d816e483a0867d3d46973",
+    "published_sha256": "4143c504dda965ab3464e400a3e61bb0dbaef608e267ec195771bade279743c3",
+    "bytes": 478,
+    "changes": [
+      "Replaced private absolute project prefix",
+      "Normalized UTF-8/newlines and JSON formatting where applicable"
+    ]
+  },
+  {
+    "path": "blender_chick/output/verification.json",
+    "archive_entry": "Portfolio/robot-simulation/blender_chick/output/verification.json",
+    "source_sha256": "7d89bd8768681df160ebfaf451cbaf8a4d87446fd449152d4c61e38fe4a9e9a1",
+    "published_sha256": "48ab1b24328035aff8e5f1a091a0a23019b6594fd86d27aa6b429aa665452669",
+    "bytes": 553,
+    "changes": [
+      "Replaced private absolute project prefix",
+      "Normalized UTF-8/newlines and JSON formatting where applicable"
+    ]
+  },
+  {
+    "path": "blender_concept/output/build.log",
+    "archive_entry": "Portfolio/robot-simulation/blender_concept/output/build.log",
+    "source_sha256": "3704e070d62d5065a431ad7a187880ed0297b885abc275c0ff4a316c4d997e2d",
+    "published_sha256": "e98649c7791fb787c6c8b4b39aea2b66722c62ed93c70eb68acea6e968b611b0",
+    "bytes": 38150,
+    "changes": [
+      "Replaced private absolute project prefix",
+      "Normalized UTF-8/newlines and JSON formatting where applicable"
+    ]
+  },
+  {
+    "path": "blender_concept/output/fold_review.log",
+    "archive_entry": "Portfolio/robot-simulation/blender_concept/output/fold_review.log",
+    "source_sha256": "d80b3e3138a6d8237213144660ea8b73d079aee4be42097d8c063f6b4f4e50ff",
+    "published_sha256": "030e85837ab983aa85fdca830aa743bb7024a523838c8546b262aaf2026b54f8",
+    "bytes": 632,
+    "changes": [
+      "Replaced private absolute project prefix",
+      "Normalized UTF-8/newlines and JSON formatting where applicable"
+    ]
+  },
+  {
+    "path": "blender_concept/output/ground_bake.log",
+    "archive_entry": "Portfolio/robot-simulation/blender_concept/output/ground_bake.log",
+    "source_sha256": "5257e4311cee5198f1e7df675e1af2a6b40930fccdce03b152d53ce3b1682ff8",
+    "published_sha256": "55e878217c4d9e331b0c71cb0181826af76548de0806bab3efc0b342a9178ebb",
+    "bytes": 215,
+    "changes": [
+      "Replaced private absolute project prefix",
+      "Normalized UTF-8/newlines and JSON formatting where applicable"
+    ]
+  },
+  {
+    "path": "blender_concept/output/inspection.json",
+    "archive_entry": "Portfolio/robot-simulation/blender_concept/output/inspection.json",
+    "source_sha256": "850b4a3ff14f92d3821a33602bd97306e9acc1df726a902572f6342a69299fc8",
+    "published_sha256": "965aaa8079ecd7c8906cffdd976db390785f58e9433e940fdc0f9a430428a774",
+    "bytes": 2368,
+    "changes": [
+      "Normalized UTF-8/newlines and JSON formatting where applicable"
+    ]
+  },
+  {
+    "path": "blender_concept/output/inspection.log",
+    "archive_entry": "Portfolio/robot-simulation/blender_concept/output/inspection.log",
+    "source_sha256": "13d11560f84602b810ad87867328b260aca270d7530d7531886937a7c1a4c1de",
+    "published_sha256": "3d24562009867986a7b424e7820a6892aa982fba3cdfeef2a6bea059652e953a",
+    "bytes": 1982,
+    "changes": [
+      "Replaced private absolute project prefix",
+      "Normalized UTF-8/newlines and JSON formatting where applicable"
+    ]
+  },
+  {
+    "path": "blender_concept/output/verification.json",
+    "archive_entry": "Portfolio/robot-simulation/blender_concept/output/verification.json",
+    "source_sha256": "97788558fabe0ed7e6ef09931f64b6d66d21f5c22db245019b265c6e9de5c9c6",
+    "published_sha256": "f81ae38bf7808d6e29ac12345ac28bc243d66e5717d248698cd934a22b4ed588",
+    "bytes": 1264,
+    "changes": [
+      "Normalized UTF-8/newlines and JSON formatting where applicable"
+    ]
+  },
+  {
+    "path": "shark_duck_blender/output/build-preview-v2.log",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_blender/output/build-preview-v2.log",
+    "source_sha256": "1b2c63e7cdca926a3e6272f739632315e49cb6bb16195354b159f6a9b6997af0",
+    "published_sha256": "38f8350475688dba3aa0dd28f9a5b20987143ef00db7b97c7aee98a6d31956ef",
+    "bytes": 117178,
+    "changes": [
+      "Replaced private absolute project prefix",
+      "Normalized UTF-8/newlines and JSON formatting where applicable"
+    ]
+  },
+  {
+    "path": "shark_duck_blender/output/build-preview.log",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_blender/output/build-preview.log",
+    "source_sha256": "8fb9a99e8bec79845daf7f8f0a0b7a41f240ff83137a4782b23eaa7dd787f4b6",
+    "published_sha256": "53844c985f2aca556c0197aa0d95f368f010ea9124145c842ace3096249fc392",
+    "bytes": 116693,
+    "changes": [
+      "Replaced private absolute project prefix",
+      "Normalized UTF-8/newlines and JSON formatting where applicable"
+    ]
+  },
+  {
+    "path": "shark_duck_blender/output/build-report.json",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_blender/output/build-report.json",
+    "source_sha256": "93b6e6f07ab4c8b3a90b8620042ded42104115a89734e1c7ebf65005f9f9562f",
+    "published_sha256": "52e8bbe56135cce6f779189bc9955cb93a7c9f1e37dee100d054f50eddeb9091",
+    "bytes": 356,
+    "changes": [
+      "Normalized UTF-8/newlines and JSON formatting where applicable"
+    ]
+  },
+  {
+    "path": "shark_duck_blender/output/render-final-verified.log",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_blender/output/render-final-verified.log",
+    "source_sha256": "91c622dfed2c71565e57daabbd08625e37d1835c533ab5511f1074427e22d13e",
+    "published_sha256": "5d10bb3809858f29c3e7e9fb95682ce5cbc844b303056555f742cb8e39c8f6e9",
+    "bytes": 120292,
+    "changes": [
+      "Replaced private absolute project prefix",
+      "Normalized UTF-8/newlines and JSON formatting where applicable"
+    ]
+  },
+  {
+    "path": "shark_duck_blender/output/render-final.log",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_blender/output/render-final.log",
+    "source_sha256": "c6cdec4fbb6f7f8c967f355fb65f9caa49d91c92316ffcdd1e21a33f9a5b21dc",
+    "published_sha256": "a80a52d4f1d70a7543f81e8c1d515abbfae6bb06895762b8cf3e24c93ca3458c",
+    "bytes": 117684,
+    "changes": [
+      "Replaced private absolute project prefix",
+      "Normalized UTF-8/newlines and JSON formatting where applicable"
+    ]
+  },
+  {
+    "path": "shark_duck_blender/output/verification.json",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_blender/output/verification.json",
+    "source_sha256": "3ec97996e5b5db2aac0375b1615f93cb98bd667aa363cdaba63d9a41bd0ff315",
+    "published_sha256": "228bb62312642f403874118821ca70f9db8018d2b7216acbafec6eeb35fcadd1",
+    "bytes": 1261,
+    "changes": [
+      "Normalized UTF-8/newlines and JSON formatting where applicable"
+    ]
+  },
+  {
+    "path": "shark_duck_final/output/render.log",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_final/output/render.log",
+    "source_sha256": "f03cb864c417f8b7559a3dffd7b59d9ec8239c21e563c679d772119c3aa32611",
+    "published_sha256": "6a752db1a9b4de211af5add85b2898391c767d1de95ead282916bbcf95ab2318",
+    "bytes": 114633,
+    "changes": [
+      "Replaced private absolute project prefix",
+      "Normalized UTF-8/newlines and JSON formatting where applicable"
+    ]
+  },
+  {
+    "path": "shark_duck_final/output/verification.json",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_final/output/verification.json",
+    "source_sha256": "39f612fa3e76bb03abde097d2bad64bd6a5017ee3c560e0ae178c5518974e335",
+    "published_sha256": "65865a180834ac0bd35a78fa6e9c4e0223641107eca5822bf5381aea1affd618",
+    "bytes": 748,
+    "changes": [
+      "Normalized UTF-8/newlines and JSON formatting where applicable"
+    ]
+  },
+  {
+    "path": "shark_duck_final/output/verify.log",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_final/output/verify.log",
+    "source_sha256": "42f440854a1263986ab122b177e53a0cf56c94106f2b316646994abababa8535",
+    "published_sha256": "5322e59bfef03b15edfbc803c973ad1dbe572932cf94a890393db03b983d9052",
+    "bytes": 832,
+    "changes": [
+      "Replaced private absolute project prefix",
+      "Normalized UTF-8/newlines and JSON formatting where applicable"
+    ]
+  },
+  {
+    "path": "shark_duck_plush_v2/output/build-report.json",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/output/build-report.json",
+    "source_sha256": "ff19fa0624b0e537861b2341bc32ee087ae9578d8255d5ceec599cf5e0ed8714",
+    "published_sha256": "e33c1a6142297557d40926325dcc8fa946434299015e109bdcd739c3a8918204",
+    "bytes": 270,
+    "changes": [
+      "Replaced private absolute project prefix",
+      "Normalized UTF-8/newlines and JSON formatting where applicable"
+    ]
+  },
+  {
+    "path": "shark_duck_plush_v2/output/final-render.log",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/output/final-render.log",
+    "source_sha256": "4f859a0b11513ba0f36b16602a9e7361089145c80e42ddd6c329c3518652bf99",
+    "published_sha256": "2f135368db126470c7e6e6ff887e37f4c53cfb08d9fa500da1ea1662b6cd70a7",
+    "bytes": 163159,
+    "changes": [
+      "Replaced private absolute project prefix",
+      "Replaced private absolute project prefix",
+      "Normalized UTF-8/newlines and JSON formatting where applicable"
+    ]
+  },
+  {
+    "path": "shark_duck_plush_v2/output/preview-build.log",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/output/preview-build.log",
+    "source_sha256": "aadeeb96c927aeb8f57ea7c34f04be58b7bd7bb2413d2c34af3b4b1844422140",
+    "published_sha256": "0fd2b72ef7b54d4cebe1681db3a0560ccced463fa90e7c49a70dca5930fd319b",
+    "bytes": 79903,
+    "changes": [
+      "Replaced private absolute project prefix",
+      "Replaced private absolute project prefix",
+      "Normalized UTF-8/newlines and JSON formatting where applicable"
+    ]
+  },
+  {
+    "path": "shark_duck_plush_v2/output/preview-refinement.log",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/output/preview-refinement.log",
+    "source_sha256": "c73847a05a01314ed797f6e56c52b933471887d0d9b4506a58a40ead765ea706",
+    "published_sha256": "939fb975a5966858323a15c33efc497b51cb6b89588a0ebe1efaf0c5b2110d71",
+    "bytes": 79370,
+    "changes": [
+      "Replaced private absolute project prefix",
+      "Replaced private absolute project prefix",
+      "Normalized UTF-8/newlines and JSON formatting where applicable"
+    ]
+  },
+  {
+    "path": "shark_duck_plush_v2/output/verification.json",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/output/verification.json",
+    "source_sha256": "0329d02aa60a9b58c9b2f39bb6a69522193d86cb411cd9443c394e8010d784ed",
+    "published_sha256": "f8fda4f2bfe5d9ab03fc6f0d23dfea86e1b85e74f44ddd5355957d1e830fe9c5",
+    "bytes": 765,
+    "changes": [
+      "Normalized UTF-8/newlines and JSON formatting where applicable"
+    ]
+  },
+  {
+    "path": "shark_duck_rebuild_v4/output/final.log",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_rebuild_v4/output/final.log",
+    "source_sha256": "459235ced35a66c617519b75e464c7dee1d99baf7fbae89595c511c429fb7ad3",
+    "published_sha256": "e1f0624a610d82b62be5b124587c415d9e53aa3c6c5401951b1e2d43c69e63bf",
+    "bytes": 116504,
+    "changes": [
+      "Replaced private absolute project prefix",
+      "Normalized UTF-8/newlines and JSON formatting where applicable"
+    ]
+  },
+  {
+    "path": "shark_duck_rebuild_v4/output/plush.log",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_rebuild_v4/output/plush.log",
+    "source_sha256": "8aed0176d2b7a504e5b9897d487fce1e6adaa81f85c81ac5b1a530b419ba8c8b",
+    "published_sha256": "9cdcb07d0155b6dacdaa660bc8d7e687ec0a3059d61c0ec22c4eea8e811b9c06",
+    "bytes": 113809,
+    "changes": [
+      "Replaced private absolute project prefix",
+      "Normalized UTF-8/newlines and JSON formatting where applicable"
+    ]
+  },
+  {
+    "path": "shark_duck_rebuild_v4/output/shape.log",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_rebuild_v4/output/shape.log",
+    "source_sha256": "c4cd365a270423da718c506bd78da7ad4b47c6b8decb0e02215501b4ff466b29",
+    "published_sha256": "703269e8d425ebb6771875d736239bb96bf24792ab059c6eee4cd34725bb42d6",
+    "bytes": 34322,
+    "changes": [
+      "Replaced private absolute project prefix",
+      "Normalized UTF-8/newlines and JSON formatting where applicable"
+    ]
+  },
+  {
+    "path": "shark_duck_rebuild_v4/output/verification.json",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_rebuild_v4/output/verification.json",
+    "source_sha256": "58e53818e2cd4f14a010e0a880dc3f9f6d5b5bf745cd2f95f1e9005123db3ce5",
+    "published_sha256": "4807eb67fb152d26054f10865271a89009c23ebeba82efc7030cd8aef73063e1",
+    "bytes": 677,
+    "changes": [
+      "Normalized UTF-8/newlines and JSON formatting where applicable"
+    ]
+  },
+  {
+    "path": "shark_duck_rebuild_v4/output/verify.log",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_rebuild_v4/output/verify.log",
+    "source_sha256": "d36c412f828f213105168608d835f0db9db99261af53b3c826ba904999723e80",
+    "published_sha256": "b91951b1c02247b76a7cddef91cb6680888976778dc4d5c2d84f53da955c0cc0",
+    "bytes": 757,
+    "changes": [
+      "Replaced private absolute project prefix",
+      "Normalized UTF-8/newlines and JSON formatting where applicable"
+    ]
+  },
+  {
+    "path": "shark_duck_reference_v3/output/build-report.json",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_reference_v3/output/build-report.json",
+    "source_sha256": "62bac7f9cb04cd71620371baee8bafd2dfb4a28e8641db0af8bf402cab015c1b",
+    "published_sha256": "28ae762bf2e7a770f0f404047a2b330fc056f081f08cf487e146a7a77223fc32",
+    "bytes": 274,
+    "changes": [
+      "Replaced private absolute project prefix",
+      "Normalized UTF-8/newlines and JSON formatting where applicable"
+    ]
+  },
+  {
+    "path": "shark_duck_reference_v3/output/final.log",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_reference_v3/output/final.log",
+    "source_sha256": "a4f8f6de7f2a75a66e9fe86b6135b5bf29f31221fda3b03430efb16dedd257dc",
+    "published_sha256": "4a5b0062a9c5005b4a372d960f617552c27890e9be128b92712d6eca5c47e954",
+    "bytes": 144738,
+    "changes": [
+      "Replaced private absolute project prefix",
+      "Replaced private absolute project prefix",
+      "Normalized UTF-8/newlines and JSON formatting where applicable"
+    ]
+  },
+  {
+    "path": "shark_duck_reference_v3/output/finish.log",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_reference_v3/output/finish.log",
+    "source_sha256": "53891a5da1c7156b1de4b1dc5cd2ba097d0158d538a02ccf64bd8e5eca7d22c0",
+    "published_sha256": "aec2a3424c51909ceef3949c13ac76fa77e71571b2c8d4cc056f5a0888bb7a22",
+    "bytes": 140509,
+    "changes": [
+      "Replaced private absolute project prefix",
+      "Normalized UTF-8/newlines and JSON formatting where applicable"
+    ]
+  },
+  {
+    "path": "shark_duck_reference_v3/output/preview.log",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_reference_v3/output/preview.log",
+    "source_sha256": "cb646ea7ec967fd5c6d3b679900448298732ad0c6ae2d1a7f542c0740327fd83",
+    "published_sha256": "ed2e5248fc4fee1c0ba86f7dd862b8a3ea0233d3a66c89dc64a0fb08235adb5f",
+    "bytes": 67372,
+    "changes": [
+      "Replaced private absolute project prefix",
+      "Replaced private absolute project prefix",
+      "Normalized UTF-8/newlines and JSON formatting where applicable"
+    ]
+  },
+  {
+    "path": "shark_duck_reference_v3/output/side-fix.log",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_reference_v3/output/side-fix.log",
+    "source_sha256": "b2afea96a316b061e072a6bf478facdafc11bb8b4de07b373c4b6505e531a48c",
+    "published_sha256": "80392643cebd5e3e18889d8fb037b26c571438513f3cd180ab6da12c6a13996b",
+    "bytes": 70103,
+    "changes": [
+      "Replaced private absolute project prefix",
+      "Normalized UTF-8/newlines and JSON formatting where applicable"
+    ]
+  },
+  {
+    "path": "shark_duck_reference_v3/output/verification.json",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_reference_v3/output/verification.json",
+    "source_sha256": "29176cfc64582f24338777f2e93edf215e4a3e9572ff13c077123ec4fbb56b3d",
+    "published_sha256": "bf9f306264d3df9f657e585cb0b015449a7913258fbf3d5dc2d857b079848090",
+    "bytes": 750,
+    "changes": [
+      "Normalized UTF-8/newlines and JSON formatting where applicable"
+    ]
+  },
+  {
+    "path": "shark_duck_reference_v3/output/verify.log",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_reference_v3/output/verify.log",
+    "source_sha256": "96735ce58581454bbafbd4f9da95b5aba7ebb72bc131d50a07bbdaf0c4338323",
+    "published_sha256": "049a0e5e20db1c0754acb6aaab50f4aeb075f508773be07af29251a92e523c1f",
+    "bytes": 838,
+    "changes": [
+      "Replaced private absolute project prefix",
+      "Normalized UTF-8/newlines and JSON formatting where applicable"
+    ]
+  },
+  {
+    "path": "shark_duck_studio/output/delivery-render.log",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_studio/output/delivery-render.log",
+    "source_sha256": "ac99673aeb13d64a6570227d86db3e75fa3b5677d701670a5c80939ae40a20ef",
+    "published_sha256": "076024e57291c0118d0c5407432388ab229da7f16b4c029240ee46e04889de05",
+    "bytes": 154336,
+    "changes": [
+      "Replaced private absolute project prefix",
+      "Normalized UTF-8/newlines and JSON formatting where applicable"
+    ]
+  },
+  {
+    "path": "shark_duck_studio/output/render-refined.log",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_studio/output/render-refined.log",
+    "source_sha256": "99e165f36267c98c97434c70834823adc52a436baba382faec4ed89d1641f091",
+    "published_sha256": "fc91cc307e095a62dfe5bb626560d831770703851832b9c8aef18d8fa716a15c",
+    "bytes": 155760,
+    "changes": [
+      "Replaced private absolute project prefix",
+      "Normalized UTF-8/newlines and JSON formatting where applicable"
+    ]
+  },
+  {
+    "path": "shark_duck_studio/output/render.log",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_studio/output/render.log",
+    "source_sha256": "5d5a25e9d6a01d6d46b3f8cf497c30ddf0bef294749d7878460b22278197945c",
+    "published_sha256": "74a64542ed89b29924684133dfd0e13544df974648a97ee69cd8f5c3f0d87491",
+    "bytes": 155170,
+    "changes": [
+      "Replaced private absolute project prefix",
+      "Normalized UTF-8/newlines and JSON formatting where applicable"
+    ]
+  },
+  {
+    "path": "shark_duck_studio/output/shape.log",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_studio/output/shape.log",
+    "source_sha256": "e5b56782059f10780874d45af2f5ea1ad447f97efd713d8ee2d208b766942582",
+    "published_sha256": "140afd6e5cd259ecd813f5fced8ffc43278991065d1c26d6742e8b54159394c6",
+    "bytes": 34650,
+    "changes": [
+      "Replaced private absolute project prefix",
+      "Normalized UTF-8/newlines and JSON formatting where applicable"
+    ]
+  },
+  {
+    "path": "shark_duck_studio/output/verification.json",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_studio/output/verification.json",
+    "source_sha256": "bda58f9e1dec83390906370edf1b921414c421a6ae5a0d54bfe029e91907ea1c",
+    "published_sha256": "a3068ddf981aea07fcd6e034f9a4ba4b13890c5a6b81335188755b1c2c2b6e5c",
+    "bytes": 695,
+    "changes": [
+      "Replaced private absolute project prefix",
+      "Normalized UTF-8/newlines and JSON formatting where applicable"
+    ]
+  }
+]

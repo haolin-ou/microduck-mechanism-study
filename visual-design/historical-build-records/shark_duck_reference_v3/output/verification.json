@@ -1,0 +1,35 @@
+{
+  "verifiedAt": "2026-10-14T06:09:15.487848+00:00",
+  "blend_reopened": true,
+  "reference_packed": true,
+  "native_curve_objects": 43,
+  "hair_strands": 901200,
+  "body_hair_length_95_percentile_mm": 16.99690707027912,
+  "images": {
+    "standing.png": {
+      "size": [
+        1800,
+        1800
+      ],
+      "bytes": 2998500
+    },
+    "small-step.png": {
+      "size": [
+        1800,
+        1800
+      ],
+      "bytes": 2803335
+    }
+  },
+  "scenes": [
+    "01 原图对照 · 站立",
+    "02 原图对照 · 小步抬脚"
+  ],
+  "foot_lift_metres": [
+    0.03200000151991844,
+    0.0,
+    0.020999997854232788
+  ],
+  "sha256": "c1355f5b319866f0de40472b399f524c958fb95229f3b6e84dec628c1a5472af",
+  "physical_simulation_verified": false
+}

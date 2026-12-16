@@ -1,0 +1,57 @@
+{
+  "verifiedAt": "2026-10-13T11:35:43.650010+00:00",
+  "blend_reopened": true,
+  "blender_version": "4.5.4 LTS",
+  "scenes": [
+    "01 站立 · 鲨鱼帽小黄鸭",
+    "02 小步抬脚 · 侧面"
+  ],
+  "mesh_objects": 61,
+  "hair_systems": 28,
+  "felt_teeth": 20,
+  "shark_fins": 3,
+  "reference_packed": true,
+  "foot_lift_metres": [
+    0.020999997854232788,
+    0.0,
+    0.026999998837709427
+  ],
+  "images": {
+    "standing.png": {
+      "width": 1600,
+      "height": 1600,
+      "bytes": 2380738,
+      "center_pixel": [
+        0.9098039865493774,
+        0.8549020290374756,
+        0.7764706611633301,
+        1.0
+      ],
+      "corner_pixel": [
+        0.9764706492424011,
+        0.9764706492424011,
+        0.9764706492424011,
+        1.0
+      ]
+    },
+    "small-step.png": {
+      "width": 1600,
+      "height": 1600,
+      "bytes": 2260135,
+      "center_pixel": [
+        0.5882353186607361,
+        0.572549045085907,
+        0.5529412031173706,
+        1.0
+      ],
+      "corner_pixel": [
+        0.9764706492424011,
+        0.9764706492424011,
+        0.9764706492424011,
+        1.0
+      ]
+    }
+  },
+  "mechanical_or_physics_validation": false,
+  "blend_sha256": "fb66a86d60a338eba7169755d8749d1ed0e9e21b0afc8717df2a50858ab070c7"
+}

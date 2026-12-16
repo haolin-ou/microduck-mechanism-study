@@ -1,0 +1,279 @@
+[
+  {
+    "path": "blender_chick/output/chick-with-shark-hat.png",
+    "source_sha256": "8ce3376714f05f55bce9cfdffc886341757ccadce37017bd3cf757e7f46dca10",
+    "published_sha256": "8ce3376714f05f55bce9cfdffc886341757ccadce37017bd3cf757e7f46dca10",
+    "bytes": 2557975,
+    "changes": []
+  },
+  {
+    "path": "blender_chick/output/chick-without-hat.png",
+    "source_sha256": "ef4aacbb17e0756387d7d9bbf457d3cf693f2d8a6c4f438ff7f3cef7eec45bd4",
+    "published_sha256": "ef4aacbb17e0756387d7d9bbf457d3cf693f2d8a6c4f438ff7f3cef7eec45bd4",
+    "bytes": 2512440,
+    "changes": []
+  },
+  {
+    "path": "blender_chick/build_chick.py",
+    "source_sha256": "a884129b919fa23b6d9e2c3d36d9e1d9476818ee55aceffd9da4ed3aaaa1249b",
+    "published_sha256": "bc7c1f3f494676d3980a48e4a40b1279fc61318b9009109d3d2608a544835014",
+    "bytes": 16376,
+    "changes": [
+      "Replaced private absolute reference-image path with reference-not-distributed.png; input not bundled."
+    ]
+  },
+  {
+    "path": "blender_chick/verify_blender.py",
+    "source_sha256": "4bd9d90bdaa8fa60a884de18069c6a766f173f83cb22fc62edad8a4c3712e68d",
+    "published_sha256": "8934f0c170cc9d0e1abe392df7def6ef8ec8733fb09c572008fc52cbcdb9de5f",
+    "bytes": 1154,
+    "changes": []
+  },
+  {
+    "path": "blender_concept/output/comparison.png",
+    "source_sha256": "efda11085c97dc0901739edb2ce4dea2594c618394909bb0b63feba4445eae04",
+    "published_sha256": "efda11085c97dc0901739edb2ce4dea2594c618394909bb0b63feba4445eae04",
+    "bytes": 2479147,
+    "changes": []
+  },
+  {
+    "path": "blender_concept/output/fold_review.png",
+    "source_sha256": "b45ea22590077c69b4f4f8dfa9c0838daf131468112f8079978450b660fe4737",
+    "published_sha256": "b45ea22590077c69b4f4f8dfa9c0838daf131468112f8079978450b660fe4737",
+    "bytes": 1828729,
+    "changes": []
+  },
+  {
+    "path": "blender_concept/output/side_structure.png",
+    "source_sha256": "1b5c5e93bf4e4a0ffee6f21ea3df012b437d4f5e8ea17ac7791bab3464819b4b",
+    "published_sha256": "1b5c5e93bf4e4a0ffee6f21ea3df012b437d4f5e8ea17ac7791bab3464819b4b",
+    "bytes": 2283553,
+    "changes": []
+  },
+  {
+    "path": "blender_concept/output/standing.png",
+    "source_sha256": "b5c98bc39685ac08bc18206e4da66b05511f3cc31db7b0aa344fa0f237e7b56a",
+    "published_sha256": "b5c98bc39685ac08bc18206e4da66b05511f3cc31db7b0aa344fa0f237e7b56a",
+    "bytes": 2383561,
+    "changes": []
+  },
+  {
+    "path": "blender_concept/bake_ground.py",
+    "source_sha256": "784c174aa3fe12bf8e78e1749330c918c6485df4ea5bfe8b433906bb9e65d651",
+    "published_sha256": "a7b93df69cd417538ebba2d91916d00e93a0cbcefdae78b770111d3e228e1f84",
+    "bytes": 974,
+    "changes": []
+  },
+  {
+    "path": "blender_concept/build_robot.py",
+    "source_sha256": "0a1ed6026677462120af8a572f38e214b8a86f2d66e5ed94a5e46ce32e8cac05",
+    "published_sha256": "51fa31e7c3c090a4e8132af73cbf9a72d4184bddb7aad5dce4bea9a6f4f5c316",
+    "bytes": 16417,
+    "changes": []
+  },
+  {
+    "path": "blender_concept/geometry.py",
+    "source_sha256": "ba6c011985faae5c44fb1ffc3108f198487fde94f143fee7520e3ee4858a2c1c",
+    "published_sha256": "3ad1bf20db2f7f032b85e7791dc637fcf2d788fec2d497efc46e77a4b8d66f23",
+    "bytes": 5680,
+    "changes": []
+  },
+  {
+    "path": "blender_concept/inspect_dimensions.py",
+    "source_sha256": "282a3bbbc69365b418867fc60448b5a88a11be106c6721ef7c9548be0cb691e6",
+    "published_sha256": "b757167ddab10de86de2aa78601d357033ab4bc3205d56fef00588d68a1ad5e2",
+    "bytes": 842,
+    "changes": [
+      "Changed private absolute model path to project-relative output/curved_robot.blend."
+    ]
+  },
+  {
+    "path": "blender_concept/review_fold.py",
+    "source_sha256": "184179d87bfe39fa561e83f651c2129edc827455391c3e45663e45b6320b3331",
+    "published_sha256": "74389205a971e9a9c984160f5afb2eec7e606db469adcf58a388f26b04262116",
+    "bytes": 895,
+    "changes": []
+  },
+  {
+    "path": "blender_concept/verify_blender.py",
+    "source_sha256": "e8821f22b6d50623810036f6353818e73f9550c84820ee38ab7fda548be6fefc",
+    "published_sha256": "49f5eb94908807884c99e19c78e8423ab39e15194534889c23025694b7390940",
+    "bytes": 2568,
+    "changes": []
+  },
+  {
+    "path": "shark_duck_plush_v2/output/preview.png",
+    "source_sha256": "26571e8e3fbb711615ae38ca73136ee237530a932434317aac591df08fc9c3ec",
+    "published_sha256": "26571e8e3fbb711615ae38ca73136ee237530a932434317aac591df08fc9c3ec",
+    "bytes": 925739,
+    "changes": []
+  },
+  {
+    "path": "shark_duck_plush_v2/output/small-step.png",
+    "source_sha256": "4457d68814ca29282abf0530925aa1a0ecae838972c80a93435b772f2a4e30e9",
+    "published_sha256": "4457d68814ca29282abf0530925aa1a0ecae838972c80a93435b772f2a4e30e9",
+    "bytes": 2748375,
+    "changes": []
+  },
+  {
+    "path": "shark_duck_plush_v2/output/standing.png",
+    "source_sha256": "3de6c48673968d92fa2b72632ccb4b758ec8c76559973b7b1ecf9143cddb0437",
+    "published_sha256": "3de6c48673968d92fa2b72632ccb4b758ec8c76559973b7b1ecf9143cddb0437",
+    "bytes": 3015752,
+    "changes": []
+  },
+  {
+    "path": "shark_duck_plush_v2/build_plush.py",
+    "source_sha256": "4549d6659056ef50d288a1e765225a15a86ff2043ab9c98689bcefea328306e2",
+    "published_sha256": "341540f95170d10967102726d9e3b4a7c0fc6d0608766bd45f125ff60a18dc62",
+    "bytes": 22592,
+    "changes": []
+  },
+  {
+    "path": "shark_duck_plush_v2/export_shell.py",
+    "source_sha256": "066a621549ff4dfff22bfad520655cf7d9d1daa4d1dab578406a9e983546f89a",
+    "published_sha256": "46a68b920edf0256ff3360f3aec9aae8c462f1c1902c36dcea1c353c47ad68b9",
+    "bytes": 9419,
+    "changes": []
+  },
+  {
+    "path": "shark_duck_plush_v2/validate_shell.py",
+    "source_sha256": "f625e7e5c8a9a65115caec16212ed5b03cdd8eecbdcf9532f7cabd023c7cf5ff",
+    "published_sha256": "344a475d63b779988307aea122be23e131158de76c67de4d0d7c0cb1d577670b",
+    "bytes": 3302,
+    "changes": []
+  },
+  {
+    "path": "shark_duck_plush_v2/verify_delivery.py",
+    "source_sha256": "ee98de193a87758b06f3202922b854d8518b8b202f3a1f635ddd4ec1ef661fb8",
+    "published_sha256": "19920a955aa1ace2aac82e2daec009c6ed9153a2577b8377bbdedb83a70e585f",
+    "bytes": 2386,
+    "changes": []
+  },
+  {
+    "path": "shark_duck_rebuild_v4/output/plush.png",
+    "source_sha256": "5bb67a1a789ec8901740ee81f2a4ff157ff26788d2b388c2fe2098a0d28537fc",
+    "published_sha256": "5bb67a1a789ec8901740ee81f2a4ff157ff26788d2b388c2fe2098a0d28537fc",
+    "bytes": 1201808,
+    "changes": []
+  },
+  {
+    "path": "shark_duck_rebuild_v4/output/shape.png",
+    "source_sha256": "e3b1411bfc501575d63219591523ef583c8821b8e0d9561b73958af3d6f7419c",
+    "published_sha256": "e3b1411bfc501575d63219591523ef583c8821b8e0d9561b73958af3d6f7419c",
+    "bytes": 913039,
+    "changes": []
+  },
+  {
+    "path": "shark_duck_rebuild_v4/output/side-preview.png",
+    "source_sha256": "2d20000ce71a396f9633d846ff6e29741c173b812dbf1c75443d87639fc42134",
+    "published_sha256": "2d20000ce71a396f9633d846ff6e29741c173b812dbf1c75443d87639fc42134",
+    "bytes": 1173034,
+    "changes": []
+  },
+  {
+    "path": "shark_duck_rebuild_v4/output/small-step.png",
+    "source_sha256": "10d2bd843decdfaf1a2fa6794828c297e2f6994a20d0ff881bcd435ac48ad0c9",
+    "published_sha256": "10d2bd843decdfaf1a2fa6794828c297e2f6994a20d0ff881bcd435ac48ad0c9",
+    "bytes": 3056186,
+    "changes": []
+  },
+  {
+    "path": "shark_duck_rebuild_v4/output/standing.png",
+    "source_sha256": "c6833ac47f2f4da396f6a801965c10e1319d8c86741a1b77bccc818e15ca440b",
+    "published_sha256": "c6833ac47f2f4da396f6a801965c10e1319d8c86741a1b77bccc818e15ca440b",
+    "bytes": 3174239,
+    "changes": []
+  },
+  {
+    "path": "shark_duck_rebuild_v4/build.py",
+    "source_sha256": "c96030a5d28f701b6478aa8c87d25cd38b2275e6723bfc04f4cf2d99bae5b854",
+    "published_sha256": "60138e9b6d9e7622b9ef5b28c4d2a51583d41451ec01dcc6f5738f8320eb2f8e",
+    "bytes": 22762,
+    "changes": []
+  },
+  {
+    "path": "shark_duck_rebuild_v4/verify.py",
+    "source_sha256": "7785816c4ecf484dfab4cf60da9077716f7ac6643fe59051ea6ed740471b22bd",
+    "published_sha256": "4b667ae6c95c0b06b826c13bbc806519ec2e42af1cde19c16531e6e4fa3fb775",
+    "bytes": 2422,
+    "changes": []
+  },
+  {
+    "path": "shark_duck_final/output/small-step.png",
+    "source_sha256": "4bc23732bc7a09f0a3996df60f1655be25310d3855861273c035a60bf799deac",
+    "published_sha256": "4bc23732bc7a09f0a3996df60f1655be25310d3855861273c035a60bf799deac",
+    "bytes": 3058089,
+    "changes": []
+  },
+  {
+    "path": "shark_duck_final/output/standing.png",
+    "source_sha256": "32da7a70f3e933cd73bb72f2a315bf48087ceeed035d3cd452e55f6471a74776",
+    "published_sha256": "32da7a70f3e933cd73bb72f2a315bf48087ceeed035d3cd452e55f6471a74776",
+    "bytes": 3179649,
+    "changes": []
+  },
+  {
+    "path": "shark_duck_final/refine.py",
+    "source_sha256": "2fff96c444d41c05714811a00924d9a4bc2788b150d9cb0f58174b58c66dce68",
+    "published_sha256": "d2c4b7d4c98b9c0775024bb263e5b232124edfc5a8e24af7e8ba3f9b64660096",
+    "bytes": 5933,
+    "changes": []
+  },
+  {
+    "path": "shark_duck_final/verify.py",
+    "source_sha256": "d557818df307cca7e7fd8dd0d634da3bf17cc41432d11d8f7ae1fcc6e5898ad3",
+    "published_sha256": "c2a04b773cb9f80719b71c181102f63418f6efd470f21290d78776cf7f5e60fd",
+    "bytes": 3084,
+    "changes": []
+  },
+  {
+    "path": "shark_duck_studio/output/front.png",
+    "source_sha256": "00d5c7ce1199c04e1622c2309abab0e9415b93ba69f49e38c278ea4d15c66b92",
+    "published_sha256": "00d5c7ce1199c04e1622c2309abab0e9415b93ba69f49e38c278ea4d15c66b92",
+    "bytes": 2209438,
+    "changes": []
+  },
+  {
+    "path": "shark_duck_studio/output/shape.png",
+    "source_sha256": "43816ee2c4a60e3e62493fb67163dcea94ce98805fc8e0be2f20c1790d332525",
+    "published_sha256": "43816ee2c4a60e3e62493fb67163dcea94ce98805fc8e0be2f20c1790d332525",
+    "bytes": 662544,
+    "changes": []
+  },
+  {
+    "path": "shark_duck_studio/output/side.png",
+    "source_sha256": "af7e025968aa0389015fa3b11a152020ecd76493713819f5f8ed6e0a3570926c",
+    "published_sha256": "af7e025968aa0389015fa3b11a152020ecd76493713819f5f8ed6e0a3570926c",
+    "bytes": 2043514,
+    "changes": []
+  },
+  {
+    "path": "shark_duck_studio/output/three-quarter.png",
+    "source_sha256": "8478fbc3cd74dff346dfd8c6dfc0ebc1693b46925e048627b94ffa8276b5f4eb",
+    "published_sha256": "8478fbc3cd74dff346dfd8c6dfc0ebc1693b46925e048627b94ffa8276b5f4eb",
+    "bytes": 2179115,
+    "changes": []
+  },
+  {
+    "path": "shark_duck_studio/output/three-views.png",
+    "source_sha256": "a58d1e92a6adf677b5d0ebd2bb870063cd543f172123f5d198bf737f94d7940d",
+    "published_sha256": "a58d1e92a6adf677b5d0ebd2bb870063cd543f172123f5d198bf737f94d7940d",
+    "bytes": 1828005,
+    "changes": []
+  },
+  {
+    "path": "shark_duck_studio/build.py",
+    "source_sha256": "9bbba371e8392e26bac20530ad5ec62413e0c667c4e1668e614303a89676c616",
+    "published_sha256": "5d1f0664ab51027d2a0d58a2c8e1a744249b4dca945fe5aa1bdbde7a9c838939",
+    "bytes": 24352,
+    "changes": []
+  },
+  {
+    "path": "shark_duck_studio/verify.py",
+    "source_sha256": "f0090764263995e24c6ff7cfd4736bd4888eedcad3b87f9e17b8e3d0df0e2de4",
+    "published_sha256": "031e73edd1d4b63b6f3c9b82e6a00e6b9e7a1cee2b346d0fb359e347bd48739b",
+    "bytes": 2822,
+    "changes": []
+  }
+]

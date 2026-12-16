@@ -1,0 +1,10 @@
+{
+  "createdAt": "2026-10-13T12:25:58.608451+00:00",
+  "mode": "final",
+  "blender": "4.5.4 LTS",
+  "objects": 129,
+  "hair_curve_objects": 49,
+  "hair_strands": 626700,
+  "image": "<project-root>/shark_duck_plush_v2\\output\\standing.png",
+  "reference_packed": true
+}

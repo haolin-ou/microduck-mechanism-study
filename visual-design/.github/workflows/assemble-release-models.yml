@@ -1,0 +1,34 @@
+name: Assemble recovered release models
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: recovered-release-467533634
+  cancel-in-progress: false
+
+jobs:
+  assemble:
+    if: github.repository == 'haolin-ou/duck-visual-design-study' && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Load assembly code and manifest from this exact commit
+        env:
+          COMMIT_SHA: ${{ github.sha }}
+        run: |
+          python3 - <<'PY'
+          import os, urllib.request
+          from pathlib import Path
+          base = 'https://raw.githubusercontent.com/haolin-ou/duck-visual-design-study/' + os.environ['COMMIT_SHA'] + '/'
+          for source, target in [('tools/assemble_release.py', 'assemble_release.py'), ('release-assets/transfer-manifest.json', 'transfer-manifest.json')]:
+              with urllib.request.urlopen(base + source, timeout=60) as response:
+                  Path(target).write_bytes(response.read())
+          PY
+      - name: Verify parts, restore native models, and clean temporary transport assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 assemble_release.py transfer-manifest.json

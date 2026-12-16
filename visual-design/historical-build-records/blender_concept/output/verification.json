@@ -1,0 +1,68 @@
+{
+  "blender_version": "4.5.4 LTS",
+  "source": "local Blender script, no cloud service",
+  "reference_body_height_mm": 271.6,
+  "actual_body_height_mm": 271.6,
+  "standing_total_extent_mm": [
+    121.828,
+    184.014,
+    302.665
+  ],
+  "robot_objects": 407,
+  "articulated_joints": 10,
+  "poses": {
+    "stand": {
+      "extent_mm": [
+        121.828,
+        184.014,
+        302.665
+      ],
+      "minimum_z_mm": 4e-06,
+      "angles_deg": {
+        "body": 0,
+        "hip": 0,
+        "knee": 0,
+        "ankle": 0,
+        "neck": 0,
+        "head": 0,
+        "loop": 0
+      }
+    },
+    "crouch": {
+      "extent_mm": [
+        166.66,
+        184.014,
+        229.045
+      ],
+      "minimum_z_mm": -3e-06,
+      "angles_deg": {
+        "body": 18,
+        "hip": 29,
+        "knee": -70,
+        "ankle": 41,
+        "neck": 25,
+        "head": -12,
+        "loop": -25
+      }
+    },
+    "fold": {
+      "extent_mm": [
+        182.921,
+        184.014,
+        183.996
+      ],
+      "minimum_z_mm": 3e-06,
+      "angles_deg": {
+        "body": 30,
+        "hip": 30,
+        "knee": -95,
+        "ankle": 20,
+        "neck": 35,
+        "head": -10,
+        "loop": -92
+      }
+    }
+  },
+  "physics_tested": false,
+  "hardware_CAD_fitted": false
+}

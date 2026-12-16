@@ -1,0 +1,7 @@
+# Historical build and verification records
+
+40 nonempty original output logs/reports across eight visual projects, retained as historical evidence. Absolute private project prefixes were replaced with `<project-root>/`; JSON absolute path values were reduced to basenames. All JSON numeric, boolean, null and key/list structure is preserved. Source and prepared hashes are in `manifest.json`. This archive was inspected, not replayed.
+
+Two logs contain failure/error text, indexed in `failure-lines.json`: `blender_chick/output/reopen.log` records a KeyError for a missing reference-image datablock; `shark_duck_final/output/verify.log` records a small unfreed-memory-block message. Their root causes and runtime consequences were not re-diagnosed. Preserve these beside the successful historical records rather than presenting every original run as passing.
+
+Historical JSON fields such as `reference_packed`, `blend_reopened`, object counts and stored image/scene hashes refer to original local scenes and their original checkers. They do not validate the cleaned release copies, which have separate recovery provenance and verification. Some historical verifier fields are fixed assertions in archived scripts, not independent physical measurements. No physics, hardware, trained policy or costly rendering is validated by these logs. A filename containing `final` or `verified` is not itself a success criterion.

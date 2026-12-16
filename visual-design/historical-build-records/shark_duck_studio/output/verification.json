@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "blender": "4.5.4 LTS",
+  "blend": "<project-root>/shark_duck_studio\\output\\shark_duck.blend",
+  "editable_meshes": 49,
+  "mesh_vertices": 290919,
+  "hair_strands": 897450,
+  "teeth": 22,
+  "cameras": [
+    "正面",
+    "四分之三",
+    "侧面"
+  ],
+  "packed_reference": true,
+  "illustrative_height_mm": 299.0,
+  "finite_geometry": true,
+  "renders": {
+    "front": {
+      "pixels": [
+        1500,
+        1500
+      ],
+      "bytes": 2209438
+    },
+    "three-quarter": {
+      "pixels": [
+        1500,
+        1500
+      ],
+      "bytes": 2179115
+    },
+    "side": {
+      "pixels": [
+        1500,
+        1500
+      ],
+      "bytes": 2043514
+    }
+  }
+}

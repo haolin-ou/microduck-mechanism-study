@@ -1,0 +1,24 @@
+{
+  "blender_version": "4.5.4 LTS",
+  "file": "<project-root>/blender_chick\\output\\chick_exterior.blend",
+  "scenes": [
+    "01 小鸡 · 鲨鱼帽",
+    "02 小鸡 · 不戴帽"
+  ],
+  "mesh_objects": 41,
+  "fur_curve_objects": 19,
+  "collections": [
+    "01 小鸡身体",
+    "02 脸与五官",
+    "03 左翅膀",
+    "04 右翅膀",
+    "05 左脚",
+    "06 右脚",
+    "07 鲨鱼帽 · 可隐藏",
+    "08 小鸡冠毛 · 脱帽用",
+    "09 摄影棚"
+  ],
+  "reference_packed": true,
+  "physics_verified": false,
+  "hardware_fitted": false
+}

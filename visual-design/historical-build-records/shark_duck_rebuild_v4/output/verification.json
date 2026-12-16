@@ -1,0 +1,34 @@
+{
+  "verifiedAt": "2026-10-14T11:15:58.809372+00:00",
+  "blender": "4.5.4 LTS",
+  "blend_reopened": true,
+  "reference_packed": true,
+  "scenes": [
+    "01 原图轮廓重建 · 站立",
+    "02 原图轮廓重建 · 小步抬脚"
+  ],
+  "hair_objects": 35,
+  "strands": 1026805,
+  "foot_delta": [
+    0.0,
+    -0.052000001072883606,
+    0.019999997690320015
+  ],
+  "images": {
+    "standing.png": {
+      "pixels": [
+        1800,
+        1800
+      ],
+      "bytes": 3174239
+    },
+    "small-step.png": {
+      "pixels": [
+        1800,
+        1800
+      ],
+      "bytes": 3056186
+    }
+  },
+  "sha256": "5d0c977127752b3b7da2b3539dd624967ed545a4539d57fe624805e555762155"
+}

@@ -1,0 +1,146 @@
+[
+  {
+    "entry": "Portfolio/robot-simulation/shark_duck_final/output/shark_duck.blend",
+    "file": "shark_duck_final__output__shark_duck.blend",
+    "bytes": 115297653,
+    "sha256": "b785257f7c72bed17ef35f39177d4d2ca472afb1f5cfa1e636566d34d6b2d9df",
+    "published_sha256": "0a3ca8d28e9dcf98ea6c574c3f89a5c5a4dd8a570c574214a2a5240ea8d5924d",
+    "preserved_counts": {
+      "objects": 91,
+      "meshes": 46,
+      "vertices": 316206,
+      "scenes": 2,
+      "actions": 1
+    },
+    "removed_reference_images": [
+      "原始参考图"
+    ],
+    "reopened": true,
+    "changes": [
+      "Made render paths relative",
+      "Disabled text-module autoexecution",
+      "Native Blender compression"
+    ],
+    "full_assembly_or_physics_verified": false
+  },
+  {
+    "entry": "Portfolio/robot-simulation/shark_duck_plush_v2/output/shark_duck_plush_v2.blend",
+    "file": "shark_duck_plush_v2__output__shark_duck_plush_v2.blend",
+    "bytes": 68052303,
+    "sha256": "f2d225eaf53b48f355cfc178e99c473616d4c8c5b17966659dd55b5a92d63b90",
+    "published_sha256": "b0c4fe7c1a8646e27a36b2f437c66b0a45159eaf45596cffbdda009fa95e2bf2",
+    "preserved_counts": {
+      "objects": 129,
+      "meshes": 62,
+      "vertices": 115434,
+      "scenes": 2,
+      "actions": 1
+    },
+    "removed_reference_images": [
+      "原始参考 · 毛绒鲨鱼帽"
+    ],
+    "reopened": true,
+    "changes": [
+      "Made render paths relative",
+      "Disabled text-module autoexecution",
+      "Native Blender compression"
+    ],
+    "full_assembly_or_physics_verified": false
+  },
+  {
+    "entry": "Portfolio/robot-simulation/shark_duck_rebuild_v4/output/shark_duck_rebuilt.blend",
+    "file": "shark_duck_rebuild_v4__output__shark_duck_rebuilt.blend",
+    "bytes": 115298314,
+    "sha256": "5d0c977127752b3b7da2b3539dd624967ed545a4539d57fe624805e555762155",
+    "published_sha256": "fd6c4e808a1f79f2d3e3e9d907326d92134e12f673c6fab3a0a0be9f4e00dbc3",
+    "preserved_counts": {
+      "objects": 91,
+      "meshes": 46,
+      "vertices": 316206,
+      "scenes": 2,
+      "actions": 1
+    },
+    "removed_reference_images": [
+      "原始参考图"
+    ],
+    "reopened": true,
+    "changes": [
+      "Made render paths relative",
+      "Disabled text-module autoexecution",
+      "Native Blender compression"
+    ],
+    "full_assembly_or_physics_verified": false
+  },
+  {
+    "entry": "Portfolio/robot-simulation/shark_duck_reference_v3/output/shark_duck_reference_v3.blend",
+    "file": "shark_duck_reference_v3__output__shark_duck_reference_v3.blend",
+    "bytes": 112180905,
+    "sha256": "c1355f5b319866f0de40472b399f524c958fb95229f3b6e84dec628c1a5472af",
+    "published_sha256": "314d80aed98e527ca900ca04f1c5a0ecb3346ada53234dac19a1e90a8d1f9d2c",
+    "preserved_counts": {
+      "objects": 118,
+      "meshes": 56,
+      "vertices": 120574,
+      "scenes": 2,
+      "actions": 1
+    },
+    "removed_reference_images": [
+      "原始参考 · 毛绒鲨鱼帽"
+    ],
+    "reopened": true,
+    "changes": [
+      "Made render paths relative",
+      "Disabled text-module autoexecution",
+      "Native Blender compression"
+    ],
+    "full_assembly_or_physics_verified": false
+  },
+  {
+    "entry": "Portfolio/robot-simulation/shark_duck_studio/output/shape.blend",
+    "file": "shark_duck_studio__output__shape.blend",
+    "bytes": 6009572,
+    "sha256": "aff266636e9942f94f9f9d9ea39a207d2ff4ab2aaf96109916e9e79d3a732a5a",
+    "published_sha256": "ecf2112f2b8c4cddd740afa45e6c2693b6184284e770fa265165a47a25b70bd8",
+    "preserved_counts": {
+      "objects": 61,
+      "meshes": 49,
+      "vertices": 297915,
+      "scenes": 1,
+      "actions": 0
+    },
+    "removed_reference_images": [
+      "用户参考 · 鲨鱼帽小黄鸭三视图"
+    ],
+    "reopened": true,
+    "changes": [
+      "Made render paths relative",
+      "Disabled text-module autoexecution",
+      "Native Blender compression"
+    ],
+    "full_assembly_or_physics_verified": false
+  },
+  {
+    "entry": "Portfolio/robot-simulation/shark_duck_studio/output/shark_duck.blend",
+    "file": "shark_duck_studio__output__shark_duck.blend",
+    "bytes": 99576357,
+    "sha256": "770a5e917339f637a40a730c87b32b36790a28490bc1671191ee4e06873b86ba",
+    "published_sha256": "6618ad6514532f182e78ae1689cc4d41ac592a79917bf23957f2e6ae6d27fdb0",
+    "preserved_counts": {
+      "objects": 96,
+      "meshes": 49,
+      "vertices": 290919,
+      "scenes": 1,
+      "actions": 0
+    },
+    "removed_reference_images": [
+      "用户参考 · 鲨鱼帽小黄鸭三视图"
+    ],
+    "reopened": true,
+    "changes": [
+      "Made render paths relative",
+      "Disabled text-module autoexecution",
+      "Native Blender compression"
+    ],
+    "full_assembly_or_physics_verified": false
+  }
+]

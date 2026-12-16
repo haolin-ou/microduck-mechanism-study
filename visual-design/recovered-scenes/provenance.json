@@ -1,0 +1,50 @@
+[
+  {
+    "entry": "Portfolio/robot-simulation/blender_chick/output/chick_exterior.blend",
+    "file": "blender_chick__output__chick_exterior.blend",
+    "sha256": "15969e806d0f5713028c0137f3b9aed03219ef455c7722240432147058bf8308",
+    "published_sha256": "b463661895f77c6ca128edb5aba5b97b48a968bd590c931584469cf37038e8d5",
+    "bytes": 3264158,
+    "preserved_counts": {
+      "objects": 83,
+      "meshes": 41,
+      "vertices": 68924,
+      "scenes": 2,
+      "actions": 0
+    },
+    "removed_reference_images": [],
+    "reopened": true,
+    "changes": [
+      "Made render paths relative",
+      "Disabled text-module autoexecution",
+      "Native Blender compression"
+    ],
+    "full_assembly_or_physics_verified": false,
+    "published_file": "chick_exterior.blend"
+  },
+  {
+    "entry": "Portfolio/robot-simulation/shark_duck_blender/output/shark_duck.blend",
+    "file": "shark_duck_blender__output__shark_duck.blend",
+    "sha256": "fb66a86d60a338eba7169755d8749d1ed0e9e21b0afc8717df2a50858ab070c7",
+    "published_sha256": "f612f467a4f3ad8ee046d1be4c774ed6e9cecd5e0710a0acc1c6ba3a5bcd53b0",
+    "bytes": 1397301,
+    "preserved_counts": {
+      "objects": 81,
+      "meshes": 61,
+      "vertices": 79868,
+      "scenes": 2,
+      "actions": 1
+    },
+    "removed_reference_images": [
+      "当前参考图 · 鲨鱼帽小黄鸭"
+    ],
+    "reopened": true,
+    "changes": [
+      "Made render paths relative",
+      "Disabled text-module autoexecution",
+      "Native Blender compression"
+    ],
+    "full_assembly_or_physics_verified": false,
+    "published_file": "shark_duck_early.blend"
+  }
+]

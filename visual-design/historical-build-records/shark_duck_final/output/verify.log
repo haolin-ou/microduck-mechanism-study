@@ -1,0 +1,6 @@
+DELIVERY_VERIFIED {"verified_at": "2026-10-15T04:25:25.378807+00:00", "blender": "4.5.4 LTS", "blend_reopened": true, "source_reference_matches_attachment": true, "mesh_objects": 46, "hair_objects": 35, "strands": 1026805, "scenes": ["01 鲨鱼帽小黄鸭 · 站立", "02 鲨鱼帽小黄鸭 · 小步抬脚"], "foot_delta_m": [0.0, -0.059999994933605194, 0.02500000037252903], "images": {"standing.png": {"pixels": [1800, 1800], "bytes": 3179649}, "small-step.png": {"pixels": [1800, 1800], "bytes": 3058089}}, "blend_bytes": 142953625, "sha256": "b785257f7c72bed17ef35f39177d4d2ca472afb1f5cfa1e636566d34d6b2d9df"}
+Blender 4.5.4 LTS (hash b3efe983cc58 built 2025-10-28 14:22:47)
+Read blend: "<project-root>/shark_duck_final\output\shark_duck.blend"
+
+Blender quit
+Error: Not freed memory blocks: 2, total unfreed memory 0.000015 MB

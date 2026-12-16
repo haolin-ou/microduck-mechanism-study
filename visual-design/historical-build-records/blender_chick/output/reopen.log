@@ -1,0 +1,9 @@
+Blender 4.5.4 LTS (hash b3efe983cc58 built 2025-10-28 14:22:47)
+Read blend: "<project-root>/blender_chick\output\chick_exterior.blend"
+Traceback (most recent call last):
+  File "<project-root>/blender_chick\verify_blender.py", line 11, in <module>
+    assert bpy.data.images['参考图 · 鲨鱼帽小鸡'].packed_file is not None
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'bpy_prop_collection[key]: key "参考图 · 鲨鱼帽小鸡" not found'
+
+Blender quit

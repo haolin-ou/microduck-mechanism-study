@@ -1,0 +1,12 @@
+Blender 4.5.4 LTS (hash b3efe983cc58 built 2025-10-28 14:22:47)
+Read blend: "<project-root>/blender_concept\output\curved_robot.blend"
+Fra:1 Mem:284.69M (Peak 317.91M) | Time:00:01.23 | Rendering 1 / 64 samples
+Fra:1 Mem:284.69M (Peak 317.91M) | Time:00:01.30 | Rendering 25 / 64 samples
+Fra:1 Mem:284.69M (Peak 317.91M) | Time:00:01.35 | Rendering 50 / 64 samples
+Fra:1 Mem:284.69M (Peak 317.91M) | Time:00:01.37 | Rendering 64 / 64 samples
+Saved: '<project-root>/blender_concept\output\fold_review.png'
+Time: 00:01.88 (Saving: 00:00.33)
+
+FOLD_CANDIDATE_MM [206.22113347053528, 184.01377648115158, 206.5877439454198]
+
+Blender quit
