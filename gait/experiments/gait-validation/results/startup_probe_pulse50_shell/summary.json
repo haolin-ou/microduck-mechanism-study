@@ -1,0 +1,131 @@
+{
+  "passed": 1,
+  "trials": 1,
+  "results": [
+    {
+      "passed": true,
+      "displacement_m": 2.014612764984643,
+      "mean_forward_speed_m_s": 0.10083146971895145,
+      "swing_counts": [
+        53,
+        52
+      ],
+      "support_alternations": 104,
+      "fell": false,
+      "first_fall_s": null,
+      "walking_passed": true,
+      "fit_passed": true,
+      "slip_passed": true,
+      "heading_passed": true,
+      "seed": 0,
+      "initial_angular_velocity_rad_s": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mass_g": 757.2431799999999,
+      "shell": {
+        "mass_g": 20.0,
+        "size_mm": [
+          88.0,
+          88.0,
+          66.0
+        ],
+        "pos_mm": [
+          -6.0,
+          0.0,
+          14.0
+        ],
+        "thickness_mm": 2.0
+      },
+      "heading_gain": 2.0,
+      "heading_limit_rad_s": 0.6,
+      "final_walk_heading_error_deg": -2.5277988109678438,
+      "policy_sha256": "1c659be55da94bc5753b707de5c6a3e7c49931e05ca3b6991615cef1a8ba9a45",
+      "policy_metadata": {
+        "run_path": "None",
+        "joint_names": "left_hip_yaw,left_hip_roll,left_hip_pitch,left_knee,left_ankle,neck_pitch,head_pitch,head_yaw,head_roll,right_hip_yaw,right_hip_roll,right_hip_pitch,right_knee,right_ankle",
+        "joint_stiffness": "1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000",
+        "command_names": "twist,head_pose,body_pose",
+        "joint_damping": "0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000",
+        "default_joint_pos": "0.000,-0.087,-0.458,-0.005,0.453,0.349,0.349,0.000,0.000,0.000,0.087,0.458,0.005,-0.453",
+        "observation_names": "base_ang_vel,projected_gravity,joint_pos,joint_vel,actions,command,head_command,body_command",
+        "action_scale": "1.0"
+      },
+      "physics_dt_s": 0.005,
+      "control_dt_s": 0.02,
+      "duration_s": 23.99999999999951,
+      "command_speed_m_s": 0.3,
+      "error": null,
+      "initial_shell_interference": [],
+      "worst_shell_interference": [],
+      "max_shell_penetration_mm": 0.0,
+      "tilt_rms_deg": 2.3454843911676364,
+      "roll_std_deg": 2.2980102501884936,
+      "pitch_std_deg": 0.44200638127865005,
+      "peak_torque_nm": 0.5359923065946021,
+      "max_stance_slip_m": 0.0031107655017116845,
+      "lateral_displacement_m": -0.1729398133615398,
+      "max_stance_slip_path_m": 0.004719771408543736,
+      "acceptance_thresholds": {
+        "single_support_lift_m": 0.003,
+        "opposite_clearance_max_m": 0.001,
+        "single_support_min_s": 0.04,
+        "min_swings_per_leg": 3,
+        "min_alternations": 5,
+        "min_forward_displacement_m": 0.1,
+        "max_stance_slip_path_m": 0.015,
+        "max_shell_penetration_mm": 0.5,
+        "fall_tilt_deg": 60,
+        "fall_height_m": 0.055,
+        "fall_persistence_s": 0.2
+      },
+      "runner_sha256": "1336b6bf36663bfdc83183e6419248a02e232a2456aff5dae8de8cc334456cb7",
+      "speed_tracking_error_m_s": -0.19916853028104853,
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "versions": {
+        "mujoco": "3.3.7",
+        "onnxruntime": "1.23.2",
+        "numpy": "2.2.6"
+      },
+      "command_profile": {
+        "heading_delay_s": 0.0,
+        "heading_ramp_s": 0.0,
+        "launch_speed_m_s": 0.5,
+        "launch_duration_s": 1.0
+      },
+      "profile_runner_sha256": "02a88cb5ff2f3201cd2a1354f231015a11116e13e07a45842ab111ddef775884",
+      "first_single_support_s": 0.23999999999999488,
+      "sustained_5cm_s": 0.3599999999999923,
+      "speed_2s_m_s": [
+        0.15377765843859123,
+        0.09152150390484284,
+        0.09694938366419398,
+        0.09747327606683936,
+        0.09314660430709576,
+        0.09288837829650842,
+        0.09518368345156447,
+        0.09689195807717887,
+        0.09580210387976196,
+        0.09463773222818983
+      ],
+      "speed_std_2s_m_s": 0.01774696099202704,
+      "speed_8_20_mean_m_s": 0.09475841004004988,
+      "speed_8_20_std_m_s": 0.0014101820868977044,
+      "median_touchdown_advance_m": 0.035054389889884074,
+      "confirmed_touchdowns": 104,
+      "peak_abs_yaw_deg": 12.598825222067898,
+      "final_lateral_m": -0.16085213470417384,
+      "peak_abs_lateral_m": 0.1728531534744024
+    }
+  ]
+}

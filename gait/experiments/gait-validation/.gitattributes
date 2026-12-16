@@ -1,0 +1,6 @@
+sources/** -text -whitespace
+third_party/bam/** -text -whitespace
+results/** -text -whitespace
+replay/** -text
+optimize_startup.py -text whitespace=cr-at-eol
+test_startup.py -text whitespace=cr-at-eol

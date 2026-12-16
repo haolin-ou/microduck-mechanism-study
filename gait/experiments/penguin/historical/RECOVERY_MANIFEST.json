@@ -1,0 +1,236 @@
+[
+  {
+    "timestamp": "2026-09-17T05:45:18.094Z",
+    "exit_code": 1,
+    "path": "tests/test_simulation.py",
+    "method": "complete file literal in executed command",
+    "sha256": "27f8eb773a4ab956209ab170756a69a64782770f00a6cc25779fde878fba6566",
+    "bytes": 1972,
+    "versions_found": 1
+  },
+  {
+    "timestamp": "2026-09-17T05:50:00.249Z",
+    "exit_code": 0,
+    "path": "duck_sim.py",
+    "method": "complete file literal in executed command",
+    "sha256": "a64ba1ce20df6f18bc1ff63fa8b403c1e2602a01b9c35f33cc55a0421b164222",
+    "bytes": 7232,
+    "versions_found": 1
+  },
+  {
+    "timestamp": "2026-09-17T06:01:10.963Z",
+    "exit_code": 0,
+    "path": "scripts/setup.py",
+    "method": "complete file literal in executed command",
+    "sha256": "43913c6af40b0804b34c0b802c68845ec6e1a742289faf911b77cfee05027cdb",
+    "bytes": 5365,
+    "versions_found": 1
+  },
+  {
+    "timestamp": "2026-09-17T06:01:10.963Z",
+    "exit_code": 0,
+    "path": "setup.cmd",
+    "method": "complete file literal in executed command",
+    "sha256": "404876c4377a5d996781c4a10363efe7b33f8846f4ef19583b95d6c8b48dd677",
+    "bytes": 208,
+    "versions_found": 1
+  },
+  {
+    "timestamp": "2026-09-17T06:01:10.963Z",
+    "exit_code": 0,
+    "path": "start.cmd",
+    "method": "complete file literal in executed command",
+    "sha256": "3d27ebbc2e6e4fbaa624973014a9f7531db48a924c267bb36ca07a5612ff329f",
+    "bytes": 432,
+    "versions_found": 1
+  },
+  {
+    "timestamp": "2026-09-17T06:01:10.963Z",
+    "exit_code": 0,
+    "path": "check.cmd",
+    "method": "complete file literal in executed command",
+    "sha256": "a61e929c5cee95aa6802bd91c00d7e1b537abb1ff8931e6e0772489dc8dd21fc",
+    "bytes": 334,
+    "versions_found": 1
+  },
+  {
+    "timestamp": "2026-09-17T07:43:00.570Z",
+    "exit_code": 0,
+    "path": "README.md",
+    "method": "complete file literal in executed command",
+    "sha256": "35727c38f6385398229d5fd71637f7282ab6e012c0893e8a0815d9ec51abd906",
+    "bytes": 4848,
+    "versions_found": 3
+  },
+  {
+    "timestamp": "2026-09-17T06:12:34.735Z",
+    "exit_code": 1,
+    "path": "tests/test_setup.py",
+    "method": "complete file literal in executed command",
+    "sha256": "cd89ebb1c0de90355543d6b2e4da8df619ded5b2f9f03432d0030f4a2bf6a627",
+    "bytes": 2153,
+    "versions_found": 1
+  },
+  {
+    "timestamp": "2026-09-17T06:47:26.053Z",
+    "exit_code": 1,
+    "path": "tests/test_posture.py",
+    "method": "complete file literal in executed command",
+    "sha256": "523137757b052b6cb434cb634f50ac96851542fe02951f1ad6eb490e2fe770e2",
+    "bytes": 2561,
+    "versions_found": 1
+  },
+  {
+    "timestamp": "2026-09-17T06:49:33.715Z",
+    "exit_code": 0,
+    "path": "poses/crouch.json",
+    "method": "complete file literal in executed command",
+    "sha256": "2aeda21519a9ad7d96dc13da12dcd946541b648cdcc420a72c1f6e0098fc3ab7",
+    "bytes": 393,
+    "versions_found": 1
+  },
+  {
+    "timestamp": "2026-09-17T06:49:33.715Z",
+    "exit_code": 0,
+    "path": "duck_posture.py",
+    "method": "complete file literal in executed command",
+    "sha256": "fcbdec4a01cd23ee64f1ab0029e618f27294a4441b35170f70e7895ae3c707a6",
+    "bytes": 2029,
+    "versions_found": 1
+  },
+  {
+    "timestamp": "2026-09-17T07:35:31.879Z",
+    "exit_code": 1,
+    "path": "tests/test_gait.py",
+    "method": "complete file literal in executed command",
+    "sha256": "569501f3777648e85300e2837f74fab0521c01585f40f4c52323181ab423f33c",
+    "bytes": 2803,
+    "versions_found": 1
+  },
+  {
+    "timestamp": "2026-09-17T07:38:14.278Z",
+    "exit_code": 0,
+    "path": "poses/penguin.json",
+    "method": "complete file literal in executed command",
+    "sha256": "d312a5ab62d9939db4a5b3e35ac98c02bf5855af3d50b77b7ddfdb4e2e413fa8",
+    "bytes": 112,
+    "versions_found": 1
+  },
+  {
+    "timestamp": "2026-09-17T07:38:14.278Z",
+    "exit_code": 0,
+    "path": "duck_gait.py",
+    "method": "complete file literal in executed command",
+    "sha256": "a8d3dea1408be8212063a7d26cb1f463eb339c9641e53de625d77e6a63745163",
+    "bytes": 6402,
+    "versions_found": 1
+  },
+  {
+    "timestamp": "2026-09-17T07:38:14.278Z",
+    "exit_code": 0,
+    "path": "penguin-demo.cmd",
+    "method": "complete file literal in executed command",
+    "sha256": "54dae6bd5e0f3daaa345c66c657610f1cc99dd41abe1713056b95cf1ed312395",
+    "bytes": 62,
+    "versions_found": 1
+  },
+  {
+    "timestamp": "2026-09-17T07:40:33.922Z",
+    "exit_code": 0,
+    "path": "scripts/render_penguin_demo.py",
+    "method": "complete file literal in executed command",
+    "sha256": "4aba66440c74054061f8cb146f05c0cb9935a136a66009cd7f087f60ade5a30c",
+    "bytes": 1516,
+    "versions_found": 1
+  },
+  {
+    "timestamp": "2026-09-17T09:17:11.322Z",
+    "exit_code": 0,
+    "path": "tests/test_tempo.py",
+    "method": "complete file literal in executed command",
+    "sha256": "fd649d03dd834c63bd6e3496ffadaf3f8efba974b1ff59bbdfd7013f8b88ed60",
+    "bytes": 3851,
+    "versions_found": 1
+  },
+  {
+    "timestamp": "2026-09-17T10:00:25.260Z",
+    "exit_code": 0,
+    "path": "scripts/measure_penguin_steps.py",
+    "method": "complete file literal in executed command",
+    "sha256": "88a1f046133bc1ffa33345037ffa3825f7dd6f52af121cf19c700666639d2776",
+    "bytes": 5783,
+    "versions_found": 2
+  },
+  {
+    "timestamp": "2026-09-17T10:03:15.497Z",
+    "exit_code": 0,
+    "path": "scripts/analyze_penguin_steps.py",
+    "method": "complete file literal in executed command",
+    "sha256": "f9e7315810b47507d8693b404be4c7d0b0b44b1afa9c236b69ecf343697480d5",
+    "bytes": 4082,
+    "versions_found": 1
+  },
+  {
+    "timestamp": "2026-09-17T10:44:46.810Z",
+    "exit_code": 0,
+    "path": "scripts/gait_measurement.py",
+    "method": "complete file literal in executed command",
+    "sha256": "36c037a12ee62c91cd6ffe3468100ba68fa47b6381024f7ca3577f7a51df19d2",
+    "bytes": 6089,
+    "versions_found": 1
+  },
+  {
+    "timestamp": "2026-09-17T10:44:46.810Z",
+    "exit_code": 0,
+    "path": "scripts/verify_tempo.py",
+    "method": "complete file literal in executed command",
+    "sha256": "3c1f43e40569b498652b3f23f3b4330c4c1a4e17abe2a6ab8905f7b39055d0d7",
+    "bytes": 4882,
+    "versions_found": 1
+  },
+  {
+    "timestamp": "2026-09-17T10:44:46.810Z",
+    "exit_code": 0,
+    "path": "poses/tempo-before-chick.json",
+    "method": "complete file literal in executed command",
+    "sha256": "8f490cf4a7a652f7290233f69dbc30004acc839426aefa906bd401eb7d2c3f23",
+    "bytes": 100,
+    "versions_found": 1
+  },
+  {
+    "timestamp": "2026-09-18T05:20:04.934Z",
+    "exit_code": 0,
+    "path": "scripts/build_penguin_shell.py",
+    "method": "complete file literal in executed command",
+    "sha256": "9b0328219a9e625aa232f58d21e20e52b13e7901801d03c2b31386bf5985c286",
+    "bytes": 11748,
+    "versions_found": 1
+  },
+  {
+    "timestamp": "2026-09-18T05:21:25.878Z",
+    "exit_code": 0,
+    "path": "scripts/render_penguin_shell.py",
+    "method": "complete file literal in executed command",
+    "sha256": "19d750042803e6b7f3e0f054c00ba59b1a9508018de2d4840b77165adee24917",
+    "bytes": 2621,
+    "versions_found": 1
+  },
+  {
+    "timestamp": "2026-09-18T06:49:16.798Z",
+    "exit_code": 0,
+    "path": "tests/test_body_head_config.py",
+    "method": "complete file literal in executed command",
+    "sha256": "7fb2bba255d9f3c5bb9441bdd2f49fcac069da9ad39cc23aa0349b043e907d57",
+    "bytes": 1374,
+    "versions_found": 1
+  },
+  {
+    "timestamp": "2026-09-18T06:53:55.213Z",
+    "exit_code": 0,
+    "path": "scripts/render_body_head_comparison.py",
+    "method": "complete file literal in executed command",
+    "sha256": "c55eca14df870a28a4cfd24685f899820062f4f183b9e35bb6405945b3554c09",
+    "bytes": 2653,
+    "versions_found": 1
+  }
+]

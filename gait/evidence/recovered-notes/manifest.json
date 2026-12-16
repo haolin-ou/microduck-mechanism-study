@@ -1,0 +1,42 @@
+[
+  {
+    "path": "chick_costume__artifacts__baseline.json",
+    "archive_entry": "Portfolio/robot-simulation/chick_costume/artifacts/baseline.json",
+    "source_sha256": "db7f892c52f0fea292e59eb2b77f6f0b2954354d410f6178ac679a6baaadc5ab",
+    "published_sha256": "1a3134f53323f607c0c92db7af621ef7d4ccb74677cfd11875c0b12d002ed3b1",
+    "bytes": 617,
+    "changes": [
+      "Normalized line endings; private source prefix redacted where present; Markdown stored as historical text"
+    ]
+  },
+  {
+    "path": "artifacts__head-references__findings.txt",
+    "archive_entry": "Portfolio/microduck-history-recovered/artifacts/head-references/findings.md",
+    "source_sha256": "adbe867cb7522df5d685f7ee018cd927d92df9124ee4a8a3736a6bccbfb10db0",
+    "published_sha256": "adbe867cb7522df5d685f7ee018cd927d92df9124ee4a8a3736a6bccbfb10db0",
+    "bytes": 3595,
+    "changes": [
+      "Normalized line endings; private source prefix redacted where present; Markdown stored as historical text"
+    ]
+  },
+  {
+    "path": "artifacts__head-references__overview.py",
+    "archive_entry": "Portfolio/microduck-history-recovered/artifacts/head-references/overview.py",
+    "source_sha256": "293dafd2b43f246d23a6af9b96816ed21ede19b6b1de041d2af1024ab00b8a1b",
+    "published_sha256": "293dafd2b43f246d23a6af9b96816ed21ede19b6b1de041d2af1024ab00b8a1b",
+    "bytes": 1198,
+    "changes": [
+      "Normalized line endings; private source prefix redacted where present; Markdown stored as historical text"
+    ]
+  },
+  {
+    "path": "docs__implementation-notes.txt",
+    "archive_entry": "Portfolio/microduck-history-recovered/docs/implementation-notes.md",
+    "source_sha256": "b1a7853a762cc761a39b6aeb1743d3ab5fbb3896f571253735eca40771748e36",
+    "published_sha256": "b1a7853a762cc761a39b6aeb1743d3ab5fbb3896f571253735eca40771748e36",
+    "bytes": 1678,
+    "changes": [
+      "Normalized line endings; private source prefix redacted where present; Markdown stored as historical text"
+    ]
+  }
+]

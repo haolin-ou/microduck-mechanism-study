@@ -1,0 +1,5 @@
+numpy==2.2.6
+mujoco==3.3.7
+onnxruntime==1.23.2
+Pillow==11.3.0
+colorama==0.4.6

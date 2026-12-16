@@ -1,0 +1,19 @@
+{
+  "root_height_m": 0.092,
+  "joint_degrees": {
+    "left_hip_yaw": 0,
+    "left_hip_roll": 0,
+    "left_hip_pitch": 1.05,
+    "left_knee": 51.09,
+    "left_ankle": 50.04,
+    "neck_pitch": 20,
+    "head_pitch": 20,
+    "head_yaw": 0,
+    "head_roll": 0,
+    "right_hip_yaw": 0,
+    "right_hip_roll": 0,
+    "right_hip_pitch": -1.05,
+    "right_knee": -51.09,
+    "right_ankle": -50.04
+  }
+}

@@ -1,4 +1,19 @@
-# Microduck mechanism study
+# Microduck Simulation & Design Lab
+
+[机械与外观设计 · CAD](cad/) · [参数编辑器 · Editor](model_editor/README.en.md) · [步态与负重 · Gait](gait/) · [English](README.en.md)
+
+## 加配重后，鸭子还能走吗？ / Walking with added mass
+
+| 实验 / Experiment | 结果 / Findings |
+| --- | --- |
+| [20 g 躯干测试壳 · Shell comparison](gait/experiments/gait-validation/REPORT.md) · [Replay](gait/experiments/gait-validation/replay/paired_seed_0_1x.gif) | 原装和带壳各通过 3/3 次基线仿真。Both configurations passed all three baseline trials. The simple test shell adds mass, inertia and contact geometry. It differs from the V5 CAD below. |
+| [起步优化 · Startup](gait/experiments/gait-validation/README.en.md) | 起步首秒提高速度指令，14 次仿真均在 0.40 秒首次合格抬脚，侧向漂移通常增大。All 14 trials reached first qualifying foot lift at 0.40 s, generally with more lateral drift. |
+| [20 g 嘴部负重 · Mouth payload](gait/experiments/mass-payload/) | 历史仿真使用可释放的固定约束。The simulated grip uses a weld. Hardware carrying capacity remains unmeasured. |
+| [企鹅步态 · Penguin gait](gait/experiments/penguin/) · [外观行走 · Costume](gait/experiments/costume-visual/) | 早期实验单独存档。The visual costume adds no mass or contact. |
+
+Use [model_editor](model_editor/) for editor development. The copy under gait/experiments/mass-payload is a frozen snapshot for historical checks. Run `python -B audit_evidence.py` at the repository root and `python -B tools/audit.py` inside `gait/`. For physics runs follow the [standalone validation guide](gait/experiments/gait-validation/).
+
+[弯腿双足机器人 · Curved-leg Walking Lab](https://github.com/haolin-ou/curved-leg-walking-lab) is a separate MuJoCo study with a different joint layout.
 
 ## MicroDuck V5 · 貼身收翼 / Folded wings
 

@@ -1,0 +1,118 @@
+{
+  "baseline_20s": [
+    {
+      "seed": 0,
+      "peak_walk_heading_error_deg": 69.75763742812484,
+      "peak_full_heading_error_deg": 70.14448010740453,
+      "terminal_commanded_heading_error_deg": -66.00480901715913,
+      "final_full_heading_error_deg": -69.8536599531518,
+      "first_confirmed_single_support_after_command_s": 3.179999999999932,
+      "peak_yaw_command_rad_s": 0.0
+    },
+    {
+      "seed": 1,
+      "peak_walk_heading_error_deg": 77.97414765897865,
+      "peak_full_heading_error_deg": 77.97414765897865,
+      "terminal_commanded_heading_error_deg": -77.77959745765536,
+      "final_full_heading_error_deg": -71.3848177611352,
+      "first_confirmed_single_support_after_command_s": 2.33999999999995,
+      "peak_yaw_command_rad_s": 0.0
+    },
+    {
+      "seed": 2,
+      "peak_walk_heading_error_deg": 93.80619068888635,
+      "peak_full_heading_error_deg": 94.22536383596383,
+      "terminal_commanded_heading_error_deg": -93.80619068888635,
+      "final_full_heading_error_deg": -90.76869029434214,
+      "first_confirmed_single_support_after_command_s": 2.8799999999999386,
+      "peak_yaw_command_rad_s": 0.0
+    }
+  ],
+  "shell_initial_20s": [
+    {
+      "seed": 0,
+      "peak_walk_heading_error_deg": 59.5975017661651,
+      "peak_full_heading_error_deg": 59.5975017661651,
+      "terminal_commanded_heading_error_deg": -56.21882262570706,
+      "final_full_heading_error_deg": -56.2338929317256,
+      "first_confirmed_single_support_after_command_s": 5.63999999999988,
+      "peak_yaw_command_rad_s": 0.0
+    },
+    {
+      "seed": 1,
+      "peak_walk_heading_error_deg": 67.74483304604021,
+      "peak_full_heading_error_deg": 67.74483304604021,
+      "terminal_commanded_heading_error_deg": -64.83182886936102,
+      "final_full_heading_error_deg": -65.42776814813051,
+      "first_confirmed_single_support_after_command_s": 6.1399999999999,
+      "peak_yaw_command_rad_s": 0.0
+    },
+    {
+      "seed": 2,
+      "peak_walk_heading_error_deg": 73.28766162642998,
+      "peak_full_heading_error_deg": 73.28766162642998,
+      "terminal_commanded_heading_error_deg": -71.41328303770197,
+      "final_full_heading_error_deg": -72.48755617029713,
+      "first_confirmed_single_support_after_command_s": 4.979999999999894,
+      "peak_yaw_command_rad_s": 0.0
+    }
+  ],
+  "baseline_heading_20s": [
+    {
+      "seed": 0,
+      "peak_walk_heading_error_deg": 6.48996615894404,
+      "peak_full_heading_error_deg": 6.48996615894404,
+      "terminal_commanded_heading_error_deg": 1.0795957146936637,
+      "final_full_heading_error_deg": -0.7384621505569362,
+      "first_confirmed_single_support_after_command_s": 12.920000000000961,
+      "peak_yaw_command_rad_s": 0.22654255563316628
+    },
+    {
+      "seed": 1,
+      "peak_walk_heading_error_deg": 9.474568773677493,
+      "peak_full_heading_error_deg": 9.474568773677493,
+      "terminal_commanded_heading_error_deg": -9.123298207958218,
+      "final_full_heading_error_deg": -3.9001153220482037,
+      "first_confirmed_single_support_after_command_s": 15.64000000000079,
+      "peak_yaw_command_rad_s": 0.3307248406146275
+    },
+    {
+      "seed": 2,
+      "peak_walk_heading_error_deg": 6.96052647119746,
+      "peak_full_heading_error_deg": 6.96052647119746,
+      "terminal_commanded_heading_error_deg": -6.894951240629282,
+      "final_full_heading_error_deg": 0.834391022624463,
+      "first_confirmed_single_support_after_command_s": 17.20000000000048,
+      "peak_yaw_command_rad_s": 0.24296820918923587
+    }
+  ],
+  "shell_heading_20s": [
+    {
+      "seed": 0,
+      "peak_walk_heading_error_deg": 7.880877950323435,
+      "peak_full_heading_error_deg": 7.880877950323435,
+      "terminal_commanded_heading_error_deg": -5.1288799597398755,
+      "final_full_heading_error_deg": 2.752954704452785,
+      "first_confirmed_single_support_after_command_s": 13.820000000001102,
+      "peak_yaw_command_rad_s": 0.2750945363619321
+    },
+    {
+      "seed": 1,
+      "peak_walk_heading_error_deg": 9.346617006041246,
+      "peak_full_heading_error_deg": 9.346617006041246,
+      "terminal_commanded_heading_error_deg": -1.3332862433454953,
+      "final_full_heading_error_deg": -5.99812933784166,
+      "first_confirmed_single_support_after_command_s": 14.060000000001104,
+      "peak_yaw_command_rad_s": 0.3262584813566289
+    },
+    {
+      "seed": 2,
+      "peak_walk_heading_error_deg": 8.741484594019262,
+      "peak_full_heading_error_deg": 8.741484594019262,
+      "terminal_commanded_heading_error_deg": -7.076909501143833,
+      "final_full_heading_error_deg": -1.3902614972661518,
+      "first_confirmed_single_support_after_command_s": 4.6999999999999,
+      "peak_yaw_command_rad_s": 0.3051353753559919
+    }
+  ]
+}

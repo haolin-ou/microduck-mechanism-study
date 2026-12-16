@@ -1,0 +1,58 @@
+[
+  {
+    "path": "costume-and-original.png",
+    "archive_entry": "Portfolio/robot-simulation/chick_costume/artifacts/costume-and-original.png",
+    "source_sha256": "8b0a40ea45bdef0bcbcb7aae4b7fe82fa134de26b4f656547ff1ce87071820ac",
+    "published_sha256": "8b0a40ea45bdef0bcbcb7aae4b7fe82fa134de26b4f656547ff1ce87071820ac",
+    "bytes": 214490,
+    "changes": []
+  },
+  {
+    "path": "original.png",
+    "archive_entry": "Portfolio/robot-simulation/chick_costume/artifacts/original.png",
+    "source_sha256": "eb8809fe0413c023576d56558022fbee90cfc3daa4c7e1cb4853c33652d48503",
+    "published_sha256": "eb8809fe0413c023576d56558022fbee90cfc3daa4c7e1cb4853c33652d48503",
+    "bytes": 52103,
+    "changes": []
+  },
+  {
+    "path": "viewer-smoke.png",
+    "archive_entry": "Portfolio/robot-simulation/chick_costume/artifacts/viewer-smoke.png",
+    "source_sha256": "d91623c766d05242a9b68b92500ab153edc60679e7c79d446b5278f9d84aaae1",
+    "published_sha256": "d91623c766d05242a9b68b92500ab153edc60679e7c79d446b5278f9d84aaae1",
+    "bytes": 210738,
+    "changes": []
+  },
+  {
+    "path": "walking-28.png",
+    "archive_entry": "Portfolio/robot-simulation/chick_costume/artifacts/walking-28.png",
+    "source_sha256": "9ec56e0f783e9d67bc98de1c21bf52a609194a3bcb6a2e37012b26023f3d7954",
+    "published_sha256": "9ec56e0f783e9d67bc98de1c21bf52a609194a3bcb6a2e37012b26023f3d7954",
+    "bytes": 160357,
+    "changes": []
+  },
+  {
+    "path": "walking-42.png",
+    "archive_entry": "Portfolio/robot-simulation/chick_costume/artifacts/walking-42.png",
+    "source_sha256": "c27e08da5c6cc2867c8fbcce0e317e266e16a4bf5d7fd938c9a6daeb93cf918f",
+    "published_sha256": "c27e08da5c6cc2867c8fbcce0e317e266e16a4bf5d7fd938c9a6daeb93cf918f",
+    "bytes": 162329,
+    "changes": []
+  },
+  {
+    "path": "walking-58.png",
+    "archive_entry": "Portfolio/robot-simulation/chick_costume/artifacts/walking-58.png",
+    "source_sha256": "c51a6f9c2d08ddd4e82fc7e56eca205ac2516ac4c9588ed43e1968fc6121cf7a",
+    "published_sha256": "c51a6f9c2d08ddd4e82fc7e56eca205ac2516ac4c9588ed43e1968fc6121cf7a",
+    "bytes": 160194,
+    "changes": []
+  },
+  {
+    "path": "without-hood.png",
+    "archive_entry": "Portfolio/robot-simulation/chick_costume/artifacts/without-hood.png",
+    "source_sha256": "53b0488ee485679a817379a4d97ff3443deb3893604243b848af3426c6e32f29",
+    "published_sha256": "53b0488ee485679a817379a4d97ff3443deb3893604243b848af3426c6e32f29",
+    "bytes": 144050,
+    "changes": []
+  }
+]

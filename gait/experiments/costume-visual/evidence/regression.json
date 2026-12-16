@@ -1,0 +1,15 @@
+{
+  "passed": false,
+  "tests_run": 5,
+  "failures": 0,
+  "errors": 5,
+  "elapsed_seconds": 1.102022900013253,
+  "mujoco_version": "3.10.0",
+  "baseline_scene": "D:\\Microduck\\vendor\\microduck_rl\\src\\mjlab_microduck\\robot\\microduck\\scene.xml",
+  "costume_scene": "C:\\Users\\<LOCAL_USER>\\Documents\\ChatGPT\\鸭子\\chick_costume\\model\\scene.xml",
+  "scope": "Visual costume only; no cloth, added load, or costume contact model.",
+  "model_sha256": {
+    "model\\scene.xml": "0c0626a178ca9c4de50b025870d0f4406d208c14882177d80f32bdc48d1e4778",
+    "model\\robot.xml": "0b1eb2eaaac3ec8d2061191d9c9bc986f628768dcb5884d86b1a1ed6311aae56"
+  }
+}

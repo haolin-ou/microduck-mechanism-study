@@ -1,0 +1,31 @@
+{
+  "source": "original Microduck",
+  "phases": [
+    {
+      "phase": "settle",
+      "duration_s": 2,
+      "displacement_xy_m": [
+        0.002862720641847591,
+        -5.322459230996889e-05
+      ]
+    },
+    {
+      "phase": "walk",
+      "duration_s": 12,
+      "displacement_xy_m": [
+        1.2095115140645012,
+        0.04121319585023861
+      ]
+    },
+    {
+      "phase": "stop",
+      "duration_s": 4,
+      "displacement_xy_m": [
+        -0.0014901914481582068,
+        -0.010766465639119299
+      ]
+    }
+  ],
+  "minimum_uprightness": 0.9918165731433474,
+  "stopped_speed_m_s": 0.00023346236826131511
+}

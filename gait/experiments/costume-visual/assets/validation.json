@@ -1,0 +1,9 @@
+{
+  "mesh_files": 66,
+  "mesh_bytes": 8220064,
+  "vertices": 140096,
+  "triangles": 192845,
+  "all_hashes_counts_finite_coordinates_and_face_indices_checked": true,
+  "physics_rerun": false,
+  "published": false
+}

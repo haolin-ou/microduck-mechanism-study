@@ -1,0 +1,5 @@
+{
+  "inference_interval_steps": 3,
+  "observation_velocity_scale": 0.35,
+  "forward_command": 0.3
+}

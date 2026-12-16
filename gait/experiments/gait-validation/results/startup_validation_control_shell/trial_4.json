@@ -1,0 +1,125 @@
+{
+  "passed": true,
+  "displacement_m": 0.35318416611893394,
+  "mean_forward_speed_m_s": 0.017676885191137897,
+  "swing_counts": [
+    9,
+    10
+  ],
+  "support_alternations": 18,
+  "fell": false,
+  "first_fall_s": null,
+  "walking_passed": true,
+  "fit_passed": true,
+  "slip_passed": true,
+  "heading_passed": true,
+  "seed": 4,
+  "initial_angular_velocity_rad_s": [
+    -0.025,
+    -0.025,
+    -0.015
+  ],
+  "mass_g": 757.2431799999999,
+  "shell": {
+    "mass_g": 20.0,
+    "size_mm": [
+      88.0,
+      88.0,
+      66.0
+    ],
+    "pos_mm": [
+      -6.0,
+      0.0,
+      14.0
+    ],
+    "thickness_mm": 2.0
+  },
+  "heading_gain": 2.0,
+  "heading_limit_rad_s": 0.6,
+  "final_walk_heading_error_deg": -5.725090527411755,
+  "policy_sha256": "1c659be55da94bc5753b707de5c6a3e7c49931e05ca3b6991615cef1a8ba9a45",
+  "policy_metadata": {
+    "run_path": "None",
+    "joint_names": "left_hip_yaw,left_hip_roll,left_hip_pitch,left_knee,left_ankle,neck_pitch,head_pitch,head_yaw,head_roll,right_hip_yaw,right_hip_roll,right_hip_pitch,right_knee,right_ankle",
+    "joint_stiffness": "1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000",
+    "command_names": "twist,head_pose,body_pose",
+    "joint_damping": "0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000",
+    "default_joint_pos": "0.000,-0.087,-0.458,-0.005,0.453,0.349,0.349,0.000,0.000,0.000,0.087,0.458,0.005,-0.453",
+    "observation_names": "base_ang_vel,projected_gravity,joint_pos,joint_vel,actions,command,head_command,body_command",
+    "action_scale": "1.0"
+  },
+  "physics_dt_s": 0.005,
+  "control_dt_s": 0.02,
+  "duration_s": 23.99999999999951,
+  "command_speed_m_s": 0.3,
+  "error": null,
+  "initial_shell_interference": [],
+  "worst_shell_interference": [],
+  "max_shell_penetration_mm": 0.0,
+  "tilt_rms_deg": 1.919356598001076,
+  "roll_std_deg": 1.1267268553233662,
+  "pitch_std_deg": 0.5470282694185433,
+  "peak_torque_nm": 0.5038461696387652,
+  "max_stance_slip_m": 0.003957985144472663,
+  "lateral_displacement_m": 0.014121236926575149,
+  "max_stance_slip_path_m": 0.00763742751850389,
+  "acceptance_thresholds": {
+    "single_support_lift_m": 0.003,
+    "opposite_clearance_max_m": 0.001,
+    "single_support_min_s": 0.04,
+    "min_swings_per_leg": 3,
+    "min_alternations": 5,
+    "min_forward_displacement_m": 0.1,
+    "max_stance_slip_path_m": 0.015,
+    "max_shell_penetration_mm": 0.5,
+    "fall_tilt_deg": 60,
+    "fall_height_m": 0.055,
+    "fall_persistence_s": 0.2
+  },
+  "runner_sha256": "1336b6bf36663bfdc83183e6419248a02e232a2456aff5dae8de8cc334456cb7",
+  "speed_tracking_error_m_s": -0.2823231148088621,
+  "warning_counts": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "versions": {
+    "mujoco": "3.3.7",
+    "onnxruntime": "1.23.2",
+    "numpy": "2.2.6"
+  },
+  "command_profile": {
+    "heading_delay_s": 0.0,
+    "heading_ramp_s": 0.0,
+    "launch_speed_m_s": 0.3,
+    "launch_duration_s": 0.0
+  },
+  "profile_runner_sha256": "02a88cb5ff2f3201cd2a1354f231015a11116e13e07a45842ab111ddef775884",
+  "first_single_support_s": 16.540000000000614,
+  "sustained_5cm_s": 16.86000000000055,
+  "speed_2s_m_s": [
+    0.005660289352326449,
+    -0.0001843017044446645,
+    6.26077950501517e-05,
+    5.628070564848986e-05,
+    8.652767026801067e-05,
+    0.00030171422085316195,
+    0.00012626005843267667,
+    -0.00010644855758542258,
+    0.07272666389100944,
+    0.09860972165216811
+  ],
+  "speed_std_2s_m_s": 0.03449685101415506,
+  "speed_8_20_mean_m_s": 0.02862407315585766,
+  "speed_8_20_std_m_s": 0.04102264669717841,
+  "median_touchdown_advance_m": 0.035730464270550696,
+  "confirmed_touchdowns": 18,
+  "peak_abs_yaw_deg": 6.383547880485889,
+  "final_lateral_m": 0.0031046596834932248,
+  "peak_abs_lateral_m": 0.015634098881658263
+}

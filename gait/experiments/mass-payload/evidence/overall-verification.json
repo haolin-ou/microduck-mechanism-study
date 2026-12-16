@@ -1,0 +1,23 @@
+{
+  "installed_directory": "D:/Microduck/model_editor",
+  "command": "D:/Microduck/.venv/Scripts/python.exe -B -m unittest discover -s model_editor -p test_*.py -v",
+  "working_directory": "D:/Microduck",
+  "tests": 46,
+  "failures": 0,
+  "errors": 0,
+  "seconds": 32.103,
+  "screenshots": [
+    "overall.png",
+    "servo.png"
+  ],
+  "window": {
+    "title": "Microduck · 模型调节器 · 整体与舵机版",
+    "pid": 12828,
+    "responding": true
+  },
+  "review": "One inherited servo mass range issue fixed and regression verified; no remaining substantive findings.",
+  "notes": [
+    "Uniform overall height scaling; overall mass changes remaining structural mass while preserving selected servo masses.",
+    "Servo performance uses existing BAM friction model; custom mass uses host-body distribution approximation, not calibrated replacement hardware."
+  ]
+}

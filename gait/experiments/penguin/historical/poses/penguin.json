@@ -1,0 +1,7 @@
+{
+  "period_s": 0.65,
+  "foot_travel_m": 0.02,
+  "foot_lift_m": 0.006,
+  "hip_sway_rad": 0.3,
+  "ramp_s": 1.5
+}

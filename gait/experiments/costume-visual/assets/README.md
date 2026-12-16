@@ -1,0 +1,11 @@
+# Recovered visual costume meshes
+
+This folder preserves 66 original OBJ files (8,220,064 bytes; 140,096 vertices and 192,845 triangular faces) from the local costume experiment. The existing `../historical/build_model.py` creates these costume surfaces with geometric primitives, boolean operations and deterministic mesh fibers. It exports each named costume part separately after converting world coordinates into its attachment body's local frame. The selection contains only the names listed in the original costume manifest, not upstream robot CAD, controller weights or reference artwork.
+
+The robot this costume attaches to derives from Pollen Robotics Microduck. Its hardware design and pretrained policy are not claimed as original work. The experiment contributes visual geometry and integration; it does not establish original authorship of the referenced costume concept or grant rights over input artwork.
+
+OBJ coordinates are in metres, relative to the named attachment body. `manifest.json` retains body names and historical world-space bounds, but the OBJ files contain no articulated robot, body transforms or material colors. The stored world bounds cannot be directly compared with local OBJ bounds without the original reference pose transforms. Colors are defined by the archived builder. This is not a complete standalone robot scene.
+
+These visual geoms were explicitly written with zero density and disabled contact masks. They add no costume mass, inertia, cloth simulation or contact forces. They must not be presented as an added-weight experiment. The existing recorded simulation and failed historical regression reports retain their original scope; recovering the meshes does not resolve those failures.
+
+Run `python verify.py` from this directory with Python 3.11. It checks source-copy hashes, manifest vertex/face counts, finite coordinates, triangle indices and absence of external material references. These checks passed during local preparation. No new physics, rendering, hardware test, watertightness or print-readiness validation was performed. `provenance.json` identifies original archive entries; the only manifest change is replacing the private absolute source-scene path and normalizing JSON formatting.

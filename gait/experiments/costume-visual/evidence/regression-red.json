@@ -1,0 +1,12 @@
+{
+  "passed": false,
+  "tests_run": 5,
+  "failures": 5,
+  "errors": 0,
+  "elapsed_seconds": 0.001732999982777983,
+  "mujoco_version": "3.10.0",
+  "baseline_scene": "D:\\Microduck\\vendor\\microduck_rl\\src\\mjlab_microduck\\robot\\microduck\\scene.xml",
+  "costume_scene": "C:\\Users\\<LOCAL_USER>\\Documents\\ChatGPT\\鸭子\\chick_costume\\model\\scene.xml",
+  "scope": "Visual costume only; no cloth, added load, or costume contact model.",
+  "model_sha256": {}
+}

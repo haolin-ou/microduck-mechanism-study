@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.cache/
+.venv/
+vendor/
+policies/
+*.onnx
+*.pt
+*.pth
+.env
+.env.*

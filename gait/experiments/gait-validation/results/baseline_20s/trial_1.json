@@ -1,0 +1,79 @@
+{
+  "passed": true,
+  "displacement_m": 1.3173483670581525,
+  "mean_forward_speed_m_s": 0.06593335170461247,
+  "swing_counts": [
+    46,
+    47
+  ],
+  "support_alternations": 92,
+  "fell": false,
+  "first_fall_s": null,
+  "walking_passed": true,
+  "fit_passed": true,
+  "slip_passed": true,
+  "seed": 1,
+  "initial_angular_velocity_rad_s": [
+    0.03,
+    -0.02,
+    0.0
+  ],
+  "mass_g": 737.2431799999999,
+  "shell": null,
+  "policy_sha256": "1c659be55da94bc5753b707de5c6a3e7c49931e05ca3b6991615cef1a8ba9a45",
+  "policy_metadata": {
+    "run_path": "None",
+    "joint_names": "left_hip_yaw,left_hip_roll,left_hip_pitch,left_knee,left_ankle,neck_pitch,head_pitch,head_yaw,head_roll,right_hip_yaw,right_hip_roll,right_hip_pitch,right_knee,right_ankle",
+    "joint_stiffness": "1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000",
+    "command_names": "twist,head_pose,body_pose",
+    "joint_damping": "0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000",
+    "default_joint_pos": "0.000,-0.087,-0.458,-0.005,0.453,0.349,0.349,0.000,0.000,0.000,0.087,0.458,0.005,-0.453",
+    "observation_names": "base_ang_vel,projected_gravity,joint_pos,joint_vel,actions,command,head_command,body_command",
+    "action_scale": "1.0"
+  },
+  "physics_dt_s": 0.005,
+  "control_dt_s": 0.02,
+  "duration_s": 23.99999999999951,
+  "command_speed_m_s": 0.3,
+  "error": null,
+  "initial_shell_interference": [],
+  "worst_shell_interference": [],
+  "max_shell_penetration_mm": 0.0,
+  "tilt_rms_deg": 2.3070384078056616,
+  "roll_std_deg": 2.2203447338511504,
+  "pitch_std_deg": 0.5476411160249552,
+  "peak_torque_nm": 0.5106196485941153,
+  "max_stance_slip_m": 0.0022711441787491965,
+  "lateral_displacement_m": -0.8886887351510315,
+  "max_stance_slip_path_m": 0.004681424751517562,
+  "acceptance_thresholds": {
+    "single_support_lift_m": 0.003,
+    "opposite_clearance_max_m": 0.001,
+    "single_support_min_s": 0.04,
+    "min_swings_per_leg": 3,
+    "min_alternations": 5,
+    "min_forward_displacement_m": 0.1,
+    "max_stance_slip_path_m": 0.015,
+    "max_shell_penetration_mm": 0.5,
+    "fall_tilt_deg": 60,
+    "fall_height_m": 0.055,
+    "fall_persistence_s": 0.2
+  },
+  "runner_sha256": "58a74a0cba3ecd28ca4bea6bfef3418ce08fc3ca73d2852c88f84640e52317b6",
+  "speed_tracking_error_m_s": -0.23406664829538754,
+  "warning_counts": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "versions": {
+    "mujoco": "3.3.7",
+    "onnxruntime": "1.23.2",
+    "numpy": "2.2.6"
+  }
+}

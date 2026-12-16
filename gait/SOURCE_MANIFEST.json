@@ -1,0 +1,709 @@
+[
+  {
+    "path": "experiments/penguin/historical/check.cmd",
+    "source_group": "recovered-history",
+    "source_relative": "check.cmd",
+    "sha256": "a61e929c5cee95aa6802bd91c00d7e1b537abb1ff8931e6e0772489dc8dd21fc",
+    "bytes": 334,
+    "original_sha256": "a61e929c5cee95aa6802bd91c00d7e1b537abb1ff8931e6e0772489dc8dd21fc"
+  },
+  {
+    "path": "experiments/penguin/historical/duck_gait.py",
+    "source_group": "recovered-history",
+    "source_relative": "duck_gait.py",
+    "sha256": "a8d3dea1408be8212063a7d26cb1f463eb339c9641e53de625d77e6a63745163",
+    "bytes": 6402,
+    "original_sha256": "a8d3dea1408be8212063a7d26cb1f463eb339c9641e53de625d77e6a63745163"
+  },
+  {
+    "path": "experiments/penguin/historical/duck_posture.py",
+    "source_group": "recovered-history",
+    "source_relative": "duck_posture.py",
+    "sha256": "fcbdec4a01cd23ee64f1ab0029e618f27294a4441b35170f70e7895ae3c707a6",
+    "bytes": 2029,
+    "original_sha256": "fcbdec4a01cd23ee64f1ab0029e618f27294a4441b35170f70e7895ae3c707a6"
+  },
+  {
+    "path": "experiments/penguin/historical/duck_sim.py",
+    "source_group": "recovered-history",
+    "source_relative": "duck_sim.py",
+    "sha256": "a64ba1ce20df6f18bc1ff63fa8b403c1e2602a01b9c35f33cc55a0421b164222",
+    "bytes": 7232,
+    "original_sha256": "a64ba1ce20df6f18bc1ff63fa8b403c1e2602a01b9c35f33cc55a0421b164222"
+  },
+  {
+    "path": "experiments/penguin/historical/penguin-demo.cmd",
+    "source_group": "recovered-history",
+    "source_relative": "penguin-demo.cmd",
+    "sha256": "54dae6bd5e0f3daaa345c66c657610f1cc99dd41abe1713056b95cf1ed312395",
+    "bytes": 62,
+    "original_sha256": "54dae6bd5e0f3daaa345c66c657610f1cc99dd41abe1713056b95cf1ed312395"
+  },
+  {
+    "path": "experiments/penguin/historical/README.md",
+    "source_group": "recovered-history",
+    "source_relative": "README.md",
+    "sha256": "35727c38f6385398229d5fd71637f7282ab6e012c0893e8a0815d9ec51abd906",
+    "bytes": 4848,
+    "original_sha256": "35727c38f6385398229d5fd71637f7282ab6e012c0893e8a0815d9ec51abd906"
+  },
+  {
+    "path": "experiments/penguin/historical/RECOVERY_MANIFEST.json",
+    "source_group": "recovered-history",
+    "source_relative": "RECOVERY_MANIFEST.json",
+    "sha256": "72d2bdf59f6f77280f23f6e96cf79cee0fadccc2790d32ed19aae7bb335b7c11",
+    "bytes": 7900,
+    "original_sha256": "095c8f66480d556bf49be6ed0adf8a858f222a99a6ab51b77f819cacf5ac62db",
+    "transformation": "Remove local paths/session IDs; keep only included file entries"
+  },
+  {
+    "path": "experiments/penguin/historical/setup.cmd",
+    "source_group": "recovered-history",
+    "source_relative": "setup.cmd",
+    "sha256": "404876c4377a5d996781c4a10363efe7b33f8846f4ef19583b95d6c8b48dd677",
+    "bytes": 208,
+    "original_sha256": "404876c4377a5d996781c4a10363efe7b33f8846f4ef19583b95d6c8b48dd677"
+  },
+  {
+    "path": "experiments/penguin/historical/start.cmd",
+    "source_group": "recovered-history",
+    "source_relative": "start.cmd",
+    "sha256": "3d27ebbc2e6e4fbaa624973014a9f7531db48a924c267bb36ca07a5612ff329f",
+    "bytes": 432,
+    "original_sha256": "3d27ebbc2e6e4fbaa624973014a9f7531db48a924c267bb36ca07a5612ff329f"
+  },
+  {
+    "path": "experiments/penguin/historical/poses/crouch.json",
+    "source_group": "recovered-history",
+    "source_relative": "poses/crouch.json",
+    "sha256": "2aeda21519a9ad7d96dc13da12dcd946541b648cdcc420a72c1f6e0098fc3ab7",
+    "bytes": 393,
+    "original_sha256": "2aeda21519a9ad7d96dc13da12dcd946541b648cdcc420a72c1f6e0098fc3ab7"
+  },
+  {
+    "path": "experiments/penguin/historical/poses/penguin.json",
+    "source_group": "recovered-history",
+    "source_relative": "poses/penguin.json",
+    "sha256": "d312a5ab62d9939db4a5b3e35ac98c02bf5855af3d50b77b7ddfdb4e2e413fa8",
+    "bytes": 112,
+    "original_sha256": "d312a5ab62d9939db4a5b3e35ac98c02bf5855af3d50b77b7ddfdb4e2e413fa8"
+  },
+  {
+    "path": "experiments/penguin/historical/poses/tempo-before-chick.json",
+    "source_group": "recovered-history",
+    "source_relative": "poses/tempo-before-chick.json",
+    "sha256": "8f490cf4a7a652f7290233f69dbc30004acc839426aefa906bd401eb7d2c3f23",
+    "bytes": 100,
+    "original_sha256": "8f490cf4a7a652f7290233f69dbc30004acc839426aefa906bd401eb7d2c3f23"
+  },
+  {
+    "path": "experiments/penguin/historical/scripts/analyze_penguin_steps.py",
+    "source_group": "recovered-history",
+    "source_relative": "scripts/analyze_penguin_steps.py",
+    "sha256": "f9e7315810b47507d8693b404be4c7d0b0b44b1afa9c236b69ecf343697480d5",
+    "bytes": 4082,
+    "original_sha256": "f9e7315810b47507d8693b404be4c7d0b0b44b1afa9c236b69ecf343697480d5"
+  },
+  {
+    "path": "experiments/penguin/historical/scripts/build_penguin_shell.py",
+    "source_group": "recovered-history",
+    "source_relative": "scripts/build_penguin_shell.py",
+    "sha256": "9b0328219a9e625aa232f58d21e20e52b13e7901801d03c2b31386bf5985c286",
+    "bytes": 11748,
+    "original_sha256": "9b0328219a9e625aa232f58d21e20e52b13e7901801d03c2b31386bf5985c286"
+  },
+  {
+    "path": "experiments/penguin/historical/scripts/gait_measurement.py",
+    "source_group": "recovered-history",
+    "source_relative": "scripts/gait_measurement.py",
+    "sha256": "36c037a12ee62c91cd6ffe3468100ba68fa47b6381024f7ca3577f7a51df19d2",
+    "bytes": 6089,
+    "original_sha256": "36c037a12ee62c91cd6ffe3468100ba68fa47b6381024f7ca3577f7a51df19d2"
+  },
+  {
+    "path": "experiments/penguin/historical/scripts/measure_penguin_steps.py",
+    "source_group": "recovered-history",
+    "source_relative": "scripts/measure_penguin_steps.py",
+    "sha256": "88a1f046133bc1ffa33345037ffa3825f7dd6f52af121cf19c700666639d2776",
+    "bytes": 5783,
+    "original_sha256": "88a1f046133bc1ffa33345037ffa3825f7dd6f52af121cf19c700666639d2776"
+  },
+  {
+    "path": "experiments/penguin/historical/scripts/render_body_head_comparison.py",
+    "source_group": "recovered-history",
+    "source_relative": "scripts/render_body_head_comparison.py",
+    "sha256": "c55eca14df870a28a4cfd24685f899820062f4f183b9e35bb6405945b3554c09",
+    "bytes": 2653,
+    "original_sha256": "c55eca14df870a28a4cfd24685f899820062f4f183b9e35bb6405945b3554c09"
+  },
+  {
+    "path": "experiments/penguin/historical/scripts/render_penguin_demo.py",
+    "source_group": "recovered-history",
+    "source_relative": "scripts/render_penguin_demo.py",
+    "sha256": "4aba66440c74054061f8cb146f05c0cb9935a136a66009cd7f087f60ade5a30c",
+    "bytes": 1516,
+    "original_sha256": "4aba66440c74054061f8cb146f05c0cb9935a136a66009cd7f087f60ade5a30c"
+  },
+  {
+    "path": "experiments/penguin/historical/scripts/render_penguin_shell.py",
+    "source_group": "recovered-history",
+    "source_relative": "scripts/render_penguin_shell.py",
+    "sha256": "19d750042803e6b7f3e0f054c00ba59b1a9508018de2d4840b77165adee24917",
+    "bytes": 2621,
+    "original_sha256": "19d750042803e6b7f3e0f054c00ba59b1a9508018de2d4840b77165adee24917"
+  },
+  {
+    "path": "experiments/penguin/historical/scripts/setup.py",
+    "source_group": "recovered-history",
+    "source_relative": "scripts/setup.py",
+    "sha256": "43913c6af40b0804b34c0b802c68845ec6e1a742289faf911b77cfee05027cdb",
+    "bytes": 5365,
+    "original_sha256": "43913c6af40b0804b34c0b802c68845ec6e1a742289faf911b77cfee05027cdb"
+  },
+  {
+    "path": "experiments/penguin/historical/scripts/verify_tempo.py",
+    "source_group": "recovered-history",
+    "source_relative": "scripts/verify_tempo.py",
+    "sha256": "3c1f43e40569b498652b3f23f3b4330c4c1a4e17abe2a6ab8905f7b39055d0d7",
+    "bytes": 4882,
+    "original_sha256": "3c1f43e40569b498652b3f23f3b4330c4c1a4e17abe2a6ab8905f7b39055d0d7"
+  },
+  {
+    "path": "experiments/penguin/historical/tests/test_body_head_config.py",
+    "source_group": "recovered-history",
+    "source_relative": "tests/test_body_head_config.py",
+    "sha256": "7fb2bba255d9f3c5bb9441bdd2f49fcac069da9ad39cc23aa0349b043e907d57",
+    "bytes": 1374,
+    "original_sha256": "7fb2bba255d9f3c5bb9441bdd2f49fcac069da9ad39cc23aa0349b043e907d57"
+  },
+  {
+    "path": "experiments/penguin/historical/tests/test_gait.py",
+    "source_group": "recovered-history",
+    "source_relative": "tests/test_gait.py",
+    "sha256": "569501f3777648e85300e2837f74fab0521c01585f40f4c52323181ab423f33c",
+    "bytes": 2803,
+    "original_sha256": "569501f3777648e85300e2837f74fab0521c01585f40f4c52323181ab423f33c"
+  },
+  {
+    "path": "experiments/penguin/historical/tests/test_posture.py",
+    "source_group": "recovered-history",
+    "source_relative": "tests/test_posture.py",
+    "sha256": "523137757b052b6cb434cb634f50ac96851542fe02951f1ad6eb490e2fe770e2",
+    "bytes": 2561,
+    "original_sha256": "523137757b052b6cb434cb634f50ac96851542fe02951f1ad6eb490e2fe770e2"
+  },
+  {
+    "path": "experiments/penguin/historical/tests/test_setup.py",
+    "source_group": "recovered-history",
+    "source_relative": "tests/test_setup.py",
+    "sha256": "cd89ebb1c0de90355543d6b2e4da8df619ded5b2f9f03432d0030f4a2bf6a627",
+    "bytes": 2153,
+    "original_sha256": "cd89ebb1c0de90355543d6b2e4da8df619ded5b2f9f03432d0030f4a2bf6a627"
+  },
+  {
+    "path": "experiments/penguin/historical/tests/test_simulation.py",
+    "source_group": "recovered-history",
+    "source_relative": "tests/test_simulation.py",
+    "sha256": "27f8eb773a4ab956209ab170756a69a64782770f00a6cc25779fde878fba6566",
+    "bytes": 1972,
+    "original_sha256": "27f8eb773a4ab956209ab170756a69a64782770f00a6cc25779fde878fba6566"
+  },
+  {
+    "path": "experiments/penguin/historical/tests/test_tempo.py",
+    "source_group": "recovered-history",
+    "source_relative": "tests/test_tempo.py",
+    "sha256": "fd649d03dd834c63bd6e3496ffadaf3f8efba974b1ff59bbdfd7013f8b88ed60",
+    "bytes": 3851,
+    "original_sha256": "fd649d03dd834c63bd6e3496ffadaf3f8efba974b1ff59bbdfd7013f8b88ed60"
+  },
+  {
+    "path": "experiments/mass-payload/model_editor/appearance.py",
+    "source_group": "existing-project",
+    "source_relative": "model_editor/appearance.py",
+    "sha256": "3e9397305f2e37b764f8f4c372d8dec246d22deddfd2c7473c5a66965aa71187",
+    "bytes": 2774,
+    "original_sha256": "3e9397305f2e37b764f8f4c372d8dec246d22deddfd2c7473c5a66965aa71187"
+  },
+  {
+    "path": "experiments/mass-payload/model_editor/appearance_panel.py",
+    "source_group": "existing-project",
+    "source_relative": "model_editor/appearance_panel.py",
+    "sha256": "6a09ebe2e9bd1de69d8042c5b59a3ad4971257ffd353df828f885f35647893f7",
+    "bytes": 2929,
+    "original_sha256": "6a09ebe2e9bd1de69d8042c5b59a3ad4971257ffd353df828f885f35647893f7"
+  },
+  {
+    "path": "experiments/mass-payload/model_editor/editor.py",
+    "source_group": "existing-project",
+    "source_relative": "model_editor/editor.py",
+    "sha256": "48ac5bf704455e525a83aa4f710e721962035e9ad864356abbad12de279bf7a7",
+    "bytes": 51253,
+    "original_sha256": "48ac5bf704455e525a83aa4f710e721962035e9ad864356abbad12de279bf7a7"
+  },
+  {
+    "path": "experiments/mass-payload/model_editor/grasp.py",
+    "source_group": "existing-project",
+    "source_relative": "model_editor/grasp.py",
+    "sha256": "010daab8aa5524cff040c3f137b573a8133b7ad2c499b578d294e570594a0067",
+    "bytes": 11192,
+    "original_sha256": "010daab8aa5524cff040c3f137b573a8133b7ad2c499b578d294e570594a0067"
+  },
+  {
+    "path": "experiments/mass-payload/model_editor/grasp_config.py",
+    "source_group": "existing-project",
+    "source_relative": "model_editor/grasp_config.py",
+    "sha256": "1a3d00904c52f6e12562b7af4fa5151a53e6b5671fedf90ea3a526856a657efa",
+    "bytes": 1346,
+    "original_sha256": "1a3d00904c52f6e12562b7af4fa5151a53e6b5671fedf90ea3a526856a657efa"
+  },
+  {
+    "path": "experiments/mass-payload/model_editor/grasp_panel.py",
+    "source_group": "existing-project",
+    "source_relative": "model_editor/grasp_panel.py",
+    "sha256": "61897dc7ffdaf80b56bfe4ef6ef32cf1c83392b8302c39831aea76b6fb1ca75b",
+    "bytes": 7675,
+    "original_sha256": "61897dc7ffdaf80b56bfe4ef6ef32cf1c83392b8302c39831aea76b6fb1ca75b"
+  },
+  {
+    "path": "experiments/mass-payload/model_editor/measurements.py",
+    "source_group": "existing-project",
+    "source_relative": "model_editor/measurements.py",
+    "sha256": "05d22dac4535e229ac79076b0ea55c7a4dde8057c1e905cd1b0dc1e253bc85e2",
+    "bytes": 2095,
+    "original_sha256": "05d22dac4535e229ac79076b0ea55c7a4dde8057c1e905cd1b0dc1e253bc85e2"
+  },
+  {
+    "path": "experiments/mass-payload/model_editor/model.py",
+    "source_group": "existing-project",
+    "source_relative": "model_editor/model.py",
+    "sha256": "86bb3799babce2168f695c7a4ce03c3c8f6b3a50735d2d0afea45cef080df4eb",
+    "bytes": 18324,
+    "original_sha256": "86bb3799babce2168f695c7a4ce03c3c8f6b3a50735d2d0afea45cef080df4eb"
+  },
+  {
+    "path": "experiments/mass-payload/model_editor/overall.py",
+    "source_group": "existing-project",
+    "source_relative": "model_editor/overall.py",
+    "sha256": "d9690963c65366c286ffb6578e412ba5febd3596b7a54a921f9e7d4203865a46",
+    "bytes": 3972,
+    "original_sha256": "d9690963c65366c286ffb6578e412ba5febd3596b7a54a921f9e7d4203865a46"
+  },
+  {
+    "path": "experiments/mass-payload/model_editor/parts.py",
+    "source_group": "existing-project",
+    "source_relative": "model_editor/parts.py",
+    "sha256": "2c61a784318ee8dd630bd6f6a7727ced96beec5fbb5a5883e44497b38b77c7be",
+    "bytes": 16913,
+    "original_sha256": "2c61a784318ee8dd630bd6f6a7727ced96beec5fbb5a5883e44497b38b77c7be"
+  },
+  {
+    "path": "experiments/mass-payload/model_editor/parts_panel.py",
+    "source_group": "existing-project",
+    "source_relative": "model_editor/parts_panel.py",
+    "sha256": "ef2aec621ae0d5348858bff056b5cdd148ebbfa667ba1152ba074f5ee4ee8518",
+    "bytes": 12237,
+    "original_sha256": "ef2aec621ae0d5348858bff056b5cdd148ebbfa667ba1152ba074f5ee4ee8518"
+  },
+  {
+    "path": "experiments/mass-payload/model_editor/part_assets.py",
+    "source_group": "existing-project",
+    "source_relative": "model_editor/part_assets.py",
+    "sha256": "86b59f74c5db5b65b7ec5e639f5e8a536a7e53331d99e32be9c7dc25e34bb9b0",
+    "bytes": 1579,
+    "original_sha256": "86b59f74c5db5b65b7ec5e639f5e8a536a7e53331d99e32be9c7dc25e34bb9b0"
+  },
+  {
+    "path": "experiments/mass-payload/model_editor/README.md",
+    "source_group": "existing-project",
+    "source_relative": "model_editor/README.md",
+    "sha256": "cdf871aef75abbe418c2bcd7f3d984c60e0d8016cd9d77af7cc0a2a55b77d9bb",
+    "bytes": 17782,
+    "original_sha256": "cdf871aef75abbe418c2bcd7f3d984c60e0d8016cd9d77af7cc0a2a55b77d9bb"
+  },
+  {
+    "path": "experiments/mass-payload/model_editor/runtime.py",
+    "source_group": "existing-project",
+    "source_relative": "model_editor/runtime.py",
+    "sha256": "2e16a62f60e3bf78495ce7433d71747185926e3c62a44b7b3aab3424b17c8fff",
+    "bytes": 6692,
+    "original_sha256": "2e16a62f60e3bf78495ce7433d71747185926e3c62a44b7b3aab3424b17c8fff"
+  },
+  {
+    "path": "experiments/mass-payload/model_editor/servos.py",
+    "source_group": "existing-project",
+    "source_relative": "model_editor/servos.py",
+    "sha256": "1fdd8cc39467609d82b8afef7f636d1eaa044ab443d7add84ace72146ec7071e",
+    "bytes": 4773,
+    "original_sha256": "1fdd8cc39467609d82b8afef7f636d1eaa044ab443d7add84ace72146ec7071e"
+  },
+  {
+    "path": "experiments/mass-payload/model_editor/servo_catalog.py",
+    "source_group": "existing-project",
+    "source_relative": "model_editor/servo_catalog.py",
+    "sha256": "dbdde91bc7d11aee85027a9c9ae7878c23f1aefd5b2fc4dbf086fb34922e2e68",
+    "bytes": 1843,
+    "original_sha256": "dbdde91bc7d11aee85027a9c9ae7878c23f1aefd5b2fc4dbf086fb34922e2e68"
+  },
+  {
+    "path": "experiments/mass-payload/model_editor/servo_panel.py",
+    "source_group": "existing-project",
+    "source_relative": "model_editor/servo_panel.py",
+    "sha256": "83dd6797dbe8aff4b75959421daad1f9d7b629a3cf617ae666d21a5c1de4b13b",
+    "bytes": 8983,
+    "original_sha256": "83dd6797dbe8aff4b75959421daad1f9d7b629a3cf617ae666d21a5c1de4b13b"
+  },
+  {
+    "path": "experiments/mass-payload/model_editor/shell_collision.py",
+    "source_group": "existing-project",
+    "source_relative": "model_editor/shell_collision.py",
+    "sha256": "3c079f5f0bb79e80ee7963e4fd7e24cc75fb7c936fed9a903270347f8b46d0f7",
+    "bytes": 20678,
+    "original_sha256": "3c079f5f0bb79e80ee7963e4fd7e24cc75fb7c936fed9a903270347f8b46d0f7"
+  },
+  {
+    "path": "experiments/mass-payload/model_editor/shell_geometry.py",
+    "source_group": "existing-project",
+    "source_relative": "model_editor/shell_geometry.py",
+    "sha256": "2f0ad9ef9bc3c1be5667cbedf9506416edb0cb8e821e1df8e967e51ae014738c",
+    "bytes": 6987,
+    "original_sha256": "2f0ad9ef9bc3c1be5667cbedf9506416edb0cb8e821e1df8e967e51ae014738c"
+  },
+  {
+    "path": "experiments/mass-payload/model_editor/shell_inspection.py",
+    "source_group": "existing-project",
+    "source_relative": "model_editor/shell_inspection.py",
+    "sha256": "3255f74ed8b14ad14217a1464bf18ffd7b50552fa385180b652651fbef8d4b97",
+    "bytes": 12471,
+    "original_sha256": "3255f74ed8b14ad14217a1464bf18ffd7b50552fa385180b652651fbef8d4b97"
+  },
+  {
+    "path": "experiments/mass-payload/model_editor/shell_panel.py",
+    "source_group": "existing-project",
+    "source_relative": "model_editor/shell_panel.py",
+    "sha256": "20be1c0c4ac6c10148e6f0754dee9987c90444b65d9cf254aacf0bda7a0e5d4a",
+    "bytes": 11625,
+    "original_sha256": "20be1c0c4ac6c10148e6f0754dee9987c90444b65d9cf254aacf0bda7a0e5d4a"
+  },
+  {
+    "path": "experiments/mass-payload/model_editor/test_appearance.py",
+    "source_group": "existing-project",
+    "source_relative": "model_editor/test_appearance.py",
+    "sha256": "0d68b0d14177ffb4385e29188fccd5e0ad35b3389ad280a0a29f485152abc2ef",
+    "bytes": 3939,
+    "original_sha256": "0d68b0d14177ffb4385e29188fccd5e0ad35b3389ad280a0a29f485152abc2ef"
+  },
+  {
+    "path": "experiments/mass-payload/model_editor/test_apply_all_servos.py",
+    "source_group": "existing-project",
+    "source_relative": "model_editor/test_apply_all_servos.py",
+    "sha256": "00067ade6d1c00e0fc35722c8540786956200d3bc4505a66bf3c60e0682e27cc",
+    "bytes": 3393,
+    "original_sha256": "00067ade6d1c00e0fc35722c8540786956200d3bc4505a66bf3c60e0682e27cc"
+  },
+  {
+    "path": "experiments/mass-payload/model_editor/test_assembly.py",
+    "source_group": "existing-project",
+    "source_relative": "model_editor/test_assembly.py",
+    "sha256": "2ef6adc3fa559b2f0f40bc9fa1d9ed2a7f16e8c6cfec4ef870a428b35257b132",
+    "bytes": 6017,
+    "original_sha256": "2ef6adc3fa559b2f0f40bc9fa1d9ed2a7f16e8c6cfec4ef870a428b35257b132"
+  },
+  {
+    "path": "experiments/mass-payload/model_editor/test_editor.py",
+    "source_group": "existing-project",
+    "source_relative": "model_editor/test_editor.py",
+    "sha256": "3c98d49f709c008f6da2725ad198098cbc4c3b4f6d5634715aa72a54506519c4",
+    "bytes": 6634,
+    "original_sha256": "3c98d49f709c008f6da2725ad198098cbc4c3b4f6d5634715aa72a54506519c4"
+  },
+  {
+    "path": "experiments/mass-payload/model_editor/test_feetech.py",
+    "source_group": "existing-project",
+    "source_relative": "model_editor/test_feetech.py",
+    "sha256": "4e4657831aa59e1c1c00c504cac09c91c7ae7d7d9a58d70aecc642796a59cd89",
+    "bytes": 4364,
+    "original_sha256": "4e4657831aa59e1c1c00c504cac09c91c7ae7d7d9a58d70aecc642796a59cd89"
+  },
+  {
+    "path": "experiments/mass-payload/model_editor/test_grasp.py",
+    "source_group": "existing-project",
+    "source_relative": "model_editor/test_grasp.py",
+    "sha256": "ff2fa821e2482c4a5dd124bdf0932e002872f2e0a703f8c7b3956887d28f0f0f",
+    "bytes": 5749,
+    "original_sha256": "ff2fa821e2482c4a5dd124bdf0932e002872f2e0a703f8c7b3956887d28f0f0f"
+  },
+  {
+    "path": "experiments/mass-payload/model_editor/test_grasp_editor.py",
+    "source_group": "existing-project",
+    "source_relative": "model_editor/test_grasp_editor.py",
+    "sha256": "52c8bd4594a023c81237af731f38e36bfabb3314d4d4b7380908e114d2cd7dd5",
+    "bytes": 2470,
+    "original_sha256": "52c8bd4594a023c81237af731f38e36bfabb3314d4d4b7380908e114d2cd7dd5"
+  },
+  {
+    "path": "experiments/mass-payload/model_editor/test_grasp_panel.py",
+    "source_group": "existing-project",
+    "source_relative": "model_editor/test_grasp_panel.py",
+    "sha256": "24ec4e10d4b5802c94ea77acb3a3cd82f20c9c8d6812ab672e0dd75ca541d4a6",
+    "bytes": 5296,
+    "original_sha256": "24ec4e10d4b5802c94ea77acb3a3cd82f20c9c8d6812ab672e0dd75ca541d4a6"
+  },
+  {
+    "path": "experiments/mass-payload/model_editor/test_model.py",
+    "source_group": "existing-project",
+    "source_relative": "model_editor/test_model.py",
+    "sha256": "8376cf14601c8d32134ce5ac65086cff326a865383bcaf2c3ca77bb6c34af709",
+    "bytes": 10016,
+    "original_sha256": "8376cf14601c8d32134ce5ac65086cff326a865383bcaf2c3ca77bb6c34af709"
+  },
+  {
+    "path": "experiments/mass-payload/model_editor/test_overall_servos.py",
+    "source_group": "existing-project",
+    "source_relative": "model_editor/test_overall_servos.py",
+    "sha256": "efff0764702583027e6c1fabd7953f54909013fd1fadfc0e6d0ed40664128d1f",
+    "bytes": 12159,
+    "original_sha256": "efff0764702583027e6c1fabd7953f54909013fd1fadfc0e6d0ed40664128d1f"
+  },
+  {
+    "path": "experiments/mass-payload/model_editor/test_parts.py",
+    "source_group": "existing-project",
+    "source_relative": "model_editor/test_parts.py",
+    "sha256": "0864918d0e132ed9ef84b89a471adb332ba4362b107cc163440c5305030e703b",
+    "bytes": 15114,
+    "original_sha256": "0864918d0e132ed9ef84b89a471adb332ba4362b107cc163440c5305030e703b"
+  },
+  {
+    "path": "experiments/mass-payload/model_editor/test_runtime.py",
+    "source_group": "existing-project",
+    "source_relative": "model_editor/test_runtime.py",
+    "sha256": "9a3da6d318526447486c6564e0d7b869e720af778191eefa4bfd36c01cc90a07",
+    "bytes": 2531,
+    "original_sha256": "9a3da6d318526447486c6564e0d7b869e720af778191eefa4bfd36c01cc90a07"
+  },
+  {
+    "path": "experiments/mass-payload/model_editor/test_shell_collision.py",
+    "source_group": "existing-project",
+    "source_relative": "model_editor/test_shell_collision.py",
+    "sha256": "68d12c1de7525780218787eb67214a159f3d1a6c9f995242354b1257cc24bd9d",
+    "bytes": 13691,
+    "original_sha256": "68d12c1de7525780218787eb67214a159f3d1a6c9f995242354b1257cc24bd9d"
+  },
+  {
+    "path": "experiments/mass-payload/model_editor/test_shell_editor.py",
+    "source_group": "existing-project",
+    "source_relative": "model_editor/test_shell_editor.py",
+    "sha256": "6b2ff2ddaed6c51549f26ed6d31034ae2a50d9cd0189bd8025f32f81123e2c6b",
+    "bytes": 12094,
+    "original_sha256": "6b2ff2ddaed6c51549f26ed6d31034ae2a50d9cd0189bd8025f32f81123e2c6b"
+  },
+  {
+    "path": "experiments/mass-payload/model_editor/test_shell_geometry.py",
+    "source_group": "existing-project",
+    "source_relative": "model_editor/test_shell_geometry.py",
+    "sha256": "fa9415723ee6a15b9dbb81f5f5f1ab6a8a2aa39d27f7afcef0d867853c3adc6e",
+    "bytes": 17182,
+    "original_sha256": "fa9415723ee6a15b9dbb81f5f5f1ab6a8a2aa39d27f7afcef0d867853c3adc6e"
+  },
+  {
+    "path": "experiments/mass-payload/model_editor/test_shell_inspection.py",
+    "source_group": "existing-project",
+    "source_relative": "model_editor/test_shell_inspection.py",
+    "sha256": "285217955ec34c3c20f1f84d74bdc2dd64e41bd0f4a2aaad31623ce7655f4948",
+    "bytes": 4347,
+    "original_sha256": "285217955ec34c3c20f1f84d74bdc2dd64e41bd0f4a2aaad31623ce7655f4948"
+  },
+  {
+    "path": "experiments/mass-payload/model_editor/test_shell_panel.py",
+    "source_group": "existing-project",
+    "source_relative": "model_editor/test_shell_panel.py",
+    "sha256": "9564fd229e910d25614f0e61ea8fcca14f250498e52f0f8b7865928a41665ed2",
+    "bytes": 8673,
+    "original_sha256": "9564fd229e910d25614f0e61ea8fcca14f250498e52f0f8b7865928a41665ed2"
+  },
+  {
+    "path": "experiments/mass-payload/model_editor/test_visual_shell.py",
+    "source_group": "existing-project",
+    "source_relative": "model_editor/test_visual_shell.py",
+    "sha256": "392f173237c1cc3707875690e826a856c3adb4c974674f6301e8e9d2529d8530",
+    "bytes": 4508,
+    "original_sha256": "392f173237c1cc3707875690e826a856c3adb4c974674f6301e8e9d2529d8530"
+  },
+  {
+    "path": "experiments/mass-payload/model_editor/examples/wings-and-shell.json",
+    "source_group": "existing-project",
+    "source_relative": "model_editor/examples/wings-and-shell.json",
+    "sha256": "ef2783883f72bf0cb59ad246b897ed948e76590a42969258feb9bc8a6be58052",
+    "bytes": 1857,
+    "original_sha256": "ef2783883f72bf0cb59ad246b897ed948e76590a42969258feb9bc8a6be58052"
+  },
+  {
+    "path": "experiments/mass-payload/model_editor/examples/wings.json",
+    "source_group": "existing-project",
+    "source_relative": "model_editor/examples/wings.json",
+    "sha256": "fa61cf3f3e65cd155228d567a1bc33b9247f5940a6adde2558ad67982db4d3be",
+    "bytes": 1363,
+    "original_sha256": "fa61cf3f3e65cd155228d567a1bc33b9247f5940a6adde2558ad67982db4d3be"
+  },
+  {
+    "path": "experiments/mass-payload/model_editor/presets/feetech-sc0017-c001-all14.json",
+    "source_group": "existing-project",
+    "source_relative": "model_editor/presets/feetech-sc0017-c001-all14.json",
+    "sha256": "3c40af18837cfe2548a74837b1024e2b363bfba262f8f75bbcac73dbc2da6ed2",
+    "bytes": 2396,
+    "original_sha256": "3c40af18837cfe2548a74837b1024e2b363bfba262f8f75bbcac73dbc2da6ed2"
+  },
+  {
+    "path": "experiments/mass-payload/model_editor/presets/feetech-sc0018-c001-all14.json",
+    "source_group": "existing-project",
+    "source_relative": "model_editor/presets/feetech-sc0018-c001-all14.json",
+    "sha256": "b88b56414afa518c83f2f0c33896b655c908d8fba0ecbaa8dfc07da90b6424e4",
+    "bytes": 2284,
+    "original_sha256": "b88b56414afa518c83f2f0c33896b655c908d8fba0ecbaa8dfc07da90b6424e4"
+  },
+  {
+    "path": "experiments/mass-payload/model_editor/presets/mouth-grasp-demo.json",
+    "source_group": "existing-project",
+    "source_relative": "model_editor/presets/mouth-grasp-demo.json",
+    "sha256": "1ede41a2eec58c3a0cf62ac315fb3cf15d8020060b529ea9c8b130d6371199c6",
+    "bytes": 732,
+    "original_sha256": "1ede41a2eec58c3a0cf62ac315fb3cf15d8020060b529ea9c8b130d6371199c6"
+  },
+  {
+    "path": "experiments/mass-payload/evidence/overall-overall.png",
+    "source_group": "existing-project",
+    "source_relative": "artifacts/editor-overall-servos/overall.png",
+    "sha256": "fb838d27f0c1bd56eb0b138525d096a02244fc7f8007491d03c6205ca2ce42f7",
+    "bytes": 237181,
+    "original_sha256": "fb838d27f0c1bd56eb0b138525d096a02244fc7f8007491d03c6205ca2ce42f7"
+  },
+  {
+    "path": "experiments/mass-payload/evidence/overall-servo.png",
+    "source_group": "existing-project",
+    "source_relative": "artifacts/editor-overall-servos/servo.png",
+    "sha256": "8fa98cbec51ccdd288b7d6a37fea462e24fd4710b51135f8ac90465a8a6e0744",
+    "bytes": 239955,
+    "original_sha256": "8fa98cbec51ccdd288b7d6a37fea462e24fd4710b51135f8ac90465a8a6e0744"
+  },
+  {
+    "path": "experiments/mass-payload/evidence/overall-verification.json",
+    "source_group": "existing-project",
+    "source_relative": "artifacts/editor-overall-servos/verification.json",
+    "sha256": "b30215b7ec50b0129dc9c76981b4c9b49c3538fe164a45029ff303e2fb0dea0f",
+    "bytes": 893,
+    "original_sha256": "b30215b7ec50b0129dc9c76981b4c9b49c3538fe164a45029ff303e2fb0dea0f"
+  },
+  {
+    "path": "experiments/mass-payload/evidence/holding-scene.png",
+    "source_group": "existing-project",
+    "source_relative": "artifacts/editor-grasp/holding-scene.png",
+    "sha256": "8496c246c619d224e52dccf1ac991e7264c5bd4220b10fe4818ba838f645382d",
+    "bytes": 154284,
+    "original_sha256": "8496c246c619d224e52dccf1ac991e7264c5bd4220b10fe4818ba838f645382d"
+  },
+  {
+    "path": "experiments/mass-payload/evidence/walking.png",
+    "source_group": "existing-project",
+    "source_relative": "artifacts/editor-grasp/walking.png",
+    "sha256": "2d16bc824923327830cecb6d7fc664cd30dc7eff53b068e57e683b13161ce687",
+    "bytes": 235370,
+    "original_sha256": "2d16bc824923327830cecb6d7fc664cd30dc7eff53b068e57e683b13161ce687"
+  },
+  {
+    "path": "experiments/mass-payload/evidence/ui-verification.json",
+    "source_group": "existing-project",
+    "source_relative": "artifacts/editor-grasp/ui-verification.json",
+    "sha256": "7a62a82432ae4e8164f1f866faab2c4f47ce6e1e9ef74b45e2b46effb568a6db",
+    "bytes": 162,
+    "original_sha256": "7a62a82432ae4e8164f1f866faab2c4f47ce6e1e9ef74b45e2b46effb568a6db"
+  },
+  {
+    "path": "experiments/costume-visual/evidence/walking.gif",
+    "source_group": "existing-project",
+    "source_relative": "chick_costume/artifacts/walking.gif",
+    "sha256": "aa4d32ed319811821154ad68915ecd136cc01b167f8469cc5bfbb88acf5fd890",
+    "bytes": 10008734,
+    "original_sha256": "aa4d32ed319811821154ad68915ecd136cc01b167f8469cc5bfbb88acf5fd890"
+  },
+  {
+    "path": "experiments/costume-visual/evidence/motion.json",
+    "source_group": "existing-project",
+    "source_relative": "chick_costume/artifacts/motion.json",
+    "sha256": "933dc9d2a752ac9ba39813b3d46195e9cdddac5bb37f325d02831d6ef542d9bc",
+    "bytes": 141212,
+    "original_sha256": "933dc9d2a752ac9ba39813b3d46195e9cdddac5bb37f325d02831d6ef542d9bc"
+  },
+  {
+    "path": "experiments/costume-visual/evidence/regression.json",
+    "source_group": "existing-project",
+    "source_relative": "chick_costume/artifacts/regression.json",
+    "sha256": "f1c835df1b3ca2f0724457e9f25bf34b86036f0139dc352ba1f6f39546d07da4",
+    "bytes": 665,
+    "original_sha256": "fd445343b2372a0dca7f53851105f906dcfdd5f5d2938e1834d6e78685171973",
+    "transformation": "Redact local user path only"
+  },
+  {
+    "path": "experiments/costume-visual/evidence/regression-red.json",
+    "source_group": "existing-project",
+    "source_relative": "chick_costume/artifacts/regression-red.json",
+    "sha256": "9b24e797e9826958a42eede3ab64547b4901fea78d23406d2304e70b3d94876b",
+    "bytes": 479,
+    "original_sha256": "92aab9d4547f43276e55bedd43684917b03b9098c7209f6b13661ea3a50c3793",
+    "transformation": "Redact local user path only"
+  },
+  {
+    "path": "experiments/costume-visual/evidence/standing.png",
+    "source_group": "existing-project",
+    "source_relative": "chick_costume/artifacts/standing.png",
+    "sha256": "71a922c1e5b0abdb1c9b876d95673e44ba82c21d51730d0896f5f7e9f7c68fb0",
+    "bytes": 157458,
+    "original_sha256": "71a922c1e5b0abdb1c9b876d95673e44ba82c21d51730d0896f5f7e9f7c68fb0"
+  },
+  {
+    "path": "experiments/costume-visual/historical/README.md",
+    "source_group": "existing-project",
+    "source_relative": "chick_costume/README.md",
+    "sha256": "a315cc39da531a8567ec3edee3fffbce3abd3c5af5c69bcaeecf61c3a090b318",
+    "bytes": 1720,
+    "original_sha256": "a315cc39da531a8567ec3edee3fffbce3abd3c5af5c69bcaeecf61c3a090b318"
+  },
+  {
+    "path": "experiments/costume-visual/historical/record_motion.py",
+    "source_group": "existing-project",
+    "source_relative": "chick_costume/record_motion.py",
+    "sha256": "5db09e4c919a13976ec28ab752e10284b78abdbd962f024025e5d99bb1a202c4",
+    "bytes": 3085,
+    "original_sha256": "5db09e4c919a13976ec28ab752e10284b78abdbd962f024025e5d99bb1a202c4"
+  },
+  {
+    "path": "experiments/costume-visual/historical/test_model.py",
+    "source_group": "existing-project",
+    "source_relative": "chick_costume/test_model.py",
+    "sha256": "c5ba3e9be5089503f4d87ff6fc6d83bee9825b51d47955c9e7150a72b489bf7f",
+    "bytes": 12633,
+    "original_sha256": "c5ba3e9be5089503f4d87ff6fc6d83bee9825b51d47955c9e7150a72b489bf7f"
+  },
+  {
+    "path": "experiments/costume-visual/historical/run.py",
+    "source_group": "existing-project",
+    "source_relative": "chick_costume/run.py",
+    "sha256": "66ddfd162184406c487f579e8a99231cd47b4a24b2da11484d7a625036b759d4",
+    "bytes": 2672,
+    "original_sha256": "66ddfd162184406c487f579e8a99231cd47b4a24b2da11484d7a625036b759d4"
+  },
+  {
+    "path": "experiments/costume-visual/historical/viewer.py",
+    "source_group": "existing-project",
+    "source_relative": "chick_costume/viewer.py",
+    "sha256": "453ee403e9c71f920bbc113b88d185c30bf156c28dd0273511068c9a60bc5523",
+    "bytes": 15009,
+    "original_sha256": "453ee403e9c71f920bbc113b88d185c30bf156c28dd0273511068c9a60bc5523"
+  },
+  {
+    "path": "experiments/costume-visual/historical/build_model.py",
+    "source_group": "existing-project",
+    "source_relative": "chick_costume/build_model.py",
+    "sha256": "0437d16f2dd7a75eb8c2d8b26fb9ea487139866a31c70385536aff3b94cbeae0",
+    "bytes": 12777,
+    "original_sha256": "0437d16f2dd7a75eb8c2d8b26fb9ea487139866a31c70385536aff3b94cbeae0"
+  }
+]
