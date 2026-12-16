@@ -1,0 +1,116 @@
+{
+  "poses": [
+    {
+      "index": 0,
+      "name": "当前姿态",
+      "crossings": []
+    },
+    {
+      "index": 1,
+      "name": "初始站姿",
+      "crossings": []
+    },
+    {
+      "index": 2,
+      "name": "低头 · 颈俯仰 −30°",
+      "crossings": []
+    },
+    {
+      "index": 3,
+      "name": "抬头 · 颈俯仰 +20°",
+      "crossings": []
+    },
+    {
+      "index": 4,
+      "name": "头俯仰 −25°",
+      "crossings": []
+    },
+    {
+      "index": 5,
+      "name": "头俯仰 +25°",
+      "crossings": []
+    },
+    {
+      "index": 6,
+      "name": "向左转头 45°",
+      "crossings": []
+    },
+    {
+      "index": 7,
+      "name": "向右转头 45°",
+      "crossings": []
+    },
+    {
+      "index": 8,
+      "name": "向左侧倾 12°",
+      "crossings": []
+    },
+    {
+      "index": 9,
+      "name": "向右侧倾 12°",
+      "crossings": []
+    },
+    {
+      "index": 10,
+      "name": "低头并左转",
+      "crossings": []
+    },
+    {
+      "index": 11,
+      "name": "抬头并右转",
+      "crossings": []
+    },
+    {
+      "index": 12,
+      "name": "步态采样 30 / 160",
+      "crossings": []
+    },
+    {
+      "index": 13,
+      "name": "步态采样 45 / 160",
+      "crossings": []
+    },
+    {
+      "index": 14,
+      "name": "步态采样 60 / 160",
+      "crossings": []
+    },
+    {
+      "index": 15,
+      "name": "步态采样 75 / 160",
+      "crossings": []
+    },
+    {
+      "index": 16,
+      "name": "步态采样 90 / 160",
+      "crossings": []
+    },
+    {
+      "index": 17,
+      "name": "步态采样 105 / 160",
+      "crossings": []
+    },
+    {
+      "index": 18,
+      "name": "步态采样 120 / 160",
+      "crossings": []
+    },
+    {
+      "index": 19,
+      "name": "步态采样 135 / 160",
+      "crossings": []
+    },
+    {
+      "index": 20,
+      "name": "步态采样 150 / 160",
+      "crossings": []
+    },
+    {
+      "index": 21,
+      "name": "步态采样 160 / 160",
+      "crossings": []
+    }
+  ],
+  "total_robot_crossings": 0,
+  "total_shell_crossings": 0
+}

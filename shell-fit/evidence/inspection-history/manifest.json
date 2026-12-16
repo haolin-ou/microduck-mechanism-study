@@ -1,0 +1,502 @@
+[
+  {
+    "path": "plush-shell/blend-inspection.json",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/plush-shell/blend-inspection.json",
+    "source_sha256": "65a318a730ffa9b3be6a944fc0c7fecc859f9bfa0c09edbaefeea7dab88079c2",
+    "published_sha256": "8c9c8b606eb071e9e48671d60827d43f9ccc275e4b2c7631adc8255b72d3a035",
+    "bytes": 38641,
+    "changes": [],
+    "json_values_preserved_except_path_strings": true
+  },
+  {
+    "path": "plush-shell/deployment.json",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/plush-shell/deployment.json",
+    "source_sha256": "503bc2ba34640872241f9696a7ba2a892c3ebdb66fba34468b814d7debdd1999",
+    "published_sha256": "087b2825b38e046f7d995fc788874d74c86a93d987540631e31ffbd10b6ad13c",
+    "bytes": 787,
+    "changes": [
+      "$.backup",
+      "$.preset"
+    ],
+    "json_values_preserved_except_path_strings": true
+  },
+  {
+    "path": "plush-shell/inspect_blend.py",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/plush-shell/inspect_blend.py",
+    "source_sha256": "39e04ae00230285f397584af5574c0a3d6d04dac56d6d554bf5dfeb1d1204d85",
+    "published_sha256": "3c92e5475ef700ccff1201c6fbd993d462ababdf214509881774334644b9b255",
+    "bytes": 922,
+    "changes": [],
+    "json_values_preserved_except_path_strings": false
+  },
+  {
+    "path": "plush-shell/prototype-frames.json",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/plush-shell/prototype-frames.json",
+    "source_sha256": "ff83998161472c07369ba9cef7351f397373d411d216cc8f31f752e60d8d0101",
+    "published_sha256": "80cef63ee68fcc28dcf32c8dfdaffec34bae34a1d9e3746c95ed4ffad1d426ef",
+    "bytes": 1973,
+    "changes": [],
+    "json_values_preserved_except_path_strings": true
+  },
+  {
+    "path": "plush-shell/prototype-meshes.json",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/plush-shell/prototype-meshes.json",
+    "source_sha256": "99f6a60c122923f55f278d00ffbb52b20c8d5f51b1349be5dab36a3d954477a7",
+    "published_sha256": "7dde4d824324856d83f0deb875f209cd782b4d41d3ceb89061f27cf3a092afff",
+    "bytes": 20895,
+    "changes": [],
+    "json_values_preserved_except_path_strings": true
+  },
+  {
+    "path": "plush-shell/verification.json",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/plush-shell/verification.json",
+    "source_sha256": "f41f3e1959c743d6c0604af8bb2463b3c03785bc80d6204c4e7e273becf61625",
+    "published_sha256": "ea7204683c0b3a118dbeb0fbef24f3dde28b3f1196a70c8aed5396970ee4e2a7",
+    "bytes": 243,
+    "changes": [],
+    "json_values_preserved_except_path_strings": true
+  },
+  {
+    "path": "plush-shell/verify_blend.py",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/plush-shell/verify_blend.py",
+    "source_sha256": "fc57b360e91bc3aca7c64793340ecac1eb2d22ad5f5545a00a07a672298307f3",
+    "published_sha256": "6a17916f399a2c5ea3c90f143c5308e1e1142c1199ebecdf812b0d88285dc6c2",
+    "bytes": 741,
+    "changes": [],
+    "json_values_preserved_except_path_strings": false
+  },
+  {
+    "path": "shell-fit/capture.log",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/capture.log",
+    "source_sha256": "5877aa87e9d95c9972c0fbf2e68a673d5df68056bcd78a8f944fe4741037bb1d",
+    "published_sha256": "e30e0bff3753c4d0ad5c43f99ae970750519d42835e3abbc920ddbfa55759621",
+    "bytes": 580,
+    "changes": [],
+    "json_values_preserved_except_path_strings": false
+  },
+  {
+    "path": "shell-fit/integrated-fast.log",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/integrated-fast.log",
+    "source_sha256": "a453d24faf5b342b877d92bfd39a601f364f4d93d725b34a3291a2be8ce90834",
+    "published_sha256": "71abe07312a5d3b5d449b641d88e1ce0e4eea7e5c8610d0c2e30b043623f893f",
+    "bytes": 929,
+    "changes": [],
+    "json_values_preserved_except_path_strings": false
+  },
+  {
+    "path": "shell-fit/integrated-motion/snapshots.json",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/integrated-motion/snapshots.json",
+    "source_sha256": "91b9fa73ba6a41abe75512892f5fba916148611f16ac54972e5b9640378eaa5d",
+    "published_sha256": "56e203db509922da320a0a0d60f4c03da2a7db5fc417c7c30e72993c58558c80",
+    "bytes": 577489,
+    "changes": [],
+    "json_values_preserved_except_path_strings": true
+  },
+  {
+    "path": "shell-fit/integration.log",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/integration.log",
+    "source_sha256": "d043bbbf45b31ab758a7f298f307ef7eba5d6bed05e65b3cd627f75f59e89826",
+    "published_sha256": "5708040dff964691ea4b3c1b836e805a0be069c5ba273c6215b531f196a0fab4",
+    "bytes": 1367,
+    "changes": [
+      "private project prefix"
+    ],
+    "json_values_preserved_except_path_strings": false
+  },
+  {
+    "path": "shell-fit/reference-motion/frames.json",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/reference-motion/frames.json",
+    "source_sha256": "b7ea64993fde4ec55a3ca8cd018fde36ca6d2b06aa262fe0376c01bb6c3e617b",
+    "published_sha256": "a30c22d2d04837978115adcdd47afc65c75f0a8f7d64ebdd7767407641ca736b",
+    "bytes": 42129,
+    "changes": [],
+    "json_values_preserved_except_path_strings": true
+  },
+  {
+    "path": "shell-fit/reference-motion/snapshots.json",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/reference-motion/snapshots.json",
+    "source_sha256": "65ee8f405a9a2a56658608a7ccbb06660041fe71b626c1bfe6399c46ede2ab52",
+    "published_sha256": "912c73c8836ef7a2affdf772ca08658173d0715346636235887745502bf07c44",
+    "bytes": 558379,
+    "changes": [],
+    "json_values_preserved_except_path_strings": true
+  },
+  {
+    "path": "shell-fit/torso-boolean.log",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/torso-boolean.log",
+    "source_sha256": "8bd0bf5eb001714eda2ea10938b49e9f22a90221c23807e69d4ccbaec7259dd0",
+    "published_sha256": "0d64fb9f6d483dd112a7a3bc968409ab3b70c9078db0108a88c6de243bb846c4",
+    "bytes": 603,
+    "changes": [],
+    "json_values_preserved_except_path_strings": false
+  },
+  {
+    "path": "shell-fit/torso-joint-boolean.log",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/torso-joint-boolean.log",
+    "source_sha256": "8e1524d5032e91bce22e157484f36cd46297ad4ece8cbeecf4057f4bfdb1df21",
+    "published_sha256": "c085d20bdcaaac8a95a49fb40bf61dd93594950c6a917ae8a3f7a0d54108b5d8",
+    "bytes": 698,
+    "changes": [],
+    "json_values_preserved_except_path_strings": false
+  },
+  {
+    "path": "shell-fit/verification/shell-check-20261014-193356-892cda/blender.log",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/verification/shell-check-20261014-193356-892cda/blender.log",
+    "source_sha256": "98175ec41e7e9b9326c426230d72c0e8674351525e7f4d5f9b7a75c0890f9c03",
+    "published_sha256": "df63412fdfedd995b421f1625f9aeeb18656d32844458a8cea19b88fea133b4f",
+    "bytes": 469,
+    "changes": [
+      "JSON-escaped private project prefix"
+    ],
+    "json_values_preserved_except_path_strings": false
+  },
+  {
+    "path": "shell-fit/verification/shell-check-20261014-193356-892cda/report.json",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/verification/shell-check-20261014-193356-892cda/report.json",
+    "source_sha256": "08bd1cc452be436b17072bf39f84ee5ae311c3a540c0ca40f26bbf9b07a23c7c",
+    "published_sha256": "5f27f052013ceb13f9dd8c052bd0a37da3e339fc55f814fe5790d0061c046748",
+    "bytes": 10029818,
+    "changes": [
+      "$.source_snapshot",
+      "$.report_path"
+    ],
+    "json_values_preserved_except_path_strings": true
+  },
+  {
+    "path": "shell-fit/integrated-motion/snapshots.json",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/verification/shell-check-20261014-193356-892cda/snapshots.json",
+    "source_sha256": "91b9fa73ba6a41abe75512892f5fba916148611f16ac54972e5b9640378eaa5d",
+    "published_sha256": "56e203db509922da320a0a0d60f4c03da2a7db5fc417c7c30e72993c58558c80",
+    "bytes": 577489,
+    "changes": [],
+    "json_values_preserved_except_path_strings": true,
+    "duplicate_prepared_path": "shell-fit/verification/shell-check-20261014-193356-892cda/snapshots.json"
+  },
+  {
+    "path": "shell-inspection/capture_inspection.py",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-inspection/capture_inspection.py",
+    "source_sha256": "bee06ef379f7e4e71bd999e5e56efa4f7a41756fd5a40d2bd3f454ab11be7295",
+    "published_sha256": "becddf8304213c79ad493c620918a9fa304f09771b7048b9af94dad2fd257ba2",
+    "bytes": 1612,
+    "changes": [],
+    "json_values_preserved_except_path_strings": false
+  },
+  {
+    "path": "shell-inspection/compare_shells.py",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-inspection/compare_shells.py",
+    "source_sha256": "7672ade5abe07ae426c9a9889c83479a9cb737b8a05c04f8e6397064e147a7fe",
+    "published_sha256": "c1dddaeebbc2dfda78dfbe1b6f0126da3113dcecbfd08423b3d38789a48f2ac4",
+    "bytes": 2243,
+    "changes": [],
+    "json_values_preserved_except_path_strings": false
+  },
+  {
+    "path": "shell-inspection/comparison-run.log",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-inspection/comparison-run.log",
+    "source_sha256": "fa96dd29e689e5a7c492d65382e975f542b0cb6a375c5af3bacb769489c10407",
+    "published_sha256": "3cbbd09e124648166859d4c8fac9fa06b0b9b467219585cb73b278772aaf3abf",
+    "bytes": 4495,
+    "changes": [],
+    "json_values_preserved_except_path_strings": false
+  },
+  {
+    "path": "shell-inspection/comparison.json",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-inspection/comparison.json",
+    "source_sha256": "54ca8d420add73f0a14d3a3a1a88d0fe294971d3a2656f15b9b451a9c7613b44",
+    "published_sha256": "471f4a626e2e24c4c4f809df1cc67575107ca0d3f40ff3f3925b67cfda2e3697",
+    "bytes": 907,
+    "changes": [],
+    "json_values_preserved_except_path_strings": true
+  },
+  {
+    "path": "shell-inspection/deployment.json",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-inspection/deployment.json",
+    "source_sha256": "874f6ca47bacc5bc0211dbefcaf27e5956c1b9a22f0be194ee8b4d4845b6f813",
+    "published_sha256": "3592ee3c501e3b087962d042aa0929d1df4839f61a4ccf7a31e261445666a9c5",
+    "bytes": 2138,
+    "changes": [
+      "$.backup"
+    ],
+    "json_values_preserved_except_path_strings": true
+  },
+  {
+    "path": "shell-inspection/installed-smoke.json",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-inspection/installed-smoke.json",
+    "source_sha256": "ecfead24c26f6df3f1abeddca6c183c419251925d703857f98d3602aa939c063",
+    "published_sha256": "c3124bf4f513d6c8db8b15788ca654f5a7153d6cbe6943e40d43babeecb99ec8",
+    "bytes": 186,
+    "changes": [
+      "$.report_path"
+    ],
+    "json_values_preserved_except_path_strings": true
+  },
+  {
+    "path": "shell-inspection/installed-smoke/shell-inspections/shell-check-20261014-182622-2081ee/blender.log",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-inspection/installed-smoke/shell-inspections/shell-check-20261014-182622-2081ee/blender.log",
+    "source_sha256": "04e4eb033b5852a98e55bcfd16d985d0bf9f94a52f3239ed215efedc4ab4926b",
+    "published_sha256": "9b7ae2c7beb1b358eb37917ad0f25dc3adf246d392ceaaa63c01b969a192cc98",
+    "bytes": 465,
+    "changes": [
+      "JSON-escaped private project prefix"
+    ],
+    "json_values_preserved_except_path_strings": false
+  },
+  {
+    "path": "shell-inspection/installed-smoke/shell-inspections/shell-check-20261014-182622-2081ee/report.json",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-inspection/installed-smoke/shell-inspections/shell-check-20261014-182622-2081ee/report.json",
+    "source_sha256": "0ca010ec8548b96e2b3afd07509b92c8cddbd4c79717fddcdc1f75b93dc388ca",
+    "published_sha256": "d4b099a5d7e875df0ca3d519729c4cfa9f03acfc6c497b0ba684513f6b7f9161",
+    "bytes": 548374,
+    "changes": [
+      "$.source_snapshot",
+      "$.report_path"
+    ],
+    "json_values_preserved_except_path_strings": true
+  },
+  {
+    "path": "shell-inspection/installed-smoke/shell-inspections/shell-check-20261014-182622-2081ee/snapshots.json",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-inspection/installed-smoke/shell-inspections/shell-check-20261014-182622-2081ee/snapshots.json",
+    "source_sha256": "e894c7494502700fd3996577de728efa64caacd24f49e4a766e72f8d639f7417",
+    "published_sha256": "bb563fd1b469b1fea1b0e2328a69df5414b126b6ecdb464aa1e883c0dc715e99",
+    "bytes": 25434,
+    "changes": [],
+    "json_values_preserved_except_path_strings": true
+  },
+  {
+    "path": "shell-inspection/reference-report.json",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-inspection/reference-report.json",
+    "source_sha256": "6ce93ff3aff02d4dcfdf9a51f8eb1017d4fd46a919ff3d4e54bbb4917b7d008d",
+    "published_sha256": "bab00c308e34b3dab76847e2b85f0d7cb78502554ea20fcf617c42f99019e089",
+    "bytes": 382032,
+    "changes": [
+      "$.source_snapshot",
+      "$.report_path"
+    ],
+    "json_values_preserved_except_path_strings": true
+  },
+  {
+    "path": "shell-inspection/shell-check-20261014-180623-492c97/blender.log",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-inspection/shell-check-20261014-180623-492c97/blender.log",
+    "source_sha256": "2d93bd8803a232840108891808280fa1fd1e2438697f3db3c3587572a25514bf",
+    "published_sha256": "b0e08450c5831359e8ba74148bc4c525b248179d139c669b1ec0a8a0479e82e9",
+    "bytes": 429,
+    "changes": [
+      "JSON-escaped private project prefix"
+    ],
+    "json_values_preserved_except_path_strings": false
+  },
+  {
+    "path": "shell-inspection/shell-check-20261014-180623-492c97/report.json",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-inspection/shell-check-20261014-180623-492c97/report.json",
+    "source_sha256": "9f19722834f003389058d6291976daf8864b233cc7beb3ff45c233feb1286c30",
+    "published_sha256": "bd311901d7bf3f2e3f7f2919b16449eedf836bb71b644070246eb2c1fa29e13d",
+    "bytes": 473591,
+    "changes": [
+      "$.source_snapshot",
+      "$.report_path"
+    ],
+    "json_values_preserved_except_path_strings": true
+  },
+  {
+    "path": "shell-inspection/shell-check-20261014-180623-492c97/snapshots.json",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-inspection/shell-check-20261014-180623-492c97/snapshots.json",
+    "source_sha256": "ae1a92bf9d5a00a905aaa575a15436cb2a6197461fbe4d62290f67333d0a1a55",
+    "published_sha256": "e6d96c841ff2c28ef3a104829c03cf42c927256a27bd01e651dc5b01c0df65ca",
+    "bytes": 26097,
+    "changes": [],
+    "json_values_preserved_except_path_strings": true
+  },
+  {
+    "path": "shell-inspection/shell-check-20261014-180653-466fad/blender.log",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-inspection/shell-check-20261014-180653-466fad/blender.log",
+    "source_sha256": "967323ddd261ad4ed99120cc423423262ca44476ff7ef9401cdd84aac4cee415",
+    "published_sha256": "72be9efc36b7f51ae52529c418ba486e55154943929c2c2b611b559b8c9a6227",
+    "bytes": 428,
+    "changes": [
+      "JSON-escaped private project prefix"
+    ],
+    "json_values_preserved_except_path_strings": false
+  },
+  {
+    "path": "shell-inspection/shell-check-20261014-180653-466fad/report.json",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-inspection/shell-check-20261014-180653-466fad/report.json",
+    "source_sha256": "b31fe39b9784c9794d66c33f881733c194864dfc0f24a487016a1b0d1b9537db",
+    "published_sha256": "29390dfd5304bf467c7c933e15975d54bce8cf492d84a74633a6471160ae08fa",
+    "bytes": 473590,
+    "changes": [
+      "$.source_snapshot",
+      "$.report_path"
+    ],
+    "json_values_preserved_except_path_strings": true
+  },
+  {
+    "path": "shell-inspection/shell-check-20261014-180623-492c97/snapshots.json",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-inspection/shell-check-20261014-180653-466fad/snapshots.json",
+    "source_sha256": "ae1a92bf9d5a00a905aaa575a15436cb2a6197461fbe4d62290f67333d0a1a55",
+    "published_sha256": "e6d96c841ff2c28ef3a104829c03cf42c927256a27bd01e651dc5b01c0df65ca",
+    "bytes": 26097,
+    "changes": [],
+    "json_values_preserved_except_path_strings": true,
+    "duplicate_prepared_path": "shell-inspection/shell-check-20261014-180653-466fad/snapshots.json"
+  },
+  {
+    "path": "shell-inspection/shell-check-20261014-180659-d71acf/blender.log",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-inspection/shell-check-20261014-180659-d71acf/blender.log",
+    "source_sha256": "47d14990ce29bbc04e2a9d68fd3a668e8e48e4e607bc35182c9b3b71c678c67b",
+    "published_sha256": "4c66f85c0914a83b016689858c611e4e1f0fb92f1042224d25217421c275778b",
+    "bytes": 446,
+    "changes": [
+      "JSON-escaped private project prefix"
+    ],
+    "json_values_preserved_except_path_strings": false
+  },
+  {
+    "path": "shell-inspection/shell-check-20261014-180659-d71acf/snapshots.json",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-inspection/shell-check-20261014-180659-d71acf/snapshots.json",
+    "source_sha256": "1ca8298fc531b0dca616a47ba80445be80267c70fc10a9fb26983d3dc6e1bba4",
+    "published_sha256": "94867b0725da79390888265317b6fa9595661f625f94bbec688d3e2d38874e47",
+    "bytes": 572965,
+    "changes": [],
+    "json_values_preserved_except_path_strings": true
+  },
+  {
+    "path": "shell-inspection/shell-check-20261014-181156-6c35ba/blender.log",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-inspection/shell-check-20261014-181156-6c35ba/blender.log",
+    "source_sha256": "9d380d99163d2bea1dd0c0710a0687fee0ba87a799d0426bc5a8514f7eaac6e8",
+    "published_sha256": "48d91a7505f998c31eb1118abf75517ac7a2fd564a4355ee1cc067dedece3a5c",
+    "bytes": 428,
+    "changes": [
+      "JSON-escaped private project prefix"
+    ],
+    "json_values_preserved_except_path_strings": false
+  },
+  {
+    "path": "shell-inspection/reference-report.json",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-inspection/shell-check-20261014-181156-6c35ba/report.json",
+    "source_sha256": "6ce93ff3aff02d4dcfdf9a51f8eb1017d4fd46a919ff3d4e54bbb4917b7d008d",
+    "published_sha256": "bab00c308e34b3dab76847e2b85f0d7cb78502554ea20fcf617c42f99019e089",
+    "bytes": 382032,
+    "changes": [
+      "$.source_snapshot",
+      "$.report_path"
+    ],
+    "json_values_preserved_except_path_strings": true,
+    "duplicate_prepared_path": "shell-inspection/shell-check-20261014-181156-6c35ba/report.json"
+  },
+  {
+    "path": "shell-inspection/installed-smoke/shell-inspections/shell-check-20261014-182622-2081ee/snapshots.json",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-inspection/shell-check-20261014-181156-6c35ba/snapshots.json",
+    "source_sha256": "e894c7494502700fd3996577de728efa64caacd24f49e4a766e72f8d639f7417",
+    "published_sha256": "bb563fd1b469b1fea1b0e2328a69df5414b126b6ecdb464aa1e883c0dc715e99",
+    "bytes": 25434,
+    "changes": [],
+    "json_values_preserved_except_path_strings": true,
+    "duplicate_prepared_path": "shell-inspection/shell-check-20261014-181156-6c35ba/snapshots.json"
+  },
+  {
+    "path": "shell-inspection/shell-check-20261014-181202-02140c/blender.log",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-inspection/shell-check-20261014-181202-02140c/blender.log",
+    "source_sha256": "f9249895013280177c5f4649a1f3c7414164bb84610d0387918165f29c3c211e",
+    "published_sha256": "b5c4a48190827bd523e460a45e49b88207c7e193454adc0a91782139d9c81c44",
+    "bytes": 446,
+    "changes": [
+      "JSON-escaped private project prefix"
+    ],
+    "json_values_preserved_except_path_strings": false
+  },
+  {
+    "path": "shell-fit/reference-motion/snapshots.json",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-inspection/shell-check-20261014-181202-02140c/snapshots.json",
+    "source_sha256": "65ee8f405a9a2a56658608a7ccbb06660041fe71b626c1bfe6399c46ede2ab52",
+    "published_sha256": "912c73c8836ef7a2affdf772ca08658173d0715346636235887745502bf07c44",
+    "bytes": 558379,
+    "changes": [],
+    "json_values_preserved_except_path_strings": true,
+    "duplicate_prepared_path": "shell-inspection/shell-check-20261014-181202-02140c/snapshots.json"
+  },
+  {
+    "path": "shell-inspection/smoke_installed.py",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-inspection/smoke_installed.py",
+    "source_sha256": "7a75fdc82aae50e3fec13790d940452987b85c2b961b2c61e016502c79baa42a",
+    "published_sha256": "fd78ba24da3fed0d04f832d825905f3d399aa105b062f8cf10914aff415d13b2",
+    "bytes": 1502,
+    "changes": [],
+    "json_values_preserved_except_path_strings": false
+  },
+  {
+    "path": "shell-inspection/tests-blender-installed.log",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-inspection/tests-blender-installed.log",
+    "source_sha256": "c9f465748e8de82cc509e1bcb5648c064fe23af2476c7d974648c19ccd54a955",
+    "published_sha256": "bd13cdec8cbea452658b0e83e6ecf77f76c097f97bfb52a3978212497688b379",
+    "bytes": 198,
+    "changes": [],
+    "json_values_preserved_except_path_strings": false
+  },
+  {
+    "path": "shell-inspection/tests-full.log",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-inspection/tests-full.log",
+    "source_sha256": "48f05eb1d966a2be304db2832b32a44092bb40707831912f5f85715ddde8690a",
+    "published_sha256": "65a5abe4eb79fb68efc17dcc6ce83922e241f2fdccc45c494cff1378bcdf90e7",
+    "bytes": 750,
+    "changes": [],
+    "json_values_preserved_except_path_strings": false
+  },
+  {
+    "path": "shell-inspection/tests-installed-geometry.log",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-inspection/tests-installed-geometry.log",
+    "source_sha256": "ac9368b1c37e6f17417cbf7d837351e2a78f6caa0a4f8cf3bafa1515660e46d7",
+    "published_sha256": "52c14f31dada6f946fb0eda35bf1772265e206d69040d81d74685762a5b90559",
+    "bytes": 2391,
+    "changes": [],
+    "json_values_preserved_except_path_strings": false
+  },
+  {
+    "path": "shell-inspection/tests-installed.log",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-inspection/tests-installed.log",
+    "source_sha256": "0f84bed996befc37e75edd17337374102cf3c45cc61d0dee5be0576d71366f48",
+    "published_sha256": "7fd82ca47cccffbd2b53dd96cf7521d5010f0fb6a6c308207aefd6027de370a6",
+    "bytes": 2446,
+    "changes": [],
+    "json_values_preserved_except_path_strings": false
+  },
+  {
+    "path": "assembly/launch_inspection.py",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/launch_inspection.py",
+    "source_sha256": "fb87edab2491f52256115e7067e539598d0bb973a18d5dff171aaa265981ba9f",
+    "published_sha256": "fb87edab2491f52256115e7067e539598d0bb973a18d5dff171aaa265981ba9f",
+    "bytes": 974,
+    "changes": []
+  },
+  {
+    "path": "assembly/launch_shell.py",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/launch_shell.py",
+    "source_sha256": "5cde4890fc1bd45a49cbebe5f4481018056b0992ef1128f0809289f77b74c09c",
+    "published_sha256": "5cde4890fc1bd45a49cbebe5f4481018056b0992ef1128f0809289f77b74c09c",
+    "bytes": 686,
+    "changes": []
+  },
+  {
+    "path": "assembly/launch_wrapped.py",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/launch_wrapped.py",
+    "source_sha256": "5890265a5dc55264ec0240e392d0f6b66eeb179f71c7a1aa529c1984f13c29d8",
+    "published_sha256": "5890265a5dc55264ec0240e392d0f6b66eeb179f71c7a1aa529c1984f13c29d8",
+    "bytes": 1265,
+    "changes": []
+  },
+  {
+    "path": "assembly/blend-verification.json",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/blend-verification.json",
+    "source_sha256": "0b3df464f38b4a40881376cd83502ec2cbf0694b75ed8e89367684b98f969432",
+    "published_sha256": "25ecedded6f4b34cc4cbc162df1761adc267127a0c6e56fa2fe6ffc828b71086",
+    "bytes": 101,
+    "changes": []
+  },
+  {
+    "path": "assembly/verification.json",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/verification.json",
+    "source_sha256": "e94007a6e05f659ef9f847a7d066ec601b4b7ec8c78020af38f3191ca97272ef",
+    "published_sha256": "c3133ae03a1b721ef239948566c2308bf3edce4b3d1e7255c48b8212e8dbdd06",
+    "bytes": 445,
+    "changes": []
+  }
+]

@@ -1,0 +1,135 @@
+{
+  "status": "validated geometry, with disclosed gait/ground limitation",
+  "reference": "reference-motion pose 0, original 375.9 mm shell baseline, unchanged robot",
+  "formula": "v_new_world_mm = scale * v_reference_world_mm + translation_mm, followed by listed Boolean geometry edits",
+  "transforms": {
+    "ankle_left": {
+      "scale": 1.4,
+      "translation_mm": [
+        1.36,
+        -14.8,
+        -4.19999
+      ]
+    },
+    "ankle_right": {
+      "scale": 1.4,
+      "translation_mm": [
+        1.36,
+        14.8,
+        -4.19999
+      ]
+    }
+  },
+  "final_arrays_file": "feet_fitted_meshes.npz",
+  "final_arrays_units": "metres, world coordinates in reference pose",
+  "final_mesh_manifest": "feet_fitted.json",
+  "stl_units": "millimetres, world coordinates in reference pose",
+  "mount_motion": "v_pose = (v_ref - p_ref) @ R_ref @ R_pose.T + p_pose for row vectors; mount matrices in reference-motion/frames.json",
+  "geometry_edits": [
+    "Uniform 1.4 scaling of each complete three-material foot group with independent mirrored translations.",
+    "Closed exact Boolean cavity subtracts conservative 22-pose swept convex envelope of ankle, lower leg and upper-leg vertices below 75 mm in ankle reference space; 518 support planes each offset outward 1 mm.",
+    "Closed medial Boolean trim keeps each shoe at least 1 mm on its own side of the moving mid-plane between ankle mounts for every sampled pose.",
+    "Rounded conservative 2.5 mm envelope of mechanical sole+foot is united into black sole below z=12.5 mm and peach upper above z=11 mm before cavity subtraction, correcting small heel/inner-edge thin walls without altering the main silhouette.",
+    "Original source meshes and robot geometry remain untouched; all six final materials are closed manifold solids."
+  ],
+  "validation": {
+    "pose_count": 22,
+    "robot_crossing_pairs": 0,
+    "foot_mutual_crossing_pairs": 0,
+    "standing_floor_mm": {
+      "ankle_left": 6.450915888273068e-06,
+      "ankle_right": 6.124953003117106e-06
+    },
+    "all_pose_min_floor_mm": -10.772143920949024
+  },
+  "outer_enclosure": {
+    "ankle_left": {
+      "total_vertices": 17835,
+      "exposed_count": 0,
+      "exposed": [],
+      "crossings": []
+    },
+    "ankle_right": {
+      "total_vertices": 17907,
+      "exposed_count": 0,
+      "exposed": [],
+      "crossings": []
+    }
+  },
+  "clearance": {
+    "ankle_left": {
+      "sample_count": 53545,
+      "sample_definition": "all mechanical foot/sole vertices and every face centroid",
+      "outer_min_sampled_distance_mm": 2.4999988079071045,
+      "outer_closest_robot_point_mm": [
+        -18.599729984998703,
+        23.21084775030613,
+        11.396639980375767
+      ],
+      "outer_samples_within_1mm": 0,
+      "fitted_min_sampled_distance_mm": 0.999997615814209,
+      "method": "nearest BVH triangles; sampled distances are upper bounds on true minimum"
+    },
+    "ankle_right": {
+      "sample_count": 53761,
+      "sample_definition": "all mechanical foot/sole vertices and every face centroid",
+      "outer_min_sampled_distance_mm": 2.4999992847442627,
+      "outer_closest_robot_point_mm": [
+        -18.97539757192135,
+        -23.670807480812073,
+        11.188063770532608
+      ],
+      "outer_samples_within_1mm": 0,
+      "fitted_min_sampled_distance_mm": 0.9999967813491821,
+      "method": "nearest BVH triangles; sampled distances are upper bounds on true minimum"
+    }
+  },
+  "apertures": {
+    "ankle_left": {
+      "aperture_triangle_pairs": 210,
+      "contact_count": 210,
+      "opening_bounds_mm": [
+        [
+          -36.328547119177294,
+          26.0508006993277,
+          43.87227413650959
+        ],
+        [
+          11.20404152928012,
+          68.72892868587604,
+          60.46040179699739
+        ]
+      ]
+    },
+    "ankle_right": {
+      "aperture_triangle_pairs": 188,
+      "contact_count": 188,
+      "opening_bounds_mm": [
+        [
+          -33.388846856593275,
+          -68.10613986844635,
+          47.35492282930637
+        ],
+        [
+          8.783927724851523,
+          -25.735548906772173,
+          60.44554978645948
+        ]
+      ]
+    }
+  },
+  "limitations": [
+    "22 exported poses are samples, not a continuous motion proof.",
+    "Mechanical feet already penetrate ground by up to 2.251 mm in source gait. Enlarged true shoe tips reach -10.772 mm in pose 13 while standing soles remain >=0 mm. No source robot motion or shoe floor was hidden or removed to conceal this.",
+    "Clearance figures are all-vertex and all-face-centroid nearest-surface samples, upper bounds on the exact minimum; the 1 mm keepout is a conservative geometric construction.",
+    "Torso and head shell contact must be checked by the integrator against this final geometry."
+  ],
+  "file_sha256": {
+    "feet_fitted_33.stl": "8a03741021e578be1b14017c11d16e552c85072604a00b21f386b82c29eada85",
+    "feet_fitted_35.stl": "4de313863805d0b3bb2114149aa5a8ef48f947acd03ea1bd11d4325495d1ce7f",
+    "feet_fitted_37.stl": "2fb2ecb9f575e35558260e43c714658ec753957ba0cedbe94b6b71c915298ad1",
+    "feet_fitted_114.stl": "9077126ca32455812f1b280bc15abfd300cf1a365d6f13eb4cb01beeaca5e900",
+    "feet_fitted_116.stl": "1c23bdaa94dc96c06ff0a388f7e74893c9f034df6c0e53026f2727eb4983c999",
+    "feet_fitted_118.stl": "ff794dbab054187079a958e6bfb1356f12ce2c0a6043285dd674e4ad6e6fcaa2"
+  }
+}

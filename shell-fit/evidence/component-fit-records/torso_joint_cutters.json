@@ -1,0 +1,50 @@
+{
+  "arrays_file": "torso_joint_cutters.npz",
+  "cutters": [
+    {
+      "name": "torso",
+      "vertices": "torso_v",
+      "faces": "torso_f",
+      "clearance_mm": 2
+    },
+    {
+      "name": "left_leg",
+      "vertices": "left_leg_v",
+      "faces": "left_leg_f",
+      "clearance_mm": 2
+    },
+    {
+      "name": "right_leg",
+      "vertices": "right_leg_v",
+      "faces": "right_leg_f",
+      "clearance_mm": 2
+    },
+    {
+      "name": "neck",
+      "vertices": "neck_v",
+      "faces": "neck_f",
+      "clearance_mm": 2
+    },
+    {
+      "name": "head_shell_clearance",
+      "vertices": "head_shell_clearance_v",
+      "faces": "head_shell_clearance_f",
+      "clearance_mm": 2,
+      "method": "outer shell convex sweep across22poses, conservative 2mm offset"
+    },
+    {
+      "name": "left_shoe_clearance",
+      "vertices": "left_shoe_clearance_v",
+      "faces": "left_shoe_clearance_f",
+      "clearance_mm": 2,
+      "method": "outer shell convex sweep across22poses, conservative 2mm offset"
+    },
+    {
+      "name": "right_shoe_clearance",
+      "vertices": "right_shoe_clearance_v",
+      "faces": "right_shoe_clearance_f",
+      "clearance_mm": 2,
+      "method": "outer shell convex sweep across22poses, conservative 2mm offset"
+    }
+  ]
+}

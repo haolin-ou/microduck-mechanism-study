@@ -1,0 +1,62 @@
+{
+  "arrays_file": "head_cutters.npz",
+  "cutters": [
+    {
+      "name": "head_cavity",
+      "vertices": "head_cavity_v",
+      "faces": "head_cavity_f",
+      "bounds_mm": [
+        [
+          -49.50261630833521,
+          -47.881482573520586,
+          213.333342123316
+        ],
+        [
+          77.18741764999524,
+          47.88155464734311,
+          276.61580768095286
+        ]
+      ],
+      "clearance_mm": 2.0,
+      "method": "conservative 648-direction swept support polytope, each support plane offset outward 2mm"
+    },
+    {
+      "name": "neck_sweep",
+      "vertices": "neck_sweep_v",
+      "faces": "neck_sweep_f",
+      "bounds_mm": [
+        [
+          -11.840940833552583,
+          -34.516199417181554,
+          137.4426022355847
+        ],
+        [
+          60.04250917805305,
+          40.31837482569719,
+          224.876631605333
+        ]
+      ],
+      "clearance_mm": 2.0,
+      "method": "conservative 648-direction swept support polytope, each support plane offset outward 2mm"
+    },
+    {
+      "name": "trunk_sweep",
+      "vertices": "trunk_sweep_v",
+      "faces": "trunk_sweep_f",
+      "bounds_mm": [
+        [
+          -93.6264891514634,
+          -60.432898052103035,
+          52.35559875195804
+        ],
+        [
+          54.753934350968514,
+          65.31696107044453,
+          185.71240184577374
+        ]
+      ],
+      "clearance_mm": 2.0,
+      "method": "conservative 648-direction swept support polytope, each support plane offset outward 2mm"
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+[
+  {
+    "path": "editor-shell.png",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/plush-shell/editor-shell.png",
+    "source_sha256": "32efd1a2b18480d1a6a5fdc1e97f11270d8d26cdd60b851c22dd5e81614145b4",
+    "published_sha256": "32efd1a2b18480d1a6a5fdc1e97f11270d8d26cdd60b851c22dd5e81614145b4",
+    "bytes": 296672,
+    "dimensions": [
+      1440,
+      1000
+    ]
+  },
+  {
+    "path": "shell-face.png",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/plush-shell/shell-face.png",
+    "source_sha256": "cf015e8e0c3ef1a817a6bc6dac7c4b983570bf7dd3cd74d3391f79d13b33140c",
+    "published_sha256": "cf015e8e0c3ef1a817a6bc6dac7c4b983570bf7dd3cd74d3391f79d13b33140c",
+    "bytes": 296569,
+    "dimensions": [
+      1000,
+      800
+    ]
+  },
+  {
+    "path": "shell-front.png",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/plush-shell/shell-front.png",
+    "source_sha256": "fd513b7f72f058d4cbb233520ca8820f9df2259ce4781005c568c15bc0604217",
+    "published_sha256": "fd513b7f72f058d4cbb233520ca8820f9df2259ce4781005c568c15bc0604217",
+    "bytes": 211731,
+    "dimensions": [
+      900,
+      600
+    ]
+  },
+  {
+    "path": "shell-side.png",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/plush-shell/shell-side.png",
+    "source_sha256": "46d787df4a437da842305227fcbc493caae28a59f03840196f360f66c7fea938",
+    "published_sha256": "46d787df4a437da842305227fcbc493caae28a59f03840196f360f66c7fea938",
+    "bytes": 273449,
+    "dimensions": [
+      1000,
+      800
+    ]
+  },
+  {
+    "path": "head_sections.png",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/head_sections.png",
+    "source_sha256": "c66f19b3fe67714686e5b76d04095d7e1e0b0c851e735a5afc3cafaa39d426d1",
+    "published_sha256": "c66f19b3fe67714686e5b76d04095d7e1e0b0c851e735a5afc3cafaa39d426d1",
+    "bytes": 63815,
+    "dimensions": [
+      1600,
+      1000
+    ]
+  },
+  {
+    "path": "wrapped-no-fur-back.png",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/wrapped-no-fur-back.png",
+    "source_sha256": "e8622b9b57973aa93dff82c4913da9b5b88049b5ed9ac46a81083801728b3fde",
+    "published_sha256": "e8622b9b57973aa93dff82c4913da9b5b88049b5ed9ac46a81083801728b3fde",
+    "bytes": 176258,
+    "dimensions": [
+      900,
+      600
+    ]
+  },
+  {
+    "path": "wrapped-no-fur.png",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/wrapped-no-fur.png",
+    "source_sha256": "80d57e3f4a2b8a001c8fdc85b2724feff86fab0bfd0381f5614a6e99a1f5ec4d",
+    "published_sha256": "80d57e3f4a2b8a001c8fdc85b2724feff86fab0bfd0381f5614a6e99a1f5ec4d",
+    "bytes": 195057,
+    "dimensions": [
+      900,
+      600
+    ]
+  },
+  {
+    "path": "wrapped-solid.png",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/wrapped-solid.png",
+    "source_sha256": "57cd58abaff796f1926c3fa04b5915e46b78855722cc18cc3563a9c82629ec21",
+    "published_sha256": "57cd58abaff796f1926c3fa04b5915e46b78855722cc18cc3563a9c82629ec21",
+    "bytes": 228955,
+    "dimensions": [
+      900,
+      600
+    ]
+  },
+  {
+    "path": "wrapped-transparent.png",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/wrapped-transparent.png",
+    "source_sha256": "be4b3eecd78acc253f29acf65e99483a6697344bb5c65469bff7e1f1ef6767d2",
+    "published_sha256": "be4b3eecd78acc253f29acf65e99483a6697344bb5c65469bff7e1f1ef6767d2",
+    "bytes": 206668,
+    "dimensions": [
+      900,
+      600
+    ]
+  },
+  {
+    "path": "inspection-window.png",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-inspection/inspection-window.png",
+    "source_sha256": "398c230650433b134208c1f8f1f0381628c97bacef50b31007f9452ea60ab59f",
+    "published_sha256": "398c230650433b134208c1f8f1f0381628c97bacef50b31007f9452ea60ab59f",
+    "bytes": 254427,
+    "dimensions": [
+      1400,
+      900
+    ]
+  },
+  {
+    "path": "interference-all.png",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-inspection/interference-all.png",
+    "source_sha256": "86e3b027df945cbafdf337655d34f43570a5643d80e47d283753d99cffd65d66",
+    "published_sha256": "86e3b027df945cbafdf337655d34f43570a5643d80e47d283753d99cffd65d66",
+    "bytes": 183414,
+    "dimensions": [
+      900,
+      600
+    ]
+  },
+  {
+    "path": "interference-head.png",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-inspection/interference-head.png",
+    "source_sha256": "7862694265d071e024e0fe06a5f79fd522500a7dd0b8b72ff26565d2685f90cb",
+    "published_sha256": "7862694265d071e024e0fe06a5f79fd522500a7dd0b8b72ff26565d2685f90cb",
+    "bytes": 190232,
+    "dimensions": [
+      900,
+      600
+    ]
+  },
+  {
+    "path": "interference-legs.png",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-inspection/interference-legs.png",
+    "source_sha256": "1c98ecf2a62224966aaed38bd5ee920aeaba6182b69ab8a81f72691702e5de51",
+    "published_sha256": "1c98ecf2a62224966aaed38bd5ee920aeaba6182b69ab8a81f72691702e5de51",
+    "bytes": 193453,
+    "dimensions": [
+      900,
+      600
+    ]
+  },
+  {
+    "path": "interference-torso.png",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-inspection/interference-torso.png",
+    "source_sha256": "b97dd382c44c9c33cd89e22c44b86637bcca8ac8d50937f6d8af1c5e1321c2c3",
+    "published_sha256": "b97dd382c44c9c33cd89e22c44b86637bcca8ac8d50937f6d8af1c5e1321c2c3",
+    "bytes": 205484,
+    "dimensions": [
+      900,
+      600
+    ]
+  },
+  {
+    "path": "robot-only.png",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-inspection/robot-only.png",
+    "source_sha256": "e2668e3f777bfcd19159cb8f6ba62d75c4a8e22263d9a27b1ce7d0aed4f62e81",
+    "published_sha256": "e2668e3f777bfcd19159cb8f6ba62d75c4a8e22263d9a27b1ce7d0aed4f62e81",
+    "bytes": 151915,
+    "dimensions": [
+      900,
+      600
+    ]
+  },
+  {
+    "path": "transparent-shell.png",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-inspection/transparent-shell.png",
+    "source_sha256": "b7d82a477dd669925499cc43d4118d75e99b88e356ed49eedd71980acb904093",
+    "published_sha256": "b7d82a477dd669925499cc43d4118d75e99b88e356ed49eedd71980acb904093",
+    "bytes": 185368,
+    "dimensions": [
+      900,
+      600
+    ]
+  },
+  {
+    "path": "head-turn-preview.png",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/head-turn-preview.png",
+    "source_sha256": "6b8f1e26cf202c347237a835ed6f602ad3dfbc57c2254f3e46bb2bc595a83ca0",
+    "published_sha256": "6b8f1e26cf202c347237a835ed6f602ad3dfbc57c2254f3e46bb2bc595a83ca0",
+    "bytes": 305271,
+    "dimensions": [
+      1000,
+      800
+    ]
+  },
+  {
+    "path": "holding-preview.png",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/holding-preview.png",
+    "source_sha256": "ddfddade2aae775861eac41d6cda1d7d80c8bfb54df63cce5f081cd06dc86cd3",
+    "published_sha256": "ddfddade2aae775861eac41d6cda1d7d80c8bfb54df63cce5f081cd06dc86cd3",
+    "bytes": 308866,
+    "dimensions": [
+      1000,
+      800
+    ]
+  }
+]

@@ -1,0 +1,140 @@
+[
+  {
+    "entry": "Portfolio/robot-simulation/artifacts/shell-fit/feet_fitted.blend",
+    "file": "artifacts__shell-fit__feet_fitted.blend",
+    "sha256": "e1216beb48ab8d67e24aeae288dd4eab859a5b34183b195760b3575eb21528ea",
+    "published_sha256": "9ccedc4e6fd764ada1be1e3454fc83a0c79d4a8fee3691f65cbcd2b3a2a66b72",
+    "bytes": 1146764,
+    "preserved_counts": {
+      "objects": 17,
+      "meshes": 15,
+      "vertices": 26723,
+      "scenes": 1,
+      "actions": 0
+    },
+    "removed_reference_images": [],
+    "reopened": true,
+    "changes": [
+      "Made render paths relative",
+      "Disabled text-module autoexecution",
+      "Native Blender compression"
+    ],
+    "full_assembly_or_physics_verified": false,
+    "published_file": "feet_fitted.blend"
+  },
+  {
+    "entry": "Portfolio/robot-simulation/artifacts/shell-fit/head_final_geometry.blend",
+    "file": "artifacts__shell-fit__head_final_geometry.blend",
+    "sha256": "e537b5fe9a2ee540500c78b8ec2a8fdf977be308698444a929167b9c180c4f04",
+    "published_sha256": "09dbeadf116c0aa206e285759ae3d6b35bb941e3a7b3a818f78da0d2b5f56e5d",
+    "bytes": 4028413,
+    "preserved_counts": {
+      "objects": 13,
+      "meshes": 13,
+      "vertices": 95040,
+      "scenes": 1,
+      "actions": 0
+    },
+    "removed_reference_images": [],
+    "reopened": true,
+    "changes": [
+      "Made render paths relative",
+      "Disabled text-module autoexecution",
+      "Native Blender compression"
+    ],
+    "full_assembly_or_physics_verified": false,
+    "published_file": "head_final_geometry.blend"
+  },
+  {
+    "entry": "Portfolio/robot-simulation/artifacts/shell-fit/leg_sleeves.blend",
+    "file": "artifacts__shell-fit__leg_sleeves.blend",
+    "sha256": "408a546536ebbbcf6047d8739dacff6a3f322fd70fcf9c74494be59715a17ee2",
+    "published_sha256": "9925ee9bc1617ef3928b1b74efaf261b1ac1915264fa5946c3c0073a74d642f0",
+    "bytes": 236590,
+    "preserved_counts": {
+      "objects": 5,
+      "meshes": 3,
+      "vertices": 3700,
+      "scenes": 1,
+      "actions": 0
+    },
+    "removed_reference_images": [],
+    "reopened": true,
+    "changes": [
+      "Made render paths relative",
+      "Disabled text-module autoexecution",
+      "Native Blender compression"
+    ],
+    "full_assembly_or_physics_verified": false,
+    "published_file": "leg_sleeves.blend"
+  },
+  {
+    "entry": "Portfolio/robot-simulation/artifacts/shell-fit/neck_sleeve_compact_geometry.blend",
+    "file": "artifacts__shell-fit__neck_sleeve_compact_geometry.blend",
+    "sha256": "de87afdc4250fe8a01bb30503ec80f1281b95709c07565dedaf83c73bcd53533",
+    "published_sha256": "ec7e19be3ce8e62b1a436f203cafec655b125783730cebe02b7d2dd8bb3835b8",
+    "bytes": 104479,
+    "preserved_counts": {
+      "objects": 1,
+      "meshes": 1,
+      "vertices": 512,
+      "scenes": 1,
+      "actions": 0
+    },
+    "removed_reference_images": [],
+    "reopened": true,
+    "changes": [
+      "Made render paths relative",
+      "Disabled text-module autoexecution",
+      "Native Blender compression"
+    ],
+    "full_assembly_or_physics_verified": false,
+    "published_file": "neck_sleeve_compact_geometry.blend"
+  },
+  {
+    "entry": "Portfolio/robot-simulation/artifacts/shell-fit/neck_sleeve_geometry.blend",
+    "file": "artifacts__shell-fit__neck_sleeve_geometry.blend",
+    "sha256": "5d46782074fb1b236f492e40a9c0f36e5ada4175490cfab79aa8f67b9e77eb71",
+    "published_sha256": "9707566df51c166e524b219a1114b833da7634e4970c35581e8336307d8d4660",
+    "bytes": 104343,
+    "preserved_counts": {
+      "objects": 1,
+      "meshes": 1,
+      "vertices": 512,
+      "scenes": 1,
+      "actions": 0
+    },
+    "removed_reference_images": [],
+    "reopened": true,
+    "changes": [
+      "Made render paths relative",
+      "Disabled text-module autoexecution",
+      "Native Blender compression"
+    ],
+    "full_assembly_or_physics_verified": false,
+    "published_file": "neck_sleeve_geometry.blend"
+  },
+  {
+    "entry": "Portfolio/robot-simulation/artifacts/shell-fit/torso_final_geometry.blend",
+    "file": "artifacts__shell-fit__torso_final_geometry.blend",
+    "sha256": "ee84404f1ba6737379a7eb592571342af9639944ee1a68bdb3d22fda34dcfba7",
+    "published_sha256": "c942dd408c36893de615179290106ada871f13c145c3bd3f209593a718672230",
+    "bytes": 1195318,
+    "preserved_counts": {
+      "objects": 7,
+      "meshes": 7,
+      "vertices": 27589,
+      "scenes": 1,
+      "actions": 0
+    },
+    "removed_reference_images": [],
+    "reopened": true,
+    "changes": [
+      "Made render paths relative",
+      "Disabled text-module autoexecution",
+      "Native Blender compression"
+    ],
+    "full_assembly_or_physics_verified": false,
+    "published_file": "torso_final_geometry.blend"
+  }
+]

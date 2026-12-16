@@ -1,0 +1,197 @@
+{
+  "scale": 1.4,
+  "transforms": {
+    "ankle_left": {
+      "scale": 1.4,
+      "translation_mm": [
+        1.36,
+        -14.8,
+        -4.19999
+      ]
+    },
+    "ankle_right": {
+      "scale": 1.4,
+      "translation_mm": [
+        1.36,
+        14.8,
+        -4.19999
+      ]
+    }
+  },
+  "meshes": [
+    {
+      "id": "33",
+      "name": "左脚套 · 脚底 · 软黑胶",
+      "kind": "shell",
+      "parent": "ankle_left",
+      "region": "legs",
+      "layer": "surface",
+      "vertices": "mesh33_v",
+      "faces": "mesh33_f",
+      "stl": "feet_fitted_33.stl",
+      "stl_units": "mm",
+      "vertices_count": 3124,
+      "triangles_count": 6244,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_mm3": 35547.59656843863,
+      "reference_bounds_mm": [
+        [
+          -35.31998825073242,
+          1.0,
+          6.4509158619330265e-06
+        ],
+        [
+          59.31999588012695,
+          87.46997833251953,
+          12.644099235534668
+        ]
+      ]
+    },
+    {
+      "id": "35",
+      "name": "左脚套 · 脚套 · 蜜桃绒",
+      "kind": "shell",
+      "parent": "ankle_left",
+      "region": "legs",
+      "layer": "surface",
+      "vertices": "mesh35_v",
+      "faces": "mesh35_f",
+      "stl": "feet_fitted_35.stl",
+      "stl_units": "mm",
+      "vertices_count": 5745,
+      "triangles_count": 11490,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_mm3": 284975.0260854819,
+      "reference_bounds_mm": [
+        [
+          -44.41997528076172,
+          1.0,
+          2.24001145362854
+        ],
+        [
+          86.62001037597656,
+          95.02999114990234,
+          60.46044158935547
+        ]
+      ]
+    },
+    {
+      "id": "37",
+      "name": "左脚套 · 脚绒 · 柔蜜桃",
+      "kind": "shell",
+      "parent": "ankle_left",
+      "region": "legs",
+      "layer": "surface",
+      "vertices": "mesh37_v",
+      "faces": "mesh37_f",
+      "stl": "feet_fitted_37.stl",
+      "stl_units": "mm",
+      "vertices_count": 2202,
+      "triangles_count": 3432,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_mm3": 6.895262571804478,
+      "reference_bounds_mm": [
+        [
+          -45.793460845947266,
+          1.0,
+          2.0902647972106934
+        ],
+        [
+          85.87663269042969,
+          96.05750274658203,
+          59.89803695678711
+        ]
+      ]
+    },
+    {
+      "id": "114",
+      "name": "右脚套 · 脚底 · 软黑胶",
+      "kind": "shell",
+      "parent": "ankle_right",
+      "region": "legs",
+      "layer": "surface",
+      "vertices": "mesh114_v",
+      "faces": "mesh114_f",
+      "stl": "feet_fitted_114.stl",
+      "stl_units": "mm",
+      "vertices_count": 3129,
+      "triangles_count": 6254,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_mm3": 35525.69753647303,
+      "reference_bounds_mm": [
+        [
+          -35.31998825073242,
+          -87.46998596191406,
+          6.124952960817609e-06
+        ],
+        [
+          59.31999588012695,
+          -1.0,
+          12.603696823120117
+        ]
+      ]
+    },
+    {
+      "id": "116",
+      "name": "右脚套 · 脚套 · 蜜桃绒",
+      "kind": "shell",
+      "parent": "ankle_right",
+      "region": "legs",
+      "layer": "surface",
+      "vertices": "mesh116_v",
+      "faces": "mesh116_f",
+      "stl": "feet_fitted_116.stl",
+      "stl_units": "mm",
+      "vertices_count": 5758,
+      "triangles_count": 11516,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_mm3": 288442.77313216624,
+      "reference_bounds_mm": [
+        [
+          -44.41997528076172,
+          -95.03001403808594,
+          2.2400107383728027
+        ],
+        [
+          86.62001037597656,
+          -1.0,
+          60.48001480102539
+        ]
+      ]
+    },
+    {
+      "id": "118",
+      "name": "右脚套 · 脚绒 · 柔蜜桃",
+      "kind": "shell",
+      "parent": "ankle_right",
+      "region": "legs",
+      "layer": "surface",
+      "vertices": "mesh118_v",
+      "faces": "mesh118_f",
+      "stl": "feet_fitted_118.stl",
+      "stl_units": "mm",
+      "vertices_count": 2347,
+      "triangles_count": 3658,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_mm3": 7.765495095392203,
+      "reference_bounds_mm": [
+        [
+          -42.494930267333984,
+          -95.69522857666016,
+          2.1203179359436035
+        ],
+        [
+          87.345947265625,
+          -1.0,
+          60.749942779541016
+        ]
+      ]
+    }
+  ]
+}

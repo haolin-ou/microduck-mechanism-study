@@ -1,0 +1,43 @@
+{
+  "reference_size_mm": {
+    "robot": [
+      122.69002317917307,
+      142.0568774936413,
+      271.61579383140935
+    ],
+    "shell": [
+      253.620262163408,
+      248.89857344427608,
+      375.9253806131229
+    ]
+  },
+  "proportional_scale_percent": 72.2525819853962,
+  "reference_summary": {
+    "status": "crossing",
+    "poses_checked": 1,
+    "worst_pose": "当前姿态",
+    "worst_pose_index": 0,
+    "crossing_pairs": 45,
+    "near_pairs": 8
+  },
+  "proportional_summary": {
+    "status": "crossing",
+    "poses_checked": 22,
+    "worst_pose": "抬头并右转",
+    "worst_pose_index": 11,
+    "crossing_pairs": 1994,
+    "near_pairs": 322
+  },
+  "proportional_dimensions": {
+    "robot_size_mm": [
+      122.69002317917307,
+      142.0568774936413,
+      271.61579383140935
+    ],
+    "shell_size_mm": [
+      183.24719005348723,
+      179.83564871382,
+      271.61579346157885
+    ]
+  }
+}

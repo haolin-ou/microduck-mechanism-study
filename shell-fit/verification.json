@@ -1,0 +1,11 @@
+{
+  "verified_at_utc": "2026-12-03T06:22:59.875042+00:00",
+  "blender": "4.5.4 LTS",
+  "geometry_regression_tests_passed": 21,
+  "geometry_regression_tests_skipped": 0,
+  "historical_report_pose_count": 22,
+  "historical_foot_report_summary_consistent": true,
+  "historical_min_floor_mm": -10.772143920949024,
+  "original_robot_scene_replayed": false,
+  "shell_mass_added_in_simulation": false
+}

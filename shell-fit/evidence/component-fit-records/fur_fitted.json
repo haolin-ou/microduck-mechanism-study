@@ -1,0 +1,52 @@
+{
+  "arrays_file": "fur_fitted.npz",
+  "units": "metres",
+  "meshes": [
+    {
+      "id": "d639e71b64cb84f47142b4b2d1d643ab",
+      "name": "身体外壳 · 长绒 · 奶油金色纤维",
+      "parent": "trunk_base",
+      "vertices": "fur_d639e71b64cb84f47142b4b2d1d643ab_v",
+      "faces": "fur_d639e71b64cb84f47142b4b2d1d643ab_f",
+      "source_strands": 6397,
+      "retained_strands": 4779
+    },
+    {
+      "id": "3bc1f58c49859a63f278d1c04ac4a61b",
+      "name": "头脸与鲨鱼帽 · 脸绒 · 淡奶油纤维",
+      "parent": "jaw_soft",
+      "vertices": "fur_3bc1f58c49859a63f278d1c04ac4a61b_v",
+      "faces": "fur_3bc1f58c49859a63f278d1c04ac4a61b_f",
+      "source_strands": 1915,
+      "retained_strands": 1816
+    },
+    {
+      "id": "c659231b7506644f3b7de576d9dcd89f",
+      "name": "身体外壳 · 帽绒 · 杂灰短纤维",
+      "parent": "trunk_base",
+      "vertices": "fur_c659231b7506644f3b7de576d9dcd89f_v",
+      "faces": "fur_c659231b7506644f3b7de576d9dcd89f_f",
+      "source_strands": 366,
+      "retained_strands": 366
+    },
+    {
+      "id": "c494fb28ab3bafed9b0896c02051df61",
+      "name": "头脸与鲨鱼帽 · 帽绒 · 杂灰短纤维",
+      "parent": "jaw_soft",
+      "vertices": "fur_c494fb28ab3bafed9b0896c02051df61_v",
+      "faces": "fur_c494fb28ab3bafed9b0896c02051df61_f",
+      "source_strands": 2519,
+      "retained_strands": 2405
+    },
+    {
+      "id": "6d863ed1cbaad7261c57adf5754e401f",
+      "name": "头脸与鲨鱼帽 · 软牙 · 象牙白纤维",
+      "parent": "jaw_soft",
+      "vertices": "fur_6d863ed1cbaad7261c57adf5754e401f_v",
+      "faces": "fur_6d863ed1cbaad7261c57adf5754e401f_f",
+      "source_strands": 320,
+      "retained_strands": 320
+    }
+  ],
+  "method": "Retain complete sampled strands only when their root is within 1mm of final non-fur material."
+}

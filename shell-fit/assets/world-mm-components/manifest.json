@@ -1,0 +1,548 @@
+[
+  {
+    "path": "feet_fitted_33.stl",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/feet_fitted_33.stl",
+    "source_sha256": "8a03741021e578be1b14017c11d16e552c85072604a00b21f386b82c29eada85",
+    "published_sha256": "8a03741021e578be1b14017c11d16e552c85072604a00b21f386b82c29eada85",
+    "bytes": 312284,
+    "triangles": 6244,
+    "units": "millimetres",
+    "frame": "world coordinates in historical reference pose",
+    "metadata_source": "feet_fitted.json",
+    "attachment_body": "ankle_left",
+    "bounds_mm": [
+      [
+        -35.31998825073242,
+        1.0,
+        6.4509158619330265e-06
+      ],
+      [
+        59.31999588012695,
+        87.46997833251953,
+        12.644099235534668
+      ]
+    ],
+    "metadata_bounds_max_difference_mm": 0.0,
+    "changes": []
+  },
+  {
+    "path": "feet_fitted_35.stl",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/feet_fitted_35.stl",
+    "source_sha256": "4de313863805d0b3bb2114149aa5a8ef48f947acd03ea1bd11d4325495d1ce7f",
+    "published_sha256": "4de313863805d0b3bb2114149aa5a8ef48f947acd03ea1bd11d4325495d1ce7f",
+    "bytes": 574584,
+    "triangles": 11490,
+    "units": "millimetres",
+    "frame": "world coordinates in historical reference pose",
+    "metadata_source": "feet_fitted.json",
+    "attachment_body": "ankle_left",
+    "bounds_mm": [
+      [
+        -44.41997528076172,
+        1.0,
+        2.24001145362854
+      ],
+      [
+        86.62001037597656,
+        95.02999114990234,
+        60.46044158935547
+      ]
+    ],
+    "metadata_bounds_max_difference_mm": 0.0,
+    "changes": []
+  },
+  {
+    "path": "feet_fitted_37.stl",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/feet_fitted_37.stl",
+    "source_sha256": "2fb2ecb9f575e35558260e43c714658ec753957ba0cedbe94b6b71c915298ad1",
+    "published_sha256": "2fb2ecb9f575e35558260e43c714658ec753957ba0cedbe94b6b71c915298ad1",
+    "bytes": 171684,
+    "triangles": 3432,
+    "units": "millimetres",
+    "frame": "world coordinates in historical reference pose",
+    "metadata_source": "feet_fitted.json",
+    "attachment_body": "ankle_left",
+    "bounds_mm": [
+      [
+        -45.793460845947266,
+        1.0,
+        2.0902647972106934
+      ],
+      [
+        85.87663269042969,
+        96.05750274658203,
+        59.89803695678711
+      ]
+    ],
+    "metadata_bounds_max_difference_mm": 0.0,
+    "changes": []
+  },
+  {
+    "path": "feet_fitted_114.stl",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/feet_fitted_114.stl",
+    "source_sha256": "9077126ca32455812f1b280bc15abfd300cf1a365d6f13eb4cb01beeaca5e900",
+    "published_sha256": "9077126ca32455812f1b280bc15abfd300cf1a365d6f13eb4cb01beeaca5e900",
+    "bytes": 312784,
+    "triangles": 6254,
+    "units": "millimetres",
+    "frame": "world coordinates in historical reference pose",
+    "metadata_source": "feet_fitted.json",
+    "attachment_body": "ankle_right",
+    "bounds_mm": [
+      [
+        -35.31998825073242,
+        -87.46998596191406,
+        6.124952960817609e-06
+      ],
+      [
+        59.31999588012695,
+        -1.0,
+        12.603696823120117
+      ]
+    ],
+    "metadata_bounds_max_difference_mm": 0.0,
+    "changes": []
+  },
+  {
+    "path": "feet_fitted_116.stl",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/feet_fitted_116.stl",
+    "source_sha256": "1c23bdaa94dc96c06ff0a388f7e74893c9f034df6c0e53026f2727eb4983c999",
+    "published_sha256": "1c23bdaa94dc96c06ff0a388f7e74893c9f034df6c0e53026f2727eb4983c999",
+    "bytes": 575884,
+    "triangles": 11516,
+    "units": "millimetres",
+    "frame": "world coordinates in historical reference pose",
+    "metadata_source": "feet_fitted.json",
+    "attachment_body": "ankle_right",
+    "bounds_mm": [
+      [
+        -44.41997528076172,
+        -95.03001403808594,
+        2.2400107383728027
+      ],
+      [
+        86.62001037597656,
+        -1.0,
+        60.48001480102539
+      ]
+    ],
+    "metadata_bounds_max_difference_mm": 0.0,
+    "changes": []
+  },
+  {
+    "path": "feet_fitted_118.stl",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/feet_fitted_118.stl",
+    "source_sha256": "ff794dbab054187079a958e6bfb1356f12ce2c0a6043285dd674e4ad6e6fcaa2",
+    "published_sha256": "ff794dbab054187079a958e6bfb1356f12ce2c0a6043285dd674e4ad6e6fcaa2",
+    "bytes": 182984,
+    "triangles": 3658,
+    "units": "millimetres",
+    "frame": "world coordinates in historical reference pose",
+    "metadata_source": "feet_fitted.json",
+    "attachment_body": "ankle_right",
+    "bounds_mm": [
+      [
+        -42.494930267333984,
+        -95.69522857666016,
+        2.1203179359436035
+      ],
+      [
+        87.345947265625,
+        -1.0,
+        60.749942779541016
+      ]
+    ],
+    "metadata_bounds_max_difference_mm": 0.0,
+    "changes": []
+  },
+  {
+    "path": "head_68_world_mm.stl",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/head_68_world_mm.stl",
+    "source_sha256": "67348ea4eca1e58e98f0ce87f1af6024ab6e53b8a1178019a4d41aa1757ba01e",
+    "published_sha256": "67348ea4eca1e58e98f0ce87f1af6024ab6e53b8a1178019a4d41aa1757ba01e",
+    "bytes": 707584,
+    "triangles": 14150,
+    "units": "millimetres",
+    "frame": "world coordinates in historical reference pose",
+    "metadata_source": "head_final_meshes.json",
+    "attachment_body": "jaw_soft",
+    "bounds_mm": [
+      [
+        -56.40648651123047,
+        -76.1600341796875,
+        183.29071044921875
+      ],
+      [
+        93.89762878417969,
+        76.16000366210938,
+        308.3272705078125
+      ]
+    ],
+    "metadata_bounds_max_difference_mm": 1.2874603271484375e-05,
+    "changes": []
+  },
+  {
+    "path": "head_72_world_mm.stl",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/head_72_world_mm.stl",
+    "source_sha256": "e96f6ae8de29bd68667dbd149e14e241cafa30b7ec49cac68dcad3a423728c15",
+    "published_sha256": "e96f6ae8de29bd68667dbd149e14e241cafa30b7ec49cac68dcad3a423728c15",
+    "bytes": 499284,
+    "triangles": 9984,
+    "units": "millimetres",
+    "frame": "world coordinates in historical reference pose",
+    "metadata_source": "head_final_meshes.json",
+    "attachment_body": "jaw_soft",
+    "bounds_mm": [
+      [
+        78.38035583496094,
+        -50.06399917602539,
+        241.83958435058594
+      ],
+      [
+        88.23634338378906,
+        50.06399917602539,
+        265.14453125
+      ]
+    ],
+    "metadata_bounds_max_difference_mm": 4.291534423828125e-06,
+    "changes": []
+  },
+  {
+    "path": "head_74_world_mm.stl",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/head_74_world_mm.stl",
+    "source_sha256": "31ca702412d4c0d560d69692c142556d186cbb70dd628abc2173ef721709e099",
+    "published_sha256": "31ca702412d4c0d560d69692c142556d186cbb70dd628abc2173ef721709e099",
+    "bytes": 998484,
+    "triangles": 19968,
+    "units": "millimetres",
+    "frame": "world coordinates in historical reference pose",
+    "metadata_source": "head_final_meshes.json",
+    "attachment_body": "jaw_soft",
+    "bounds_mm": [
+      [
+        24.896297454833984,
+        -85.35179901123047,
+        242.41078186035156
+      ],
+      [
+        94.39636993408203,
+        85.35179901123047,
+        309.90435791015625
+      ]
+    ],
+    "metadata_bounds_max_difference_mm": 8.821487426757812e-06,
+    "changes": []
+  },
+  {
+    "path": "head_76_world_mm.stl",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/head_76_world_mm.stl",
+    "source_sha256": "cabc8e359c311dc5526fc0cacc32ce2af61be39e892cb3aa8210db69f24c10e7",
+    "published_sha256": "cabc8e359c311dc5526fc0cacc32ce2af61be39e892cb3aa8210db69f24c10e7",
+    "bytes": 345684,
+    "triangles": 6912,
+    "units": "millimetres",
+    "frame": "world coordinates in historical reference pose",
+    "metadata_source": "head_final_meshes.json",
+    "attachment_body": "jaw_soft",
+    "bounds_mm": [
+      [
+        85.44152069091797,
+        -12.284866333007812,
+        225.80096435546875
+      ],
+      [
+        122.21695709228516,
+        12.284866333007812,
+        257.7830505371094
+      ]
+    ],
+    "metadata_bounds_max_difference_mm": 4.76837158203125e-06,
+    "changes": []
+  },
+  {
+    "path": "head_78_world_mm.stl",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/head_78_world_mm.stl",
+    "source_sha256": "d7b6cf10f9ab1c015e32bc76269b2b8d580d17831234a8a6802bcf3407b0acf4",
+    "published_sha256": "d7b6cf10f9ab1c015e32bc76269b2b8d580d17831234a8a6802bcf3407b0acf4",
+    "bytes": 249684,
+    "triangles": 4992,
+    "units": "millimetres",
+    "frame": "world coordinates in historical reference pose",
+    "metadata_source": "head_final_meshes.json",
+    "attachment_body": "jaw_soft",
+    "bounds_mm": [
+      [
+        92.66559600830078,
+        -8.959999084472656,
+        222.07606506347656
+      ],
+      [
+        114.84159851074219,
+        8.95999526977539,
+        232.35765075683594
+      ]
+    ],
+    "metadata_bounds_max_difference_mm": 6.67572021484375e-06,
+    "changes": []
+  },
+  {
+    "path": "head_80_world_mm.stl",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/head_80_world_mm.stl",
+    "source_sha256": "69d2354a0da41974d333ef1e1a155c791130fef25c2afa41bf035ada1d589a2c",
+    "published_sha256": "69d2354a0da41974d333ef1e1a155c791130fef25c2afa41bf035ada1d589a2c",
+    "bytes": 1856084,
+    "triangles": 37120,
+    "units": "millimetres",
+    "frame": "world coordinates in historical reference pose",
+    "metadata_source": "head_final_meshes.json",
+    "attachment_body": "jaw_soft",
+    "bounds_mm": [
+      [
+        -125.39818572998047,
+        -137.4371337890625,
+        175.20025634765625
+      ],
+      [
+        71.6988525390625,
+        137.4371337890625,
+        388.2952575683594
+      ]
+    ],
+    "metadata_bounds_max_difference_mm": 5.4836273193359375e-06,
+    "changes": []
+  },
+  {
+    "path": "head_84_world_mm.stl",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/head_84_world_mm.stl",
+    "source_sha256": "541cc8f563048660b3d39c2a08134435cf70a378d84d2ba3be84f63d4d908465",
+    "published_sha256": "541cc8f563048660b3d39c2a08134435cf70a378d84d2ba3be84f63d4d908465",
+    "bytes": 2560084,
+    "triangles": 51200,
+    "units": "millimetres",
+    "frame": "world coordinates in historical reference pose",
+    "metadata_source": "head_final_meshes.json",
+    "attachment_body": "jaw_soft",
+    "bounds_mm": [
+      [
+        43.725914001464844,
+        -83.3849105834961,
+        175.5232391357422
+      ],
+      [
+        75.0252456665039,
+        84.36721801757812,
+        319.1300048828125
+      ]
+    ],
+    "metadata_bounds_max_difference_mm": 2.7418136596679688e-06,
+    "changes": []
+  },
+  {
+    "path": "head_86_world_mm.stl",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/head_86_world_mm.stl",
+    "source_sha256": "4536498b66bac67067978118bc39adf46a7e80ea4d0d1eef620b31815db3282a",
+    "published_sha256": "4536498b66bac67067978118bc39adf46a7e80ea4d0d1eef620b31815db3282a",
+    "bytes": 336084,
+    "triangles": 6720,
+    "units": "millimetres",
+    "frame": "world coordinates in historical reference pose",
+    "metadata_source": "head_final_meshes.json",
+    "attachment_body": "jaw_soft",
+    "bounds_mm": [
+      [
+        48.133819580078125,
+        -80.31787872314453,
+        178.53370666503906
+      ],
+      [
+        74.86676025390625,
+        81.393310546875,
+        316.1025085449219
+      ]
+    ],
+    "metadata_bounds_max_difference_mm": 3.814697265625e-06,
+    "changes": []
+  },
+  {
+    "path": "head_90_world_mm.stl",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/head_90_world_mm.stl",
+    "source_sha256": "8431d305a13553f9ba6ce8031e79b34294d962c49e70167b7492ba1be70b7bff",
+    "published_sha256": "8431d305a13553f9ba6ce8031e79b34294d962c49e70167b7492ba1be70b7bff",
+    "bytes": 499284,
+    "triangles": 9984,
+    "units": "millimetres",
+    "frame": "world coordinates in historical reference pose",
+    "metadata_source": "head_final_meshes.json",
+    "attachment_body": "jaw_soft",
+    "bounds_mm": [
+      [
+        23.18818473815918,
+        -84.37846374511719,
+        289.0816650390625
+      ],
+      [
+        46.33367919921875,
+        84.37846374511719,
+        309.9183654785156
+      ]
+    ],
+    "metadata_bounds_max_difference_mm": 8.344650268554688e-06,
+    "changes": []
+  },
+  {
+    "path": "head_92_world_mm.stl",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/head_92_world_mm.stl",
+    "source_sha256": "87f9b8056241393b818dad970aeb80d5b9c339bccc4c95d830b8b04a129073cd",
+    "published_sha256": "87f9b8056241393b818dad970aeb80d5b9c339bccc4c95d830b8b04a129073cd",
+    "bytes": 1056084,
+    "triangles": 21120,
+    "units": "millimetres",
+    "frame": "world coordinates in historical reference pose",
+    "metadata_source": "head_final_meshes.json",
+    "attachment_body": "jaw_soft",
+    "bounds_mm": [
+      [
+        8.157909393310547,
+        -97.58586883544922,
+        236.0681915283203
+      ],
+      [
+        30.617334365844727,
+        97.58586883544922,
+        264.8277282714844
+      ]
+    ],
+    "metadata_bounds_max_difference_mm": 2.9802322387695312e-06,
+    "changes": []
+  },
+  {
+    "path": "torso_120_world_mm.stl",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/torso_120_world_mm.stl",
+    "source_sha256": "e659c44dd0a2a83491c0c34a79e7a6e2f905c5bcd33429043aff14c14590d371",
+    "published_sha256": "e659c44dd0a2a83491c0c34a79e7a6e2f905c5bcd33429043aff14c14590d371",
+    "bytes": 805384,
+    "triangles": 16106,
+    "units": "millimetres",
+    "frame": "world coordinates in historical reference pose",
+    "metadata_source": "torso_final_meshes.json",
+    "attachment_body": "trunk_base",
+    "bounds_mm": [
+      [
+        -82.64512634277344,
+        -92.61004638671875,
+        8.427935600280762
+      ],
+      [
+        72.96495819091797,
+        92.61000061035156,
+        175.05946350097656
+      ]
+    ],
+    "metadata_bounds_max_difference_mm": 4.0531158447265625e-06,
+    "changes": []
+  },
+  {
+    "path": "torso_124_world_mm.stl",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/torso_124_world_mm.stl",
+    "source_sha256": "f753f75d26d2f67d397a5891b514aaba1cd10c4c1884a0491038edadaad51deb",
+    "published_sha256": "f753f75d26d2f67d397a5891b514aaba1cd10c4c1884a0491038edadaad51deb",
+    "bytes": 547284,
+    "triangles": 10944,
+    "units": "millimetres",
+    "frame": "world coordinates in historical reference pose",
+    "metadata_source": "torso_final_meshes.json",
+    "attachment_body": "trunk_base",
+    "bounds_mm": [
+      [
+        -14.815075874328613,
+        -104.64414978027344,
+        99.0270767211914
+      ],
+      [
+        52.017433166503906,
+        109.50428771972656,
+        176.5487823486328
+      ]
+    ],
+    "metadata_bounds_max_difference_mm": 3.337860107421875e-06,
+    "changes": []
+  },
+  {
+    "path": "torso_126_world_mm.stl",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/torso_126_world_mm.stl",
+    "source_sha256": "e06cd7d2fa06f7e6a767c9a39db957589a2acf22bdf8a27dc255db3d6f5fe8ac",
+    "published_sha256": "e06cd7d2fa06f7e6a767c9a39db957589a2acf22bdf8a27dc255db3d6f5fe8ac",
+    "bytes": 892884,
+    "triangles": 17856,
+    "units": "millimetres",
+    "frame": "world coordinates in historical reference pose",
+    "metadata_source": "torso_final_meshes.json",
+    "attachment_body": "trunk_base",
+    "bounds_mm": [
+      [
+        -14.81507396697998,
+        -109.33842468261719,
+        86.48851776123047
+      ],
+      [
+        43.03993606567383,
+        109.33843994140625,
+        126.75933837890625
+      ]
+    ],
+    "metadata_bounds_max_difference_mm": 2.9802322387695312e-06,
+    "changes": []
+  },
+  {
+    "path": "leg_sleeves_left_world_mm.stl",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/leg_sleeves_left_world_mm.stl",
+    "source_sha256": "d553d6e54e55b3058d0d8fd484c9149fbcbbf123d7aa3ae2abce6a8148d10d0f",
+    "published_sha256": "d553d6e54e55b3058d0d8fd484c9149fbcbbf123d7aa3ae2abce6a8148d10d0f",
+    "bytes": 178584,
+    "triangles": 3570,
+    "units": "millimetres",
+    "frame": "world coordinates in historical reference pose",
+    "metadata_source": "leg_sleeves.json",
+    "attachment_body": "upper_leg_left",
+    "bounds_mm": [
+      [
+        -41.72005081176758,
+        27.1711483001709,
+        44.84859085083008
+      ],
+      [
+        17.74199104309082,
+        71.82843780517578,
+        114.3347396850586
+      ]
+    ],
+    "metadata_bounds_max_difference_mm": 0.0,
+    "changes": []
+  },
+  {
+    "path": "leg_sleeves_right_world_mm.stl",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/leg_sleeves_right_world_mm.stl",
+    "source_sha256": "e83cd3543e2bd8e8c4c18eea871440823d343b3e0902cea1fc39e146512e07bb",
+    "published_sha256": "e83cd3543e2bd8e8c4c18eea871440823d343b3e0902cea1fc39e146512e07bb",
+    "bytes": 190984,
+    "triangles": 3818,
+    "units": "millimetres",
+    "frame": "world coordinates in historical reference pose",
+    "metadata_source": "leg_sleeves.json",
+    "attachment_body": "upper_leg_right",
+    "bounds_mm": [
+      [
+        -41.72005081176758,
+        -71.82843780517578,
+        44.206939697265625
+      ],
+      [
+        17.74199104309082,
+        -27.74405288696289,
+        114.3347396850586
+      ]
+    ],
+    "metadata_bounds_max_difference_mm": 0.0,
+    "changes": []
+  }
+]

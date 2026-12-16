@@ -1,0 +1,34 @@
+{
+  "prototype_dimensions_mm": [
+    122.69002317917307,
+    142.0568774936413,
+    271.61579383140935
+  ],
+  "shell_dimensions_mm": [
+    251.4957372318438,
+    278.76638830991106,
+    398.6054480134142
+  ],
+  "region_scale_percent_relative_to_reference": {
+    "head": 112,
+    "torso": 105,
+    "each_foot": 140
+  },
+  "parts": 27,
+  "pose_count": 22,
+  "robot_shell_crossings": 0,
+  "shell_shell_crossing_records": 216,
+  "reference_shell_shell_crossing_pairs": 10,
+  "prototype_geometry_verification": "1540 original mesh instances over 22 poses are hash-identical to the reference, independently reviewed.",
+  "prototype_mass_g": 737.24318,
+  "shell_mass": "unassigned; visual geometry is zero mass",
+  "source_unchanged": true,
+  "limitations": [
+    "Shell joints still overlap; no continuous-motion clearance or manufacturing fit is claimed.",
+    "A roughly 7mm local joint opening remains at the left rear shoe in some views.",
+    "Compact neck sleeve can expose a small upper gap in extreme poses.",
+    "Original gait places enlarged shoe tips up to 10.772mm below floor; standing soles are above floor."
+  ],
+  "native_blend": "microduck_shell_wrapped.blend (not included)",
+  "editor_preset": "shark-shell-wrapped.json (not included)"
+}

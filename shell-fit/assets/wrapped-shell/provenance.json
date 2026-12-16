@@ -1,0 +1,234 @@
+[
+  {
+    "file": "meshes/75537b417925b58d2323724ab251749c.stl",
+    "part_id": "75537b417925b58d2323724ab251749c",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/shark-shell-wrapped_assets/d7699d4a587e78f1fe626f853d0191a55dbdbe1c2f91fbf574f1b21c2ce14698.stl",
+    "matching_export_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/wrapped-meshes/75537b417925b58d2323724ab251749c.stl",
+    "sha256": "d7699d4a587e78f1fe626f853d0191a55dbdbe1c2f91fbf574f1b21c2ce14698",
+    "bytes": 805384
+  },
+  {
+    "file": "meshes/d639e71b64cb84f47142b4b2d1d643ab.stl",
+    "part_id": "d639e71b64cb84f47142b4b2d1d643ab",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/shark-shell-wrapped_assets/2ab68bea9ce934731dd869d89c0c918582111123856508fd3fd4e5719f151f2f.stl",
+    "matching_export_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/wrapped-meshes/d639e71b64cb84f47142b4b2d1d643ab.stl",
+    "sha256": "2ab68bea9ce934731dd869d89c0c918582111123856508fd3fd4e5719f151f2f",
+    "bytes": 3345384
+  },
+  {
+    "file": "meshes/5d140cdece0e750d42ef3867911a37f2.stl",
+    "part_id": "5d140cdece0e750d42ef3867911a37f2",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/shark-shell-wrapped_assets/d33d7bc3923bf91289e1ec761059b8c54c24b148f147ddf96fe178c80671e6c5.stl",
+    "matching_export_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/wrapped-meshes/5d140cdece0e750d42ef3867911a37f2.stl",
+    "sha256": "d33d7bc3923bf91289e1ec761059b8c54c24b148f147ddf96fe178c80671e6c5",
+    "bytes": 707584
+  },
+  {
+    "file": "meshes/3bc1f58c49859a63f278d1c04ac4a61b.stl",
+    "part_id": "3bc1f58c49859a63f278d1c04ac4a61b",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/shark-shell-wrapped_assets/319e2727f6603945cb4f2bb57740d18b9f9345e99e444fedf1388516a39dfba9.stl",
+    "matching_export_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/wrapped-meshes/3bc1f58c49859a63f278d1c04ac4a61b.stl",
+    "sha256": "319e2727f6603945cb4f2bb57740d18b9f9345e99e444fedf1388516a39dfba9",
+    "bytes": 1271284
+  },
+  {
+    "file": "meshes/d068d9b88ba50c1341b266bca5e371be.stl",
+    "part_id": "d068d9b88ba50c1341b266bca5e371be",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/shark-shell-wrapped_assets/ad7a8625b744aaaabf49e7217270750c9b260050137b30d17f28e14da61b57d6.stl",
+    "matching_export_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/wrapped-meshes/d068d9b88ba50c1341b266bca5e371be.stl",
+    "sha256": "ad7a8625b744aaaabf49e7217270750c9b260050137b30d17f28e14da61b57d6",
+    "bytes": 499284
+  },
+  {
+    "file": "meshes/0549e5dd996e8509f94a8f783c2e6ae9.stl",
+    "part_id": "0549e5dd996e8509f94a8f783c2e6ae9",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/shark-shell-wrapped_assets/32ed2b9125050fedf26dd5c584dc76e61bd4c1ed2d1c23e2ceac49c2b589bfb7.stl",
+    "matching_export_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/wrapped-meshes/0549e5dd996e8509f94a8f783c2e6ae9.stl",
+    "sha256": "32ed2b9125050fedf26dd5c584dc76e61bd4c1ed2d1c23e2ceac49c2b589bfb7",
+    "bytes": 998484
+  },
+  {
+    "file": "meshes/34c0a3f9d669e40e27b109cadef02868.stl",
+    "part_id": "34c0a3f9d669e40e27b109cadef02868",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/shark-shell-wrapped_assets/352414030dd8ca4a062904a1f2dc91d61344b81361f570c6e3ae5510f6af5747.stl",
+    "matching_export_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/wrapped-meshes/34c0a3f9d669e40e27b109cadef02868.stl",
+    "sha256": "352414030dd8ca4a062904a1f2dc91d61344b81361f570c6e3ae5510f6af5747",
+    "bytes": 345684
+  },
+  {
+    "file": "meshes/1e6df233f23908b32bb4d539a3d6d600.stl",
+    "part_id": "1e6df233f23908b32bb4d539a3d6d600",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/shark-shell-wrapped_assets/bdc68f03a1d91804f9732b7b56a0fd242a2ea1bbb435cda020665cf95d2f2c1d.stl",
+    "matching_export_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/wrapped-meshes/1e6df233f23908b32bb4d539a3d6d600.stl",
+    "sha256": "bdc68f03a1d91804f9732b7b56a0fd242a2ea1bbb435cda020665cf95d2f2c1d",
+    "bytes": 249684
+  },
+  {
+    "file": "meshes/a2908e7ce0bea97eb572bedfb40dc6aa.stl",
+    "part_id": "a2908e7ce0bea97eb572bedfb40dc6aa",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/shark-shell-wrapped_assets/eb7cbc0a3e474469ddf838c0f83c68d285040f7de5eed329e1847b200923fe7f.stl",
+    "matching_export_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/wrapped-meshes/a2908e7ce0bea97eb572bedfb40dc6aa.stl",
+    "sha256": "eb7cbc0a3e474469ddf838c0f83c68d285040f7de5eed329e1847b200923fe7f",
+    "bytes": 547284
+  },
+  {
+    "file": "meshes/5cb1a5a649589a0b6cc6c3fb8e63905c.stl",
+    "part_id": "5cb1a5a649589a0b6cc6c3fb8e63905c",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/shark-shell-wrapped_assets/82740516f29317b85f7d72dc3f8472b7b4c8662c81c27d5216b5bf650626f76b.stl",
+    "matching_export_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/wrapped-meshes/5cb1a5a649589a0b6cc6c3fb8e63905c.stl",
+    "sha256": "82740516f29317b85f7d72dc3f8472b7b4c8662c81c27d5216b5bf650626f76b",
+    "bytes": 892884
+  },
+  {
+    "file": "meshes/c659231b7506644f3b7de576d9dcd89f.stl",
+    "part_id": "c659231b7506644f3b7de576d9dcd89f",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/shark-shell-wrapped_assets/c623a1e6adfacf46bc67306041e8d3391738119de780fd3d41c67ae011b50267.stl",
+    "matching_export_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/wrapped-meshes/c659231b7506644f3b7de576d9dcd89f.stl",
+    "sha256": "c623a1e6adfacf46bc67306041e8d3391738119de780fd3d41c67ae011b50267",
+    "bytes": 256284
+  },
+  {
+    "file": "meshes/2ffc769833ff81e5cd2f8252103f5d7e.stl",
+    "part_id": "2ffc769833ff81e5cd2f8252103f5d7e",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/shark-shell-wrapped_assets/0c10b2fad170fc5d262eafe91a9affabeb23aaa93bde10c17bc6455161b7cc05.stl",
+    "matching_export_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/wrapped-meshes/2ffc769833ff81e5cd2f8252103f5d7e.stl",
+    "sha256": "0c10b2fad170fc5d262eafe91a9affabeb23aaa93bde10c17bc6455161b7cc05",
+    "bytes": 312284
+  },
+  {
+    "file": "meshes/5fb2b95d94074ad9d69a75014036a66d.stl",
+    "part_id": "5fb2b95d94074ad9d69a75014036a66d",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/shark-shell-wrapped_assets/4e9cd09287b78472d8c6ee41e204987f98f36282a110ac9788ed87149e37b759.stl",
+    "matching_export_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/wrapped-meshes/5fb2b95d94074ad9d69a75014036a66d.stl",
+    "sha256": "4e9cd09287b78472d8c6ee41e204987f98f36282a110ac9788ed87149e37b759",
+    "bytes": 574534
+  },
+  {
+    "file": "meshes/fce5cd8856e693f704ceac285e6ba48b.stl",
+    "part_id": "fce5cd8856e693f704ceac285e6ba48b",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/shark-shell-wrapped_assets/f759a495afff9596f6e047c25f322a64478836b235ac05a968078173a5b64367.stl",
+    "matching_export_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/wrapped-meshes/fce5cd8856e693f704ceac285e6ba48b.stl",
+    "sha256": "f759a495afff9596f6e047c25f322a64478836b235ac05a968078173a5b64367",
+    "bytes": 171684
+  },
+  {
+    "file": "meshes/0edc36793e3371cc19d044549e6695d5.stl",
+    "part_id": "0edc36793e3371cc19d044549e6695d5",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/shark-shell-wrapped_assets/19de7735ccf9848ee09a4781087d76f4f2897e859335a16e7249da4199a8d85c.stl",
+    "matching_export_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/wrapped-meshes/0edc36793e3371cc19d044549e6695d5.stl",
+    "sha256": "19de7735ccf9848ee09a4781087d76f4f2897e859335a16e7249da4199a8d85c",
+    "bytes": 312784
+  },
+  {
+    "file": "meshes/71a38e62552d844a9cc42e5d178a68ea.stl",
+    "part_id": "71a38e62552d844a9cc42e5d178a68ea",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/shark-shell-wrapped_assets/5fc1b01e2be322cea137072f09315374abd5b806416d505c28d9c169a70c281a.stl",
+    "matching_export_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/wrapped-meshes/71a38e62552d844a9cc42e5d178a68ea.stl",
+    "sha256": "5fc1b01e2be322cea137072f09315374abd5b806416d505c28d9c169a70c281a",
+    "bytes": 575834
+  },
+  {
+    "file": "meshes/a8c04437a7b8229457511334b981299a.stl",
+    "part_id": "a8c04437a7b8229457511334b981299a",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/shark-shell-wrapped_assets/9112a099ff3dd6bd973337b4cd75a017448c16fffcaf4f9683f81945bc602222.stl",
+    "matching_export_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/wrapped-meshes/a8c04437a7b8229457511334b981299a.stl",
+    "sha256": "9112a099ff3dd6bd973337b4cd75a017448c16fffcaf4f9683f81945bc602222",
+    "bytes": 182984
+  },
+  {
+    "file": "meshes/8dd31b90a5e0432f14f45f3af65a4683.stl",
+    "part_id": "8dd31b90a5e0432f14f45f3af65a4683",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/shark-shell-wrapped_assets/e2ca878e28d64304d3748bd70d949e86803523dc6bd9b834be39200f33fcabe1.stl",
+    "matching_export_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/wrapped-meshes/8dd31b90a5e0432f14f45f3af65a4683.stl",
+    "sha256": "e2ca878e28d64304d3748bd70d949e86803523dc6bd9b834be39200f33fcabe1",
+    "bytes": 1856084
+  },
+  {
+    "file": "meshes/c494fb28ab3bafed9b0896c02051df61.stl",
+    "part_id": "c494fb28ab3bafed9b0896c02051df61",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/shark-shell-wrapped_assets/efd0da56086a77105c04990c8ff47e604796c020b72d0bea5c33ef91f7451820.stl",
+    "matching_export_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/wrapped-meshes/c494fb28ab3bafed9b0896c02051df61.stl",
+    "sha256": "efd0da56086a77105c04990c8ff47e604796c020b72d0bea5c33ef91f7451820",
+    "bytes": 1683584
+  },
+  {
+    "file": "meshes/0bbe01ba552075d9af7547ce3e9919ed.stl",
+    "part_id": "0bbe01ba552075d9af7547ce3e9919ed",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/shark-shell-wrapped_assets/f237385b1cbc5b21e6ceb01b3602c18b27d8ed670f67299be9acf20507da1161.stl",
+    "matching_export_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/wrapped-meshes/0bbe01ba552075d9af7547ce3e9919ed.stl",
+    "sha256": "f237385b1cbc5b21e6ceb01b3602c18b27d8ed670f67299be9acf20507da1161",
+    "bytes": 2560084
+  },
+  {
+    "file": "meshes/38710085e719e227ebf574a062b0f7eb.stl",
+    "part_id": "38710085e719e227ebf574a062b0f7eb",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/shark-shell-wrapped_assets/c6f1a7897d978bee5ebbc6385fea6358d5535162938d2f74173cc141c5f8adf0.stl",
+    "matching_export_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/wrapped-meshes/38710085e719e227ebf574a062b0f7eb.stl",
+    "sha256": "c6f1a7897d978bee5ebbc6385fea6358d5535162938d2f74173cc141c5f8adf0",
+    "bytes": 336084
+  },
+  {
+    "file": "meshes/6d863ed1cbaad7261c57adf5754e401f.stl",
+    "part_id": "6d863ed1cbaad7261c57adf5754e401f",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/shark-shell-wrapped_assets/dab86df5cbadb352052c9bed4e18ed881a2ee593f06053fcfcb7296d55822f30.stl",
+    "matching_export_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/wrapped-meshes/6d863ed1cbaad7261c57adf5754e401f.stl",
+    "sha256": "dab86df5cbadb352052c9bed4e18ed881a2ee593f06053fcfcb7296d55822f30",
+    "bytes": 224084
+  },
+  {
+    "file": "meshes/8974ddf6a9f1477edd9a2227d7636747.stl",
+    "part_id": "8974ddf6a9f1477edd9a2227d7636747",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/shark-shell-wrapped_assets/9d4858e0d8dcdaba82a16bfe0f7e459bdd64ebad494c214dc50b18f33c3a3aee.stl",
+    "matching_export_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/wrapped-meshes/8974ddf6a9f1477edd9a2227d7636747.stl",
+    "sha256": "9d4858e0d8dcdaba82a16bfe0f7e459bdd64ebad494c214dc50b18f33c3a3aee",
+    "bytes": 499284
+  },
+  {
+    "file": "meshes/f01f2002db78c03f36732c58a479f5a5.stl",
+    "part_id": "f01f2002db78c03f36732c58a479f5a5",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/shark-shell-wrapped_assets/6d25e16ce76c431b6f497cc44499b32efd1e484cbf513acc012fccefed4d6b57.stl",
+    "matching_export_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/wrapped-meshes/f01f2002db78c03f36732c58a479f5a5.stl",
+    "sha256": "6d25e16ce76c431b6f497cc44499b32efd1e484cbf513acc012fccefed4d6b57",
+    "bytes": 1056084
+  },
+  {
+    "file": "meshes/c2f6f77988101871c1f4ab934ec22834.stl",
+    "part_id": "c2f6f77988101871c1f4ab934ec22834",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/shark-shell-wrapped_assets/4636dfc022cde0d30bb43573c0413ecfe43764f3a5344d813da17e925c3b0c0e.stl",
+    "matching_export_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/wrapped-meshes/c2f6f77988101871c1f4ab934ec22834.stl",
+    "sha256": "4636dfc022cde0d30bb43573c0413ecfe43764f3a5344d813da17e925c3b0c0e",
+    "bytes": 51284
+  },
+  {
+    "file": "meshes/573bac39461b65dd1478b1ec60f48518.stl",
+    "part_id": "573bac39461b65dd1478b1ec60f48518",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/shark-shell-wrapped_assets/58be4274938aba728958af904cae314db446d270543cabf6ee5bf160d313380b.stl",
+    "matching_export_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/wrapped-meshes/573bac39461b65dd1478b1ec60f48518.stl",
+    "sha256": "58be4274938aba728958af904cae314db446d270543cabf6ee5bf160d313380b",
+    "bytes": 178584
+  },
+  {
+    "file": "meshes/902efe6a19615a776bf1a822926ed921.stl",
+    "part_id": "902efe6a19615a776bf1a822926ed921",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/shark-shell-wrapped_assets/91982e5b9c7e071a074b5c86d7dbcf8e410f7bb8f5dbaeb7c9ad7584e22886d4.stl",
+    "matching_export_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/wrapped-meshes/902efe6a19615a776bf1a822926ed921.stl",
+    "sha256": "91982e5b9c7e071a074b5c86d7dbcf8e410f7bb8f5dbaeb7c9ad7584e22886d4",
+    "bytes": 190984
+  },
+  {
+    "file": "integrate_fit.py",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/integrate_fit.py",
+    "sha256": "8946f42084c8ce8fa4d381d5da87b6e0515e3f8ce181c1ed52f0c64a5ea9dad0",
+    "bytes": 5990
+  },
+  {
+    "file": "preset.json",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/shark-shell-wrapped.json",
+    "sha256": "66e61c115f242ce00ca3df2a6adf4d84bb6d1293e5317937a74fe230e534d2c2",
+    "source_sha256": "ceb5fc84cd76297698c1faffe47635f34f88695bfd695add48f56018bdc39cc2",
+    "bytes": 31377,
+    "changes": [
+      "Changed mesh_file values to local meshes/<part-id>.stl; normalized JSON formatting"
+    ]
+  }
+]

@@ -1,0 +1,197 @@
+{
+  "units": "mm",
+  "parents": {
+    "upper_leg_left": {
+      "pivot_mesh": "20",
+      "rigid_fit_max_error_mm": 1.840200575855915e-05,
+      "outer_offset_mm": 0.8,
+      "inner_offset_mm": 0.25,
+      "nominal_wall_mm": 0.55,
+      "bounds_mm": [
+        [
+          -41.72004895210263,
+          26.951124869569973,
+          37.16947914460782
+        ],
+        [
+          17.741990703344364,
+          71.82844119071952,
+          114.33474110364905
+        ]
+      ],
+      "cutters": [
+        {
+          "key": "upper_leg_left_cut_1",
+          "robot": "1",
+          "name": "trunk_base / seeed_bearing__configuration__22x16x4"
+        },
+        {
+          "key": "upper_leg_left_cut_4",
+          "robot": "4",
+          "name": "trunk_base / trunk_base"
+        },
+        {
+          "key": "upper_leg_left_cut_5",
+          "robot": "5",
+          "name": "trunk_base / xl330"
+        },
+        {
+          "key": "upper_leg_left_cut_6",
+          "robot": "6",
+          "name": "trunk_base / power_support"
+        },
+        {
+          "key": "upper_leg_left_cut_8",
+          "robot": "8",
+          "name": "trunk_base / np_f970"
+        },
+        {
+          "key": "upper_leg_left_cut_13",
+          "robot": "13",
+          "name": "yaw2roll / yaw2roll"
+        },
+        {
+          "key": "upper_leg_left_cut_14",
+          "robot": "14",
+          "name": "yaw2roll / xl330"
+        },
+        {
+          "key": "upper_leg_left_cut_15",
+          "robot": "15",
+          "name": "yaw2roll / seeed_bearing__configuration__22x16x4"
+        },
+        {
+          "key": "upper_leg_left_cut_16",
+          "robot": "16",
+          "name": "yaw2roll / bearing_roll"
+        },
+        {
+          "key": "upper_leg_left_cut_17",
+          "robot": "17",
+          "name": "hip_l / seeed_bearing__configuration__22x16x4"
+        },
+        {
+          "key": "upper_leg_left_cut_18",
+          "robot": "18",
+          "name": "hip_l / hip_l"
+        },
+        {
+          "key": "upper_leg_left_cut_25",
+          "robot": "25",
+          "name": "leg / leg"
+        },
+        {
+          "key": "upper_leg_left_cut_27",
+          "robot": "27",
+          "name": "leg / xl330"
+        },
+        {
+          "key": "upper_leg_left_cut_31",
+          "robot": "31",
+          "name": "ankle_left / seeed_bearing__configuration_default"
+        },
+        {
+          "key": "upper_leg_left_cut_32",
+          "robot": "32",
+          "name": "ankle_left / ankle_left"
+        }
+      ]
+    },
+    "upper_leg_right": {
+      "pivot_mesh": "104",
+      "rigid_fit_max_error_mm": 1.804365372577534e-05,
+      "outer_offset_mm": 0.8,
+      "inner_offset_mm": 0.25,
+      "nominal_wall_mm": 0.55,
+      "bounds_mm": [
+        [
+          -41.72004895210263,
+          -71.82844119071953,
+          41.503793534221806
+        ],
+        [
+          17.741990703344378,
+          -27.20501802808561,
+          114.33474110364912
+        ]
+      ],
+      "cutters": [
+        {
+          "key": "upper_leg_right_cut_2",
+          "robot": "2",
+          "name": "trunk_base / right_shell"
+        },
+        {
+          "key": "upper_leg_right_cut_4",
+          "robot": "4",
+          "name": "trunk_base / trunk_base"
+        },
+        {
+          "key": "upper_leg_right_cut_6",
+          "robot": "6",
+          "name": "trunk_base / power_support"
+        },
+        {
+          "key": "upper_leg_right_cut_8",
+          "robot": "8",
+          "name": "trunk_base / np_f970"
+        },
+        {
+          "key": "upper_leg_right_cut_12",
+          "robot": "12",
+          "name": "trunk_base / seeed_bearing__configuration__22x16x4"
+        },
+        {
+          "key": "upper_leg_right_cut_94",
+          "robot": "94",
+          "name": "bearing_roll / yaw2roll"
+        },
+        {
+          "key": "upper_leg_right_cut_95",
+          "robot": "95",
+          "name": "bearing_roll / xl330"
+        },
+        {
+          "key": "upper_leg_right_cut_96",
+          "robot": "96",
+          "name": "bearing_roll / bearing_roll"
+        },
+        {
+          "key": "upper_leg_right_cut_97",
+          "robot": "97",
+          "name": "bearing_roll / seeed_bearing__configuration__22x16x4"
+        },
+        {
+          "key": "upper_leg_right_cut_98",
+          "robot": "98",
+          "name": "hip_l_2 / hip_l"
+        },
+        {
+          "key": "upper_leg_right_cut_100",
+          "robot": "100",
+          "name": "hip_l_2 / seeed_bearing__configuration__22x16x4"
+        },
+        {
+          "key": "upper_leg_right_cut_106",
+          "robot": "106",
+          "name": "leg_2 / xl330"
+        },
+        {
+          "key": "upper_leg_right_cut_107",
+          "robot": "107",
+          "name": "leg_2 / leg"
+        },
+        {
+          "key": "upper_leg_right_cut_109",
+          "robot": "109",
+          "name": "ankle_right / ankle_right"
+        },
+        {
+          "key": "upper_leg_right_cut_112",
+          "robot": "112",
+          "name": "ankle_right / seeed_bearing__configuration_default"
+        }
+      ]
+    }
+  }
+}

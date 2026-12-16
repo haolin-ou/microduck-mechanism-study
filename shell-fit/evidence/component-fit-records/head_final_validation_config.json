@@ -1,0 +1,9 @@
+{
+  "scale": 1.0,
+  "translation_mm": [
+    0,
+    0,
+    0
+  ],
+  "shell_meshes_file": "artifacts/shell-fit/head_final_meshes.json"
+}

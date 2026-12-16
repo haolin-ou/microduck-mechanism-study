@@ -1,0 +1,52 @@
+[
+  {
+    "path": "model_editor/shell_collision.py",
+    "source_sha256": "3c079f5f0bb79e80ee7963e4fd7e24cc75fb7c936fed9a903270347f8b46d0f7",
+    "published_sha256": "3c079f5f0bb79e80ee7963e4fd7e24cc75fb7c936fed9a903270347f8b46d0f7",
+    "changes": []
+  },
+  {
+    "path": "model_editor/test_shell_collision.py",
+    "source_sha256": "68d12c1de7525780218787eb67214a159f3d1a6c9f995242354b1257cc24bd9d",
+    "published_sha256": "68d12c1de7525780218787eb67214a159f3d1a6c9f995242354b1257cc24bd9d",
+    "changes": []
+  },
+  {
+    "path": "artifacts/shell-fit/feet_motion_check.py",
+    "source_sha256": "273c61c9623aa2680a0ae5c6ffee7201bf78c992ffca0c69ce4becb5d5657858",
+    "published_sha256": "273c61c9623aa2680a0ae5c6ffee7201bf78c992ffca0c69ce4becb5d5657858",
+    "changes": []
+  },
+  {
+    "path": "artifacts/shell-fit/feet_fitted_validate.py",
+    "source_sha256": "3f9de21ac296124614d01e9f430ed8030c5fefa34710d3b54e1b35026f30ed2f",
+    "published_sha256": "3f9de21ac296124614d01e9f430ed8030c5fefa34710d3b54e1b35026f30ed2f",
+    "changes": []
+  },
+  {
+    "path": "artifacts/shell-fit/check_integrated_fast.py",
+    "source_sha256": "f6206ee8e3c5594d8d7bfde8f44c3f2953a2717b04251baf7217edb7bfaf3d13",
+    "published_sha256": "f6206ee8e3c5594d8d7bfde8f44c3f2953a2717b04251baf7217edb7bfaf3d13",
+    "changes": []
+  },
+  {
+    "path": "artifacts/shell-fit/feet_fitted_validation.json",
+    "source_sha256": "f932d4c644950e1cb6a3dd1ba14d37c3445eb984727d49fd0338158eba6064af",
+    "published_sha256": "f932d4c644950e1cb6a3dd1ba14d37c3445eb984727d49fd0338158eba6064af",
+    "changes": []
+  },
+  {
+    "path": "artifacts/shell-fit/feet_motion_results.json",
+    "source_sha256": "7bad02670b20a92b27cef1c6e976fa471721247567291b5f410aa8d5cdf82138",
+    "published_sha256": "7bad02670b20a92b27cef1c6e976fa471721247567291b5f410aa8d5cdf82138",
+    "changes": []
+  },
+  {
+    "path": "artifacts/shell-fit/delivery-summary.json",
+    "source_sha256": "76b49f4fe03ca99c6a2040ca86978869b775c083bc4ed6439c9a5f93bc28f9c5",
+    "published_sha256": "e36c19bf14ec61471193495444e5150a7132da6e212a3aa905c251c75e17e0ab",
+    "changes": [
+      "Replaced local filesystem paths with artifact basenames."
+    ]
+  }
+]

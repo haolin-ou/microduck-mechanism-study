@@ -1,0 +1,9 @@
+{
+  "original_records": 48,
+  "distinct_json_files": 45,
+  "prepared_bytes": 1343559,
+  "fields_sanitized": 10,
+  "all_numeric_boolean_null_and_structure_preserved": true,
+  "geometry_rerun": false,
+  "publication_status": "local preparation only; outside permitted window"
+}

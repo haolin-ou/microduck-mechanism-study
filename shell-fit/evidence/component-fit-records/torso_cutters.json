@@ -1,0 +1,29 @@
+{
+  "arrays_file": "torso_cutters.npz",
+  "cutters": [
+    {
+      "name": "torso",
+      "vertices": "torso_v",
+      "faces": "torso_f",
+      "clearance_mm": 2
+    },
+    {
+      "name": "left_leg",
+      "vertices": "left_leg_v",
+      "faces": "left_leg_f",
+      "clearance_mm": 2
+    },
+    {
+      "name": "right_leg",
+      "vertices": "right_leg_v",
+      "faces": "right_leg_f",
+      "clearance_mm": 2
+    },
+    {
+      "name": "neck",
+      "vertices": "neck_v",
+      "faces": "neck_f",
+      "clearance_mm": 2
+    }
+  ]
+}

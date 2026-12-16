@@ -1,0 +1,902 @@
+{
+  "clearance_mm": 2.0,
+  "clearance_samples_per_mesh": 128,
+  "arrays_file": "snapshots.npz",
+  "poses": [
+    {
+      "name": "当前姿态",
+      "meshes": [
+        {
+          "id": "1",
+          "name": "trunk_base / seeed_bearing__configuration__22x16x4",
+          "kind": "robot",
+          "parent": "trunk_base",
+          "region": "torso",
+          "layer": "surface",
+          "vertices": "pose0_mesh1_v",
+          "faces": "mesh1_f"
+        },
+        {
+          "id": "2",
+          "name": "trunk_base / right_shell",
+          "kind": "robot",
+          "parent": "trunk_base",
+          "region": "torso",
+          "layer": "surface",
+          "vertices": "pose0_mesh2_v",
+          "faces": "mesh2_f"
+        },
+        {
+          "id": "3",
+          "name": "trunk_base / banana_pcb_locker",
+          "kind": "robot",
+          "parent": "trunk_base",
+          "region": "torso",
+          "layer": "surface",
+          "vertices": "pose0_mesh3_v",
+          "faces": "mesh3_f"
+        },
+        {
+          "id": "4",
+          "name": "trunk_base / trunk_base",
+          "kind": "robot",
+          "parent": "trunk_base",
+          "region": "torso",
+          "layer": "surface",
+          "vertices": "pose0_mesh4_v",
+          "faces": "mesh4_f"
+        },
+        {
+          "id": "5",
+          "name": "trunk_base / xl330",
+          "kind": "robot",
+          "parent": "trunk_base",
+          "region": "torso",
+          "layer": "surface",
+          "vertices": "pose0_mesh5_v",
+          "faces": "mesh5_f"
+        },
+        {
+          "id": "6",
+          "name": "trunk_base / power_support",
+          "kind": "robot",
+          "parent": "trunk_base",
+          "region": "torso",
+          "layer": "surface",
+          "vertices": "pose0_mesh6_v",
+          "faces": "mesh6_f"
+        },
+        {
+          "id": "8",
+          "name": "trunk_base / np_f970",
+          "kind": "robot",
+          "parent": "trunk_base",
+          "region": "torso",
+          "layer": "surface",
+          "vertices": "pose0_mesh8_v",
+          "faces": "mesh8_f"
+        },
+        {
+          "id": "10",
+          "name": "trunk_base / xl330",
+          "kind": "robot",
+          "parent": "trunk_base",
+          "region": "torso",
+          "layer": "surface",
+          "vertices": "pose0_mesh10_v",
+          "faces": "mesh10_f"
+        },
+        {
+          "id": "11",
+          "name": "trunk_base / left_shell",
+          "kind": "robot",
+          "parent": "trunk_base",
+          "region": "torso",
+          "layer": "surface",
+          "vertices": "pose0_mesh11_v",
+          "faces": "mesh11_f"
+        },
+        {
+          "id": "12",
+          "name": "trunk_base / seeed_bearing__configuration__22x16x4",
+          "kind": "robot",
+          "parent": "trunk_base",
+          "region": "torso",
+          "layer": "surface",
+          "vertices": "pose0_mesh12_v",
+          "faces": "mesh12_f"
+        },
+        {
+          "id": "13",
+          "name": "yaw2roll / yaw2roll",
+          "kind": "robot",
+          "parent": "yaw2roll",
+          "region": "legs",
+          "layer": "surface",
+          "vertices": "pose0_mesh13_v",
+          "faces": "mesh13_f"
+        },
+        {
+          "id": "14",
+          "name": "yaw2roll / xl330",
+          "kind": "robot",
+          "parent": "yaw2roll",
+          "region": "legs",
+          "layer": "surface",
+          "vertices": "pose0_mesh14_v",
+          "faces": "mesh14_f"
+        },
+        {
+          "id": "15",
+          "name": "yaw2roll / seeed_bearing__configuration__22x16x4",
+          "kind": "robot",
+          "parent": "yaw2roll",
+          "region": "legs",
+          "layer": "surface",
+          "vertices": "pose0_mesh15_v",
+          "faces": "mesh15_f"
+        },
+        {
+          "id": "16",
+          "name": "yaw2roll / bearing_roll",
+          "kind": "robot",
+          "parent": "yaw2roll",
+          "region": "legs",
+          "layer": "surface",
+          "vertices": "pose0_mesh16_v",
+          "faces": "mesh16_f"
+        },
+        {
+          "id": "17",
+          "name": "hip_l / seeed_bearing__configuration__22x16x4",
+          "kind": "robot",
+          "parent": "hip_l",
+          "region": "legs",
+          "layer": "surface",
+          "vertices": "pose0_mesh17_v",
+          "faces": "mesh17_f"
+        },
+        {
+          "id": "18",
+          "name": "hip_l / hip_l",
+          "kind": "robot",
+          "parent": "hip_l",
+          "region": "legs",
+          "layer": "surface",
+          "vertices": "pose0_mesh18_v",
+          "faces": "mesh18_f"
+        },
+        {
+          "id": "20",
+          "name": "upper_leg_left / upper_leg_left",
+          "kind": "robot",
+          "parent": "upper_leg_left",
+          "region": "legs",
+          "layer": "surface",
+          "vertices": "pose0_mesh20_v",
+          "faces": "mesh20_f"
+        },
+        {
+          "id": "21",
+          "name": "upper_leg_left / xl330",
+          "kind": "robot",
+          "parent": "upper_leg_left",
+          "region": "legs",
+          "layer": "surface",
+          "vertices": "pose0_mesh21_v",
+          "faces": "mesh21_f"
+        },
+        {
+          "id": "22",
+          "name": "upper_leg_left / upper_leg_rigidity_plate",
+          "kind": "robot",
+          "parent": "upper_leg_left",
+          "region": "legs",
+          "layer": "surface",
+          "vertices": "pose0_mesh22_v",
+          "faces": "mesh22_f"
+        },
+        {
+          "id": "23",
+          "name": "upper_leg_left / seeed_bearing__configuration__22x16x4",
+          "kind": "robot",
+          "parent": "upper_leg_left",
+          "region": "legs",
+          "layer": "surface",
+          "vertices": "pose0_mesh23_v",
+          "faces": "mesh23_f"
+        },
+        {
+          "id": "24",
+          "name": "upper_leg_left / xl330",
+          "kind": "robot",
+          "parent": "upper_leg_left",
+          "region": "legs",
+          "layer": "surface",
+          "vertices": "pose0_mesh24_v",
+          "faces": "mesh24_f"
+        },
+        {
+          "id": "25",
+          "name": "leg / leg",
+          "kind": "robot",
+          "parent": "leg",
+          "region": "legs",
+          "layer": "surface",
+          "vertices": "pose0_mesh25_v",
+          "faces": "mesh25_f"
+        },
+        {
+          "id": "27",
+          "name": "leg / xl330",
+          "kind": "robot",
+          "parent": "leg",
+          "region": "legs",
+          "layer": "surface",
+          "vertices": "pose0_mesh27_v",
+          "faces": "mesh27_f"
+        },
+        {
+          "id": "28",
+          "name": "ankle_left / sole_left",
+          "kind": "robot",
+          "parent": "ankle_left",
+          "region": "legs",
+          "layer": "surface",
+          "vertices": "pose0_mesh28_v",
+          "faces": "mesh28_f"
+        },
+        {
+          "id": "30",
+          "name": "ankle_left / foot_left",
+          "kind": "robot",
+          "parent": "ankle_left",
+          "region": "legs",
+          "layer": "surface",
+          "vertices": "pose0_mesh30_v",
+          "faces": "mesh30_f"
+        },
+        {
+          "id": "31",
+          "name": "ankle_left / seeed_bearing__configuration_default",
+          "kind": "robot",
+          "parent": "ankle_left",
+          "region": "legs",
+          "layer": "surface",
+          "vertices": "pose0_mesh31_v",
+          "faces": "mesh31_f"
+        },
+        {
+          "id": "32",
+          "name": "ankle_left / ankle_left",
+          "kind": "robot",
+          "parent": "ankle_left",
+          "region": "legs",
+          "layer": "surface",
+          "vertices": "pose0_mesh32_v",
+          "faces": "mesh32_f"
+        },
+        {
+          "id": "33",
+          "name": "左脚套 · 脚底 · 软黑胶",
+          "kind": "shell",
+          "parent": "editor_part_2ffc769833ff81e5cd2f8252103f5d7e",
+          "region": "legs",
+          "layer": "surface",
+          "vertices": "pose0_mesh33_v",
+          "faces": "mesh33_f"
+        },
+        {
+          "id": "35",
+          "name": "左脚套 · 脚套 · 蜜桃绒",
+          "kind": "shell",
+          "parent": "editor_part_5fb2b95d94074ad9d69a75014036a66d",
+          "region": "legs",
+          "layer": "surface",
+          "vertices": "pose0_mesh35_v",
+          "faces": "mesh35_f"
+        },
+        {
+          "id": "37",
+          "name": "左脚套 · 脚绒 · 柔蜜桃",
+          "kind": "shell",
+          "parent": "editor_part_fce5cd8856e693f704ceac285e6ba48b",
+          "region": "legs",
+          "layer": "surface",
+          "vertices": "pose0_mesh37_v",
+          "faces": "mesh37_f"
+        },
+        {
+          "id": "39",
+          "name": "neck / neck",
+          "kind": "robot",
+          "parent": "neck",
+          "region": "head",
+          "layer": "surface",
+          "vertices": "pose0_mesh39_v",
+          "faces": "mesh39_f"
+        },
+        {
+          "id": "40",
+          "name": "neck / xl330",
+          "kind": "robot",
+          "parent": "neck",
+          "region": "head",
+          "layer": "surface",
+          "vertices": "pose0_mesh40_v",
+          "faces": "mesh40_f"
+        },
+        {
+          "id": "41",
+          "name": "neck / xl330",
+          "kind": "robot",
+          "parent": "neck",
+          "region": "head",
+          "layer": "surface",
+          "vertices": "pose0_mesh41_v",
+          "faces": "mesh41_f"
+        },
+        {
+          "id": "42",
+          "name": "neck / neck",
+          "kind": "robot",
+          "parent": "neck",
+          "region": "head",
+          "layer": "surface",
+          "vertices": "pose0_mesh42_v",
+          "faces": "mesh42_f"
+        },
+        {
+          "id": "43",
+          "name": "neck_pitch / neck_pitch",
+          "kind": "robot",
+          "parent": "neck_pitch",
+          "region": "head",
+          "layer": "surface",
+          "vertices": "pose0_mesh43_v",
+          "faces": "mesh43_f"
+        },
+        {
+          "id": "44",
+          "name": "neck_pitch / seeed_bearing__configuration__22x16x4",
+          "kind": "robot",
+          "parent": "neck_pitch",
+          "region": "head",
+          "layer": "surface",
+          "vertices": "pose0_mesh44_v",
+          "faces": "mesh44_f"
+        },
+        {
+          "id": "45",
+          "name": "yaw_roll_motion / yaw_roll_motion",
+          "kind": "robot",
+          "parent": "yaw_roll_motion",
+          "region": "head",
+          "layer": "surface",
+          "vertices": "pose0_mesh45_v",
+          "faces": "mesh45_f"
+        },
+        {
+          "id": "46",
+          "name": "yaw_roll_motion / xl330",
+          "kind": "robot",
+          "parent": "yaw_roll_motion",
+          "region": "head",
+          "layer": "surface",
+          "vertices": "pose0_mesh46_v",
+          "faces": "mesh46_f"
+        },
+        {
+          "id": "47",
+          "name": "yaw_roll_motion / seeed_bearing__configuration__22x16x4",
+          "kind": "robot",
+          "parent": "yaw_roll_motion",
+          "region": "head",
+          "layer": "surface",
+          "vertices": "pose0_mesh47_v",
+          "faces": "mesh47_f"
+        },
+        {
+          "id": "48",
+          "name": "yaw_roll_motion / seeed_bearing__configuration__22x16x4",
+          "kind": "robot",
+          "parent": "yaw_roll_motion",
+          "region": "head",
+          "layer": "surface",
+          "vertices": "pose0_mesh48_v",
+          "faces": "mesh48_f"
+        },
+        {
+          "id": "49",
+          "name": "jaw_soft / lens",
+          "kind": "robot",
+          "parent": "jaw_soft",
+          "region": "head",
+          "layer": "surface",
+          "vertices": "pose0_mesh49_v",
+          "faces": "mesh49_f"
+        },
+        {
+          "id": "50",
+          "name": "jaw_soft / face_part",
+          "kind": "robot",
+          "parent": "jaw_soft",
+          "region": "head",
+          "layer": "surface",
+          "vertices": "pose0_mesh50_v",
+          "faces": "mesh50_f"
+        },
+        {
+          "id": "51",
+          "name": "jaw_soft / xl330",
+          "kind": "robot",
+          "parent": "jaw_soft",
+          "region": "head",
+          "layer": "surface",
+          "vertices": "pose0_mesh51_v",
+          "faces": "mesh51_f"
+        },
+        {
+          "id": "52",
+          "name": "jaw_soft / jaw_soft",
+          "kind": "robot",
+          "parent": "jaw_soft",
+          "region": "head",
+          "layer": "surface",
+          "vertices": "pose0_mesh52_v",
+          "faces": "mesh52_f"
+        },
+        {
+          "id": "53",
+          "name": "jaw_soft / motor_support",
+          "kind": "robot",
+          "parent": "jaw_soft",
+          "region": "head",
+          "layer": "surface",
+          "vertices": "pose0_mesh53_v",
+          "faces": "mesh53_f"
+        },
+        {
+          "id": "54",
+          "name": "jaw_soft / top_head_shell",
+          "kind": "robot",
+          "parent": "jaw_soft",
+          "region": "head",
+          "layer": "surface",
+          "vertices": "pose0_mesh54_v",
+          "faces": "mesh54_f"
+        },
+        {
+          "id": "56",
+          "name": "jaw_soft / xl330",
+          "kind": "robot",
+          "parent": "jaw_soft",
+          "region": "head",
+          "layer": "surface",
+          "vertices": "pose0_mesh56_v",
+          "faces": "mesh56_f"
+        },
+        {
+          "id": "57",
+          "name": "jaw_soft / seeed_bearing__configuration_default",
+          "kind": "robot",
+          "parent": "jaw_soft",
+          "region": "head",
+          "layer": "surface",
+          "vertices": "pose0_mesh57_v",
+          "faces": "mesh57_f"
+        },
+        {
+          "id": "58",
+          "name": "jaw_soft / elec_rpi_robot_hat_pcb",
+          "kind": "robot",
+          "parent": "jaw_soft",
+          "region": "head",
+          "layer": "surface",
+          "vertices": "pose0_mesh58_v",
+          "faces": "mesh58_f"
+        },
+        {
+          "id": "59",
+          "name": "jaw_soft / soft_mouth_top",
+          "kind": "robot",
+          "parent": "jaw_soft",
+          "region": "head",
+          "layer": "surface",
+          "vertices": "pose0_mesh59_v",
+          "faces": "mesh59_f"
+        },
+        {
+          "id": "60",
+          "name": "jaw_soft / noenoeil",
+          "kind": "robot",
+          "parent": "jaw_soft",
+          "region": "head",
+          "layer": "surface",
+          "vertices": "pose0_mesh60_v",
+          "faces": "mesh60_f"
+        },
+        {
+          "id": "61",
+          "name": "jaw_soft / jaw",
+          "kind": "robot",
+          "parent": "jaw_soft",
+          "region": "head",
+          "layer": "surface",
+          "vertices": "pose0_mesh61_v",
+          "faces": "mesh61_f"
+        },
+        {
+          "id": "63",
+          "name": "jaw_soft / bottom_head_shell",
+          "kind": "robot",
+          "parent": "jaw_soft",
+          "region": "head",
+          "layer": "surface",
+          "vertices": "pose0_mesh63_v",
+          "faces": "mesh63_f"
+        },
+        {
+          "id": "65",
+          "name": "jaw_soft / m12_lens_holder",
+          "kind": "robot",
+          "parent": "jaw_soft",
+          "region": "head",
+          "layer": "surface",
+          "vertices": "pose0_mesh65_v",
+          "faces": "mesh65_f"
+        },
+        {
+          "id": "66",
+          "name": "jaw_soft / pcb__raspberry_pi_zero_2_w",
+          "kind": "robot",
+          "parent": "jaw_soft",
+          "region": "head",
+          "layer": "surface",
+          "vertices": "pose0_mesh66_v",
+          "faces": "mesh66_f"
+        },
+        {
+          "id": "67",
+          "name": "jaw_soft / speaker",
+          "kind": "robot",
+          "parent": "jaw_soft",
+          "region": "head",
+          "layer": "surface",
+          "vertices": "pose0_mesh67_v",
+          "faces": "mesh67_f"
+        },
+        {
+          "id": "68",
+          "name": "头脸与鲨鱼帽 · 绒毛 · 奶油脸颊",
+          "kind": "shell",
+          "parent": "editor_part_5d140cdece0e750d42ef3867911a37f2",
+          "region": "head",
+          "layer": "surface",
+          "vertices": "pose0_mesh68_v",
+          "faces": "mesh68_f"
+        },
+        {
+          "id": "72",
+          "name": "头脸与鲨鱼帽 · 眼眶 · 暖米色",
+          "kind": "shell",
+          "parent": "editor_part_d068d9b88ba50c1341b266bca5e371be",
+          "region": "head",
+          "layer": "surface",
+          "vertices": "pose0_mesh72_v",
+          "faces": "mesh72_f"
+        },
+        {
+          "id": "74",
+          "name": "头脸与鲨鱼帽 · 眼睛 · 深棕玻璃",
+          "kind": "shell",
+          "parent": "editor_part_0549e5dd996e8509f94a8f783c2e6ae9",
+          "region": "head",
+          "layer": "surface",
+          "vertices": "pose0_mesh74_v",
+          "faces": "mesh74_f"
+        },
+        {
+          "id": "76",
+          "name": "头脸与鲨鱼帽 · 嘴 · 柔桃色",
+          "kind": "shell",
+          "parent": "editor_part_34c0a3f9d669e40e27b109cadef02868",
+          "region": "head",
+          "layer": "surface",
+          "vertices": "pose0_mesh76_v",
+          "faces": "mesh76_f"
+        },
+        {
+          "id": "78",
+          "name": "头脸与鲨鱼帽 · 下喙 · 杏黄",
+          "kind": "shell",
+          "parent": "editor_part_1e6df233f23908b32bb4d539a3d6d600",
+          "region": "head",
+          "layer": "surface",
+          "vertices": "pose0_mesh78_v",
+          "faces": "mesh78_f"
+        },
+        {
+          "id": "80",
+          "name": "头脸与鲨鱼帽 · 鲨鱼帽 · 灰绒布",
+          "kind": "shell",
+          "parent": "editor_part_8dd31b90a5e0432f14f45f3af65a4683",
+          "region": "head",
+          "layer": "surface",
+          "vertices": "pose0_mesh80_v",
+          "faces": "mesh80_f"
+        },
+        {
+          "id": "84",
+          "name": "头脸与鲨鱼帽 · 帽沿 · 灰米色绒边",
+          "kind": "shell",
+          "parent": "editor_part_0bbe01ba552075d9af7547ce3e9919ed",
+          "region": "head",
+          "layer": "surface",
+          "vertices": "pose0_mesh84_v",
+          "faces": "mesh84_f"
+        },
+        {
+          "id": "86",
+          "name": "头脸与鲨鱼帽 · 牙齿 · 象牙白软布",
+          "kind": "shell",
+          "parent": "editor_part_38710085e719e227ebf574a062b0f7eb",
+          "region": "head",
+          "layer": "surface",
+          "vertices": "pose0_mesh86_v",
+          "faces": "mesh86_f"
+        },
+        {
+          "id": "90",
+          "name": "头脸与鲨鱼帽 · 暖白",
+          "kind": "shell",
+          "parent": "editor_part_8974ddf6a9f1477edd9a2227d7636747",
+          "region": "head",
+          "layer": "surface",
+          "vertices": "pose0_mesh90_v",
+          "faces": "mesh90_f"
+        },
+        {
+          "id": "92",
+          "name": "头脸与鲨鱼帽 · 鳃线 · 灰色刺绣",
+          "kind": "shell",
+          "parent": "editor_part_f01f2002db78c03f36732c58a479f5a5",
+          "region": "head",
+          "layer": "surface",
+          "vertices": "pose0_mesh92_v",
+          "faces": "mesh92_f"
+        },
+        {
+          "id": "94",
+          "name": "bearing_roll / yaw2roll",
+          "kind": "robot",
+          "parent": "bearing_roll",
+          "region": "legs",
+          "layer": "surface",
+          "vertices": "pose0_mesh94_v",
+          "faces": "mesh94_f"
+        },
+        {
+          "id": "95",
+          "name": "bearing_roll / xl330",
+          "kind": "robot",
+          "parent": "bearing_roll",
+          "region": "legs",
+          "layer": "surface",
+          "vertices": "pose0_mesh95_v",
+          "faces": "mesh95_f"
+        },
+        {
+          "id": "96",
+          "name": "bearing_roll / bearing_roll",
+          "kind": "robot",
+          "parent": "bearing_roll",
+          "region": "legs",
+          "layer": "surface",
+          "vertices": "pose0_mesh96_v",
+          "faces": "mesh96_f"
+        },
+        {
+          "id": "97",
+          "name": "bearing_roll / seeed_bearing__configuration__22x16x4",
+          "kind": "robot",
+          "parent": "bearing_roll",
+          "region": "legs",
+          "layer": "surface",
+          "vertices": "pose0_mesh97_v",
+          "faces": "mesh97_f"
+        },
+        {
+          "id": "98",
+          "name": "hip_l_2 / hip_l",
+          "kind": "robot",
+          "parent": "hip_l_2",
+          "region": "legs",
+          "layer": "surface",
+          "vertices": "pose0_mesh98_v",
+          "faces": "mesh98_f"
+        },
+        {
+          "id": "100",
+          "name": "hip_l_2 / seeed_bearing__configuration__22x16x4",
+          "kind": "robot",
+          "parent": "hip_l_2",
+          "region": "legs",
+          "layer": "surface",
+          "vertices": "pose0_mesh100_v",
+          "faces": "mesh100_f"
+        },
+        {
+          "id": "101",
+          "name": "upper_leg_right / xl330",
+          "kind": "robot",
+          "parent": "upper_leg_right",
+          "region": "legs",
+          "layer": "surface",
+          "vertices": "pose0_mesh101_v",
+          "faces": "mesh101_f"
+        },
+        {
+          "id": "102",
+          "name": "upper_leg_right / seeed_bearing__configuration__22x16x4",
+          "kind": "robot",
+          "parent": "upper_leg_right",
+          "region": "legs",
+          "layer": "surface",
+          "vertices": "pose0_mesh102_v",
+          "faces": "mesh102_f"
+        },
+        {
+          "id": "103",
+          "name": "upper_leg_right / upper_leg_rigidity_plate",
+          "kind": "robot",
+          "parent": "upper_leg_right",
+          "region": "legs",
+          "layer": "surface",
+          "vertices": "pose0_mesh103_v",
+          "faces": "mesh103_f"
+        },
+        {
+          "id": "104",
+          "name": "upper_leg_right / upper_leg_right",
+          "kind": "robot",
+          "parent": "upper_leg_right",
+          "region": "legs",
+          "layer": "surface",
+          "vertices": "pose0_mesh104_v",
+          "faces": "mesh104_f"
+        },
+        {
+          "id": "105",
+          "name": "upper_leg_right / xl330",
+          "kind": "robot",
+          "parent": "upper_leg_right",
+          "region": "legs",
+          "layer": "surface",
+          "vertices": "pose0_mesh105_v",
+          "faces": "mesh105_f"
+        },
+        {
+          "id": "106",
+          "name": "leg_2 / xl330",
+          "kind": "robot",
+          "parent": "leg_2",
+          "region": "legs",
+          "layer": "surface",
+          "vertices": "pose0_mesh106_v",
+          "faces": "mesh106_f"
+        },
+        {
+          "id": "107",
+          "name": "leg_2 / leg",
+          "kind": "robot",
+          "parent": "leg_2",
+          "region": "legs",
+          "layer": "surface",
+          "vertices": "pose0_mesh107_v",
+          "faces": "mesh107_f"
+        },
+        {
+          "id": "109",
+          "name": "ankle_right / ankle_right",
+          "kind": "robot",
+          "parent": "ankle_right",
+          "region": "legs",
+          "layer": "surface",
+          "vertices": "pose0_mesh109_v",
+          "faces": "mesh109_f"
+        },
+        {
+          "id": "110",
+          "name": "ankle_right / sole_right",
+          "kind": "robot",
+          "parent": "ankle_right",
+          "region": "legs",
+          "layer": "surface",
+          "vertices": "pose0_mesh110_v",
+          "faces": "mesh110_f"
+        },
+        {
+          "id": "112",
+          "name": "ankle_right / seeed_bearing__configuration_default",
+          "kind": "robot",
+          "parent": "ankle_right",
+          "region": "legs",
+          "layer": "surface",
+          "vertices": "pose0_mesh112_v",
+          "faces": "mesh112_f"
+        },
+        {
+          "id": "113",
+          "name": "ankle_right / foot_right",
+          "kind": "robot",
+          "parent": "ankle_right",
+          "region": "legs",
+          "layer": "surface",
+          "vertices": "pose0_mesh113_v",
+          "faces": "mesh113_f"
+        },
+        {
+          "id": "114",
+          "name": "右脚套 · 脚底 · 软黑胶",
+          "kind": "shell",
+          "parent": "editor_part_0edc36793e3371cc19d044549e6695d5",
+          "region": "legs",
+          "layer": "surface",
+          "vertices": "pose0_mesh114_v",
+          "faces": "mesh114_f"
+        },
+        {
+          "id": "116",
+          "name": "右脚套 · 脚套 · 蜜桃绒",
+          "kind": "shell",
+          "parent": "editor_part_71a38e62552d844a9cc42e5d178a68ea",
+          "region": "legs",
+          "layer": "surface",
+          "vertices": "pose0_mesh116_v",
+          "faces": "mesh116_f"
+        },
+        {
+          "id": "118",
+          "name": "右脚套 · 脚绒 · 柔蜜桃",
+          "kind": "shell",
+          "parent": "editor_part_a8c04437a7b8229457511334b981299a",
+          "region": "legs",
+          "layer": "surface",
+          "vertices": "pose0_mesh118_v",
+          "faces": "mesh118_f"
+        },
+        {
+          "id": "120",
+          "name": "身体外壳 · 绒毛 · 奶黄色",
+          "kind": "shell",
+          "parent": "editor_part_75537b417925b58d2323724ab251749c",
+          "region": "torso",
+          "layer": "surface",
+          "vertices": "pose0_mesh120_v",
+          "faces": "mesh120_f"
+        },
+        {
+          "id": "124",
+          "name": "身体外壳 · 绒毛 · 奶油脸颊",
+          "kind": "shell",
+          "parent": "editor_part_a2908e7ce0bea97eb572bedfb40dc6aa",
+          "region": "torso",
+          "layer": "surface",
+          "vertices": "pose0_mesh124_v",
+          "faces": "mesh124_f"
+        },
+        {
+          "id": "126",
+          "name": "身体外壳 · 鲨鱼帽 · 灰绒布",
+          "kind": "shell",
+          "parent": "editor_part_5cb1a5a649589a0b6cc6c3fb8e63905c",
+          "region": "torso",
+          "layer": "surface",
+          "vertices": "pose0_mesh126_v",
+          "faces": "mesh126_f"
+        }
+      ]
+    }
+  ]
+}

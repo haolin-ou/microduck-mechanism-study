@@ -1,0 +1,22 @@
+{
+  "scale": 1.05,
+  "translation_mm": [
+    7.759936792685934,
+    0.0,
+    -35.12606451711721
+  ],
+  "body_center_mm": [
+    -4.840063207314065,
+    0.0,
+    91.92393548288278
+  ],
+  "body_bounds_z_mm": [
+    8.427935482882788,
+    175.41993548288278
+  ],
+  "target": "all torso plus non-ankle leg surfaces above reference z45mm across22poses",
+  "margin_mm": 2,
+  "optimizer_success": true,
+  "minimum_constraint": 0.08966055377665949,
+  "target_hull_vertices": 3076
+}

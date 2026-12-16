@@ -1,0 +1,21 @@
+{
+  "source_unchanged": true,
+  "parts": 24,
+  "actuators": 14,
+  "shell_mass_g": 0,
+  "original_dynamics_identical": true,
+  "robot_mass_g": 737.2431799999999,
+  "size_mm": [
+    253.620262163408,
+    248.89857344427608,
+    375.9253806131229
+  ],
+  "walk_displacement_m": [
+    0.5164835066744654,
+    0.20899075015390947
+  ],
+  "grasp_pickup": true,
+  "grasp_head_turn": true,
+  "grasp_walking": true,
+  "carry_upright": 0.9947009766851227
+}

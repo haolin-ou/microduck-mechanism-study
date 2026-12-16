@@ -1,0 +1,50 @@
+{
+  "ankle_left": {
+    "offset_mm": 1,
+    "method": "518 supporting planes of motion convex envelope, each offset outward 1 mm; conservative superset of exact offset convex hull",
+    "source_points": 1178055,
+    "vertices": 1032,
+    "faces": 2060,
+    "bounds_mm": [
+      [
+        -44.24914277577642,
+        20.220762636145455,
+        1.999999208513838
+      ],
+      [
+        35.01592735193764,
+        68.72892868587604,
+        79.82907029011338
+      ]
+    ],
+    "source_robot_parents": [
+      "ankle_left",
+      "leg",
+      "upper_leg_left"
+    ]
+  },
+  "ankle_right": {
+    "offset_mm": 1,
+    "method": "518 supporting planes of motion convex envelope, each offset outward 1 mm; conservative superset of exact offset convex hull",
+    "source_points": 1185021,
+    "vertices": 1032,
+    "faces": 2060,
+    "bounds_mm": [
+      [
+        -38.396315485239,
+        -68.65451888692145,
+        1.99999980692672
+      ],
+      [
+        35.01593476800506,
+        -20.220541272434637,
+        78.98067914209649
+      ]
+    ],
+    "source_robot_parents": [
+      "ankle_right",
+      "leg_2",
+      "upper_leg_right"
+    ]
+  }
+}

@@ -1,0 +1,384 @@
+[
+  {
+    "path": "artifacts/shell-fit/build_wrapped_blend.py",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/build_wrapped_blend.py",
+    "source_sha256": "065679273270153f578bae582dc193b60552dca4097f86c12d6dab302fa31656",
+    "published_sha256": "065679273270153f578bae582dc193b60552dca4097f86c12d6dab302fa31656",
+    "bytes": 5256,
+    "changes": []
+  },
+  {
+    "path": "artifacts/shell-fit/capture_wrapped.py",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/capture_wrapped.py",
+    "source_sha256": "1ab4e2e72bb8ce0213cbfd6f4423303effcdcf71a837585d8b0067886e9d5036",
+    "published_sha256": "1ab4e2e72bb8ce0213cbfd6f4423303effcdcf71a837585d8b0067886e9d5036",
+    "bytes": 1359,
+    "changes": []
+  },
+  {
+    "path": "artifacts/shell-fit/check_integrated_fast.py",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/check_integrated_fast.py",
+    "source_sha256": "f6206ee8e3c5594d8d7bfde8f44c3f2953a2717b04251baf7217edb7bfaf3d13",
+    "published_sha256": "f6206ee8e3c5594d8d7bfde8f44c3f2953a2717b04251baf7217edb7bfaf3d13",
+    "bytes": 1616,
+    "changes": []
+  },
+  {
+    "path": "artifacts/shell-fit/feet_aperture.py",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/feet_aperture.py",
+    "source_sha256": "05b6580967ed0c0aac4e548faba796684a9875342530403fb91fdb8705e9f331",
+    "published_sha256": "05b6580967ed0c0aac4e548faba796684a9875342530403fb91fdb8705e9f331",
+    "bytes": 800,
+    "changes": []
+  },
+  {
+    "path": "artifacts/shell-fit/feet_boolean.py",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/feet_boolean.py",
+    "source_sha256": "e2f31260a5a2879dcdad871c1a5a5a1fa30c77232289521f79fff6283af8bdfa",
+    "published_sha256": "e2f31260a5a2879dcdad871c1a5a5a1fa30c77232289521f79fff6283af8bdfa",
+    "bytes": 3625,
+    "changes": []
+  },
+  {
+    "path": "artifacts/shell-fit/feet_clearance.py",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/feet_clearance.py",
+    "source_sha256": "3bbcf8a79bfa688cdd22fad392dc3e576a440f1a6436a4cd26926098d0c479ef",
+    "published_sha256": "3bbcf8a79bfa688cdd22fad392dc3e576a440f1a6436a4cd26926098d0c479ef",
+    "bytes": 1647,
+    "changes": []
+  },
+  {
+    "path": "artifacts/shell-fit/feet_coverage_verify.py",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/feet_coverage_verify.py",
+    "source_sha256": "7a4b62f0deb0acd5b0c031421aff0fc30fe411bac1a2848f1b95772e37bc05cb",
+    "published_sha256": "7a4b62f0deb0acd5b0c031421aff0fc30fe411bac1a2848f1b95772e37bc05cb",
+    "bytes": 1512,
+    "changes": []
+  },
+  {
+    "path": "artifacts/shell-fit/feet_delivery.py",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/feet_delivery.py",
+    "source_sha256": "4716ef11d946ad33ef3b1a93548e2a83abb6454ca29a6b883bc378023301fba9",
+    "published_sha256": "4716ef11d946ad33ef3b1a93548e2a83abb6454ca29a6b883bc378023301fba9",
+    "bytes": 2786,
+    "changes": []
+  },
+  {
+    "path": "artifacts/shell-fit/feet_fitted_validate.py",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/feet_fitted_validate.py",
+    "source_sha256": "3f9de21ac296124614d01e9f430ed8030c5fefa34710d3b54e1b35026f30ed2f",
+    "published_sha256": "3f9de21ac296124614d01e9f430ed8030c5fefa34710d3b54e1b35026f30ed2f",
+    "bytes": 2475,
+    "changes": []
+  },
+  {
+    "path": "artifacts/shell-fit/feet_keepout.py",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/feet_keepout.py",
+    "source_sha256": "d5bd1d5a8adc39cf179bcbe92fbbd583e38e2432f6f76dcbf06f163ab826b2aa",
+    "published_sha256": "d5bd1d5a8adc39cf179bcbe92fbbd583e38e2432f6f76dcbf06f163ab826b2aa",
+    "bytes": 1914,
+    "changes": []
+  },
+  {
+    "path": "artifacts/shell-fit/feet_motion_check.py",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/feet_motion_check.py",
+    "source_sha256": "273c61c9623aa2680a0ae5c6ffee7201bf78c992ffca0c69ce4becb5d5657858",
+    "published_sha256": "273c61c9623aa2680a0ae5c6ffee7201bf78c992ffca0c69ce4becb5d5657858",
+    "bytes": 4245,
+    "changes": []
+  },
+  {
+    "path": "artifacts/shell-fit/feet_outer_coverage.py",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/feet_outer_coverage.py",
+    "source_sha256": "2cc8363e935699b26eb91cd13aa003b0f56815b20ce78e49796f1e9433cb2b9e",
+    "published_sha256": "2cc8363e935699b26eb91cd13aa003b0f56815b20ce78e49796f1e9433cb2b9e",
+    "bytes": 1375,
+    "changes": []
+  },
+  {
+    "path": "artifacts/shell-fit/feet_outer_coverage2.py",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/feet_outer_coverage2.py",
+    "source_sha256": "3a655392250e96efdd5a11b46f84d6e323b75cff3a63315b6d9985dd67ca3707",
+    "published_sha256": "3a655392250e96efdd5a11b46f84d6e323b75cff3a63315b6d9985dd67ca3707",
+    "bytes": 1369,
+    "changes": []
+  },
+  {
+    "path": "artifacts/shell-fit/feet_outer_coverage_final.py",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/feet_outer_coverage_final.py",
+    "source_sha256": "696b7947bbc91de3c11e7cc9b96d4db432bda54010417a99454de8983333b4f0",
+    "published_sha256": "696b7947bbc91de3c11e7cc9b96d4db432bda54010417a99454de8983333b4f0",
+    "bytes": 1580,
+    "changes": []
+  },
+  {
+    "path": "artifacts/shell-fit/feet_outer_patch.py",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/feet_outer_patch.py",
+    "source_sha256": "1822ed05752bf9c0ddc03a46920615437a48848292d329a199b3d76e4385806b",
+    "published_sha256": "1822ed05752bf9c0ddc03a46920615437a48848292d329a199b3d76e4385806b",
+    "bytes": 1168,
+    "changes": []
+  },
+  {
+    "path": "artifacts/shell-fit/feet_outer_proof.py",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/feet_outer_proof.py",
+    "source_sha256": "b0e8a7e2db42374c03632da1c6bd4487cf86df2f22a9bca5ca4e14e916630eae",
+    "published_sha256": "b0e8a7e2db42374c03632da1c6bd4487cf86df2f22a9bca5ca4e14e916630eae",
+    "bytes": 2906,
+    "changes": []
+  },
+  {
+    "path": "artifacts/shell-fit/feet_safe_volume.py",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/feet_safe_volume.py",
+    "source_sha256": "92ccd2c9a9ab98cfe6cec0c921ed01ab4d2d7a39849e82d901920ad1d24bb2f2",
+    "published_sha256": "92ccd2c9a9ab98cfe6cec0c921ed01ab4d2d7a39849e82d901920ad1d24bb2f2",
+    "bytes": 1081,
+    "changes": []
+  },
+  {
+    "path": "artifacts/shell-fit/feet_scan.py",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/feet_scan.py",
+    "source_sha256": "a70a1b810301a9434a0a8b88032b07da918fe8a669b52030140c745fef013bd4",
+    "published_sha256": "a70a1b810301a9434a0a8b88032b07da918fe8a669b52030140c745fef013bd4",
+    "bytes": 2436,
+    "changes": []
+  },
+  {
+    "path": "artifacts/shell-fit/filter_fur.py",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/filter_fur.py",
+    "source_sha256": "83e75cebfa235f45c6f5fff746a8989eb203cdd882884cd7212b9a54d3092202",
+    "published_sha256": "83e75cebfa235f45c6f5fff746a8989eb203cdd882884cd7212b9a54d3092202",
+    "bytes": 2312,
+    "changes": []
+  },
+  {
+    "path": "artifacts/shell-fit/head_apply_boolean.py",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/head_apply_boolean.py",
+    "source_sha256": "d35a67ecc2043af95cd1b1acc8c02f9992fe51418e472199e85bf54cf3dde832",
+    "published_sha256": "d35a67ecc2043af95cd1b1acc8c02f9992fe51418e472199e85bf54cf3dde832",
+    "bytes": 3381,
+    "changes": []
+  },
+  {
+    "path": "artifacts/shell-fit/head_diagnostic.py",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/head_diagnostic.py",
+    "source_sha256": "37673230c754d792978e4434bf730de7421ada636904922da1875d1371844aac",
+    "published_sha256": "37673230c754d792978e4434bf730de7421ada636904922da1875d1371844aac",
+    "bytes": 5054,
+    "changes": []
+  },
+  {
+    "path": "artifacts/shell-fit/head_fit_analyze.py",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/head_fit_analyze.py",
+    "source_sha256": "54da5495a339c12a0fd2c52a3990ffa04fec165f45e6415308dbe12f10da2eaa",
+    "published_sha256": "54da5495a339c12a0fd2c52a3990ffa04fec165f45e6415308dbe12f10da2eaa",
+    "bytes": 5182,
+    "changes": []
+  },
+  {
+    "path": "artifacts/shell-fit/head_prepare_cutters.py",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/head_prepare_cutters.py",
+    "source_sha256": "57a13a11fbe0bf8e5c35edb20b52658a77ad1262298ff52e4b5a6a7c10ecfe5e",
+    "published_sha256": "57a13a11fbe0bf8e5c35edb20b52658a77ad1262298ff52e4b5a6a7c10ecfe5e",
+    "bytes": 2198,
+    "changes": []
+  },
+  {
+    "path": "artifacts/shell-fit/integrate_fit.py",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/integrate_fit.py",
+    "source_sha256": "8946f42084c8ce8fa4d381d5da87b6e0515e3f8ce181c1ed52f0c64a5ea9dad0",
+    "published_sha256": "8946f42084c8ce8fa4d381d5da87b6e0515e3f8ce181c1ed52f0c64a5ea9dad0",
+    "bytes": 5990,
+    "changes": []
+  },
+  {
+    "path": "artifacts/shell-fit/leg_sleeves_build.py",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/leg_sleeves_build.py",
+    "source_sha256": "00ae53dbc43a425f85ecbf29f0288d5afab4f51fd31b5c864d6b84d47d80541a",
+    "published_sha256": "00ae53dbc43a425f85ecbf29f0288d5afab4f51fd31b5c864d6b84d47d80541a",
+    "bytes": 2484,
+    "changes": []
+  },
+  {
+    "path": "artifacts/shell-fit/leg_sleeves_coverage.py",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/leg_sleeves_coverage.py",
+    "source_sha256": "448951e7a504cf9de16c2354616d02f3faa2ecd0d68dea4d5221533d892c32b2",
+    "published_sha256": "448951e7a504cf9de16c2354616d02f3faa2ecd0d68dea4d5221533d892c32b2",
+    "bytes": 2056,
+    "changes": []
+  },
+  {
+    "path": "artifacts/shell-fit/leg_sleeves_known_gap.py",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/leg_sleeves_known_gap.py",
+    "source_sha256": "52f2b4e14b5631512bf31add4f549cdd2e95df7884b1400c79888945f6f123a5",
+    "published_sha256": "52f2b4e14b5631512bf31add4f549cdd2e95df7884b1400c79888945f6f123a5",
+    "bytes": 869,
+    "changes": []
+  },
+  {
+    "path": "artifacts/shell-fit/leg_sleeves_known_gap_regions.py",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/leg_sleeves_known_gap_regions.py",
+    "source_sha256": "9f0985c4e640930f27bb293523abb8b44ba160ca3b20c79830973e8db85a177e",
+    "published_sha256": "9f0985c4e640930f27bb293523abb8b44ba160ca3b20c79830973e8db85a177e",
+    "bytes": 1819,
+    "changes": []
+  },
+  {
+    "path": "artifacts/shell-fit/leg_sleeves_prepare.py",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/leg_sleeves_prepare.py",
+    "source_sha256": "d8a6bfd013ad3cceae8c63fee2925ae9e926048b6fe0c8b05e60b5686ff9bed7",
+    "published_sha256": "d8a6bfd013ad3cceae8c63fee2925ae9e926048b6fe0c8b05e60b5686ff9bed7",
+    "bytes": 2899,
+    "changes": []
+  },
+  {
+    "path": "artifacts/shell-fit/leg_sleeves_validate.py",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/leg_sleeves_validate.py",
+    "source_sha256": "70e0936a959845e3b49bdce42695ff3019626731cb6c1fda03c9d4dfdfd9ee37",
+    "published_sha256": "70e0936a959845e3b49bdce42695ff3019626731cb6c1fda03c9d4dfdfd9ee37",
+    "bytes": 3007,
+    "changes": []
+  },
+  {
+    "path": "artifacts/shell-fit/local_seams.py",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/local_seams.py",
+    "source_sha256": "1287d85d3f10c16a23a6255d5c13e8181185f2fbec6add3fc2536e3ba50ae544",
+    "published_sha256": "1287d85d3f10c16a23a6255d5c13e8181185f2fbec6add3fc2536e3ba50ae544",
+    "bytes": 3555,
+    "changes": []
+  },
+  {
+    "path": "artifacts/shell-fit/local_seams_test.py",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/local_seams_test.py",
+    "source_sha256": "b6a354d45d1d8ec8448f23d4606a2afb5449f6628e8dc863c4d8ef3c068c87bd",
+    "published_sha256": "b6a354d45d1d8ec8448f23d4606a2afb5449f6628e8dc863c4d8ef3c068c87bd",
+    "bytes": 3493,
+    "changes": []
+  },
+  {
+    "path": "artifacts/shell-fit/neck_sleeve_build.py",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/neck_sleeve_build.py",
+    "source_sha256": "6e747e596282a406e24d4d9fd419a2a2277134bcb366705d424c20e7f4dc756b",
+    "published_sha256": "6e747e596282a406e24d4d9fd419a2a2277134bcb366705d424c20e7f4dc756b",
+    "bytes": 2710,
+    "changes": []
+  },
+  {
+    "path": "artifacts/shell-fit/neck_sleeve_build_compact.py",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/neck_sleeve_build_compact.py",
+    "source_sha256": "fd812f3d8a9ae2fc758e091cfed54934115b34a32a46944bfbea4f7438dea815",
+    "published_sha256": "fd812f3d8a9ae2fc758e091cfed54934115b34a32a46944bfbea4f7438dea815",
+    "bytes": 2744,
+    "changes": []
+  },
+  {
+    "path": "artifacts/shell-fit/neck_sleeve_validate.py",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/neck_sleeve_validate.py",
+    "source_sha256": "18cdeebdab7ca73bea31e136dec5721efe810da490c931ab259e9631e0424efd",
+    "published_sha256": "18cdeebdab7ca73bea31e136dec5721efe810da490c931ab259e9631e0424efd",
+    "bytes": 4449,
+    "changes": []
+  },
+  {
+    "path": "artifacts/shell-fit/neck_sleeve_validate_compact.py",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/neck_sleeve_validate_compact.py",
+    "source_sha256": "b5a6eb2fc8f1bee3a8e465686ca006689234713cf3a81c4f6cafffdd26da62c7",
+    "published_sha256": "b5a6eb2fc8f1bee3a8e465686ca006689234713cf3a81c4f6cafffdd26da62c7",
+    "bytes": 4468,
+    "changes": []
+  },
+  {
+    "path": "artifacts/shell-fit/prepare_fit.py",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/prepare_fit.py",
+    "source_sha256": "82055d31addfef1861cb541a36c89336f44e789c112f32ddca50827d07c57675",
+    "published_sha256": "82055d31addfef1861cb541a36c89336f44e789c112f32ddca50827d07c57675",
+    "bytes": 1289,
+    "changes": []
+  },
+  {
+    "path": "artifacts/shell-fit/torso_add_clearances.py",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/torso_add_clearances.py",
+    "source_sha256": "35e8a00ca44570292e48c90f266dc1c7d7c930ac408005309290d3c2cd7bace9",
+    "published_sha256": "35e8a00ca44570292e48c90f266dc1c7d7c930ac408005309290d3c2cd7bace9",
+    "bytes": 2123,
+    "changes": []
+  },
+  {
+    "path": "artifacts/shell-fit/torso_apply_boolean.py",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/torso_apply_boolean.py",
+    "source_sha256": "b1dd8394c8499d515e14813b30a430da2f90ff8272223c9ab13979685a14fee3",
+    "published_sha256": "b1dd8394c8499d515e14813b30a430da2f90ff8272223c9ab13979685a14fee3",
+    "bytes": 3421,
+    "changes": []
+  },
+  {
+    "path": "artifacts/shell-fit/torso_fit.py",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/torso_fit.py",
+    "source_sha256": "0c246c184dd4cebfe4764bf4fdee4b8ad5305095ccd2c8699d8ec651f027719b",
+    "published_sha256": "0c246c184dd4cebfe4764bf4fdee4b8ad5305095ccd2c8699d8ec651f027719b",
+    "bytes": 2006,
+    "changes": []
+  },
+  {
+    "path": "artifacts/shell-fit/torso_joint_boolean.py",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/torso_joint_boolean.py",
+    "source_sha256": "1bdc5ee9073694b4b646caf861efab329993dc360291a8c5022caa9e8dc5362a",
+    "published_sha256": "1bdc5ee9073694b4b646caf861efab329993dc360291a8c5022caa9e8dc5362a",
+    "bytes": 3427,
+    "changes": []
+  },
+  {
+    "path": "artifacts/shell-fit/torso_prepare.py",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/torso_prepare.py",
+    "source_sha256": "bb9a5c33cb34a2ed0ba1b23a21a2339b9fd9a17cf7829ed354413958ed305256",
+    "published_sha256": "bb9a5c33cb34a2ed0ba1b23a21a2339b9fd9a17cf7829ed354413958ed305256",
+    "bytes": 2174,
+    "changes": []
+  },
+  {
+    "path": "artifacts/shell-fit/verify_native.py",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/verify_native.py",
+    "source_sha256": "afe1241bf5e57511be7fd93c0a7401614d8fb539ebd203fed7b77766206cafec",
+    "published_sha256": "afe1241bf5e57511be7fd93c0a7401614d8fb539ebd203fed7b77766206cafec",
+    "bytes": 1799,
+    "changes": []
+  },
+  {
+    "path": "artifacts/shell-fit/verify_wrapped.py",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/verify_wrapped.py",
+    "source_sha256": "9556cfe50cce3cd3603bea45954946f50da5672071f3be6cdb5b022c157749b0",
+    "published_sha256": "9556cfe50cce3cd3603bea45954946f50da5672071f3be6cdb5b022c157749b0",
+    "bytes": 1124,
+    "changes": []
+  },
+  {
+    "path": "evidence/historical-shell-reports/baseline.json",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-inspection/shell-check-20261014-180659-d71acf/report.json",
+    "source_sha256": "40f6b03cff21815972e43c37de6817b722a55087e8c2bb40c09f893fde46eded",
+    "published_sha256": "573ff0ee9bbeb377fe8273ce939afd14e7c9c4329280de975134ac128f3f6961",
+    "bytes": 14470353,
+    "changes": [
+      "Replaced two private path fields with artifact basenames; normalized JSON formatting"
+    ]
+  },
+  {
+    "path": "evidence/historical-shell-reports/proportional.json",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-inspection/proportional-report.json",
+    "source_sha256": "b5861f5413270a5c0265617923a6659f41ad9d4b051d2a99bd76e03a119adb00",
+    "published_sha256": "ef9d9c6c309e1128105aa32a219d68ce67e4f010d0d175ac94af7adcd3af9fc8",
+    "bytes": 12239688,
+    "changes": [
+      "Replaced two private path fields with artifact basenames; normalized JSON formatting"
+    ]
+  },
+  {
+    "path": "evidence/historical-shell-reports/wrapped.json",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/wrapped-report.json",
+    "source_sha256": "b91975e633f2cf6eb11eacbd30b2345047bdd7f5b574e05c67b552ff53b2965d",
+    "published_sha256": "88692fdae7e7a0b57d10c4614d816f9f564329adb0edaa733187e0e4d4cb7b09",
+    "bytes": 10030125,
+    "changes": [
+      "Replaced two private path fields with artifact basenames; normalized JSON formatting"
+    ]
+  }
+]

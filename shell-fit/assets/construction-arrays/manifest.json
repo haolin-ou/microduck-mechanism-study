@@ -1,0 +1,1134 @@
+[
+  {
+    "path": "feet_keepout.npz",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/feet_keepout.npz",
+    "source_sha256": "dc03826d97b1e26d5645bf2ff680cf91deee2492117aa25199e5cdeadead0fc7",
+    "published_sha256": "dc03826d97b1e26d5645bf2ff680cf91deee2492117aa25199e5cdeadead0fc7",
+    "bytes": 63868,
+    "units": "mm",
+    "generator": "artifacts/shell-fit/feet_keepout.py",
+    "meshes": [
+      {
+        "vertices_key": "ankle_left_v",
+        "faces_key": "ankle_left_f",
+        "vertices": 1032,
+        "triangles": 2060,
+        "bounds": [
+          [
+            -44.24914277577642,
+            20.220762636145455,
+            1.999999208513838
+          ],
+          [
+            35.01592735193764,
+            68.72892868587604,
+            79.82907029011338
+          ]
+        ]
+      },
+      {
+        "vertices_key": "ankle_right_v",
+        "faces_key": "ankle_right_f",
+        "vertices": 1032,
+        "triangles": 2060,
+        "bounds": [
+          [
+            -38.396315485239,
+            -68.65451888692145,
+            1.99999980692672
+          ],
+          [
+            35.01593476800506,
+            -20.220541272434637,
+            78.98067914209649
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "path": "feet_outer_patch.npz",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/feet_outer_patch.npz",
+    "source_sha256": "e895d0f35d87585f38726b306fbb8bbcafbe50515fcc1a46085b25a0681ac739",
+    "published_sha256": "e895d0f35d87585f38726b306fbb8bbcafbe50515fcc1a46085b25a0681ac739",
+    "bytes": 70595,
+    "units": "mm",
+    "generator": "artifacts/shell-fit/feet_outer_patch.py",
+    "meshes": [
+      {
+        "vertices_key": "ankle_left_v",
+        "faces_key": "ankle_left_f",
+        "vertices": 572,
+        "triangles": 1140,
+        "bounds": [
+          [
+            -22.484079360961914,
+            18.720766067504883,
+            11.0
+          ],
+          [
+            36.51591873168946,
+            64.91955947875977,
+            23.927467346191406
+          ]
+        ]
+      },
+      {
+        "vertices_key": "ankle_left_sole_v",
+        "faces_key": "ankle_left_sole_f",
+        "vertices": 576,
+        "triangles": 1148,
+        "bounds": [
+          [
+            -22.484079360961918,
+            18.72076606750488,
+            0.4999999999999991
+          ],
+          [
+            36.51591873168945,
+            64.91955947875977,
+            12.5
+          ]
+        ]
+      },
+      {
+        "vertices_key": "ankle_right_v",
+        "faces_key": "ankle_right_f",
+        "vertices": 576,
+        "triangles": 1148,
+        "bounds": [
+          [
+            -22.484079360961914,
+            -64.92222213745117,
+            11.0
+          ],
+          [
+            36.51591873168945,
+            -18.720544815063477,
+            23.927467346191406
+          ]
+        ]
+      },
+      {
+        "vertices_key": "ankle_right_sole_v",
+        "faces_key": "ankle_right_sole_f",
+        "vertices": 576,
+        "triangles": 1148,
+        "bounds": [
+          [
+            -22.484079360961914,
+            -64.92222213745117,
+            0.5000004768371573
+          ],
+          [
+            36.51591873168945,
+            -18.72054481506347,
+            12.500000000000002
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "path": "feet_outer_proof_meshes.npz",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/feet_outer_proof_meshes.npz",
+    "source_sha256": "88335b28519d974c3e05fed522cdeea8d198dd605f619f44350d4e716f2163f2",
+    "published_sha256": "88335b28519d974c3e05fed522cdeea8d198dd605f619f44350d4e716f2163f2",
+    "bytes": 229609,
+    "units": "mm",
+    "generator": "artifacts/shell-fit/feet_outer_proof.py",
+    "meshes": [
+      {
+        "vertices_key": "ankle_left_v",
+        "faces_key": "ankle_left_f",
+        "vertices": 7032,
+        "triangles": 14066,
+        "bounds": [
+          [
+            -44.41997528076172,
+            1.0,
+            6.4509158619330265e-06
+          ],
+          [
+            86.62001037597656,
+            95.02999114990234,
+            60.48001480102539
+          ]
+        ]
+      },
+      {
+        "vertices_key": "ankle_right_v",
+        "faces_key": "ankle_right_f",
+        "vertices": 7005,
+        "triangles": 14019,
+        "bounds": [
+          [
+            -44.41997528076172,
+            -95.03001403808594,
+            6.124952960817609e-06
+          ],
+          [
+            86.62001037597656,
+            -1.0,
+            60.48001480102539
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "path": "feet_safe_volume.npz",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/feet_safe_volume.npz",
+    "source_sha256": "f330d2e03e8fec1f3c4f5b0160d811060f701fc3ff10d3f8dac94f6c772af7f5",
+    "published_sha256": "f330d2e03e8fec1f3c4f5b0160d811060f701fc3ff10d3f8dac94f6c772af7f5",
+    "bytes": 1893,
+    "units": "mm",
+    "generator": "artifacts/shell-fit/feet_safe_volume.py",
+    "meshes": [
+      {
+        "vertices_key": "ankle_left_v",
+        "faces_key": "ankle_left_f",
+        "vertices": 26,
+        "triangles": 48,
+        "bounds": [
+          [
+            -200.00000000000003,
+            0.9999999999999432,
+            -7.105427357601002e-15
+          ],
+          [
+            200.00000000000003,
+            200.0,
+            200.0
+          ]
+        ]
+      },
+      {
+        "vertices_key": "ankle_right_v",
+        "faces_key": "ankle_right_f",
+        "vertices": 20,
+        "triangles": 36,
+        "bounds": [
+          [
+            -200.00000000000003,
+            -200.0,
+            -7.105427357601002e-15
+          ],
+          [
+            200.00000000000003,
+            -0.9999999999999005,
+            200.00000000000003
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "path": "head_cutters.npz",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/head_cutters.npz",
+    "source_sha256": "3a0153f6d89a52c7b0a06222243bfee191ffeeffbb6c3106e845ee8fe9e6dec8",
+    "published_sha256": "3a0153f6d89a52c7b0a06222243bfee191ffeeffbb6c3106e845ee8fe9e6dec8",
+    "bytes": 108228,
+    "units": "metres",
+    "generator": "artifacts/shell-fit/head_prepare_cutters.py",
+    "meshes": [
+      {
+        "vertices_key": "head_cavity_v",
+        "faces_key": "head_cavity_f",
+        "vertices": 1280,
+        "triangles": 2556,
+        "bounds": [
+          [
+            -0.04950261630833521,
+            -0.04788148257352059,
+            0.21333334212331598
+          ],
+          [
+            0.07718741764999525,
+            0.04788155464734311,
+            0.27661580768095284
+          ]
+        ]
+      },
+      {
+        "vertices_key": "neck_sweep_v",
+        "faces_key": "neck_sweep_f",
+        "vertices": 1279,
+        "triangles": 2554,
+        "bounds": [
+          [
+            -0.011840940833552582,
+            -0.03451619941718155,
+            0.1374426022355847
+          ],
+          [
+            0.06004250917805305,
+            0.04031837482569719,
+            0.224876631605333
+          ]
+        ]
+      },
+      {
+        "vertices_key": "trunk_sweep_v",
+        "faces_key": "trunk_sweep_f",
+        "vertices": 1280,
+        "triangles": 2556,
+        "bounds": [
+          [
+            -0.0936264891514634,
+            -0.060432898052103036,
+            0.05235559875195804
+          ],
+          [
+            0.054753934350968515,
+            0.06531696107044453,
+            0.18571240184577373
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "path": "leg_sleeves_cutters.npz",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/leg_sleeves_cutters.npz",
+    "source_sha256": "7b55f873ad4875894b370c7f55c814ed07982e23bb6b9c4b1cccf654344b8535",
+    "published_sha256": "7b55f873ad4875894b370c7f55c814ed07982e23bb6b9c4b1cccf654344b8535",
+    "bytes": 548603,
+    "units": "mm",
+    "generator": "artifacts/shell-fit/leg_sleeves_prepare.py",
+    "meshes": [
+      {
+        "vertices_key": "upper_leg_left_outer_v",
+        "faces_key": "upper_leg_left_outer_f",
+        "vertices": 520,
+        "triangles": 1036,
+        "bounds": [
+          [
+            -41.72004895210263,
+            26.951124869569973,
+            37.16947914460782
+          ],
+          [
+            17.741990703344364,
+            71.82844119071952,
+            114.33474110364905
+          ]
+        ]
+      },
+      {
+        "vertices_key": "upper_leg_left_inner_v",
+        "faces_key": "upper_leg_left_inner_f",
+        "vertices": 520,
+        "triangles": 1036,
+        "bounds": [
+          [
+            -41.17004895210263,
+            34.13779339194291,
+            49.85332912206643
+          ],
+          [
+            17.191990703344366,
+            71.27844119071952,
+            113.78474110364905
+          ]
+        ]
+      },
+      {
+        "vertices_key": "upper_leg_left_cut_1_v",
+        "faces_key": "upper_leg_left_cut_1_f",
+        "vertices": 520,
+        "triangles": 1036,
+        "bounds": [
+          [
+            -7.178857266813907,
+            5.744719397119496,
+            112.25491847631919
+          ],
+          [
+            20.093255425418754,
+            31.75601378339514,
+            121.24954328289783
+          ]
+        ]
+      },
+      {
+        "vertices_key": "upper_leg_left_cut_4_v",
+        "faces_key": "upper_leg_left_cut_4_f",
+        "vertices": 520,
+        "triangles": 1036,
+        "bounds": [
+          [
+            -28.264370776731628,
+            -29.77306039991698,
+            114.9247250530996
+          ],
+          [
+            20.90804885451364,
+            36.536823662263686,
+            130.90542104554305
+          ]
+        ]
+      },
+      {
+        "vertices_key": "upper_leg_left_cut_5_v",
+        "faces_key": "upper_leg_left_cut_5_f",
+        "vertices": 520,
+        "triangles": 1036,
+        "bounds": [
+          [
+            -24.37273268446289,
+            5.440670577648008,
+            114.73762663642508
+          ],
+          [
+            23.87813222309061,
+            40.434044375012505,
+            147.36337846260938
+          ]
+        ]
+      },
+      {
+        "vertices_key": "upper_leg_left_cut_6_v",
+        "faces_key": "upper_leg_left_cut_6_f",
+        "vertices": 520,
+        "triangles": 1036,
+        "bounds": [
+          [
+            -43.82640589139244,
+            -27.499999344348957,
+            73.274850275945
+          ],
+          [
+            -5.671862017981233,
+            44.99180816535632,
+            164.61998254735136
+          ]
+        ]
+      },
+      {
+        "vertices_key": "upper_leg_left_cut_8_v",
+        "faces_key": "upper_leg_left_cut_8_f",
+        "vertices": 520,
+        "triangles": 1036,
+        "bounds": [
+          [
+            -55.19489614867362,
+            -19.558149814605763,
+            74.88022032961499
+          ],
+          [
+            -15.247489263961153,
+            38.29830227380053,
+            160.57963198764426
+          ]
+        ]
+      },
+      {
+        "vertices_key": "upper_leg_left_cut_13_v",
+        "faces_key": "upper_leg_left_cut_13_f",
+        "vertices": 520,
+        "triangles": 1036,
+        "bounds": [
+          [
+            -9.974444798610712,
+            5.148738354989536,
+            95.93286706858842
+          ],
+          [
+            20.455642513719308,
+            31.670242838992458,
+            120.7017774787979
+          ]
+        ]
+      },
+      {
+        "vertices_key": "upper_leg_left_cut_14_v",
+        "faces_key": "upper_leg_left_cut_14_f",
+        "vertices": 520,
+        "triangles": 1036,
+        "bounds": [
+          [
+            -10.458397627398687,
+            2.5560612023984106,
+            75.55472769742451
+          ],
+          [
+            21.976665582540676,
+            29.45258987273884,
+            114.89284621296501
+          ]
+        ]
+      },
+      {
+        "vertices_key": "upper_leg_left_cut_15_v",
+        "faces_key": "upper_leg_left_cut_15_f",
+        "vertices": 520,
+        "triangles": 1036,
+        "bounds": [
+          [
+            15.931565897836116,
+            5.952282017309692,
+            88.16394966381357
+          ],
+          [
+            24.456817309381677,
+            28.938156039940054,
+            116.08449699303443
+          ]
+        ]
+      },
+      {
+        "vertices_key": "upper_leg_left_cut_16_v",
+        "faces_key": "upper_leg_left_cut_16_f",
+        "vertices": 520,
+        "triangles": 1036,
+        "bounds": [
+          [
+            12.134396598085209,
+            1.54902854283222,
+            75.38976637183906
+          ],
+          [
+            21.722541970318968,
+            31.670933877457834,
+            120.8316690567953
+          ]
+        ]
+      },
+      {
+        "vertices_key": "upper_leg_left_cut_17_v",
+        "faces_key": "upper_leg_left_cut_17_f",
+        "vertices": 520,
+        "triangles": 1036,
+        "bounds": [
+          [
+            -7.250003428519376,
+            37.23710453510277,
+            89.32067877054207
+          ],
+          [
+            15.250007221038622,
+            43.58771769759147,
+            112.03334293342134
+          ]
+        ]
+      },
+      {
+        "vertices_key": "upper_leg_left_cut_18_v",
+        "faces_key": "upper_leg_left_cut_18_f",
+        "vertices": 520,
+        "triangles": 1036,
+        "bounds": [
+          [
+            -5.750005949354604,
+            7.404630312357753,
+            87.94393750821102
+          ],
+          [
+            29.579899544562075,
+            41.310114987874535,
+            114.92371786556505
+          ]
+        ]
+      },
+      {
+        "vertices_key": "upper_leg_left_cut_25_v",
+        "faces_key": "upper_leg_left_cut_25_f",
+        "vertices": 520,
+        "triangles": 1036,
+        "bounds": [
+          [
+            -28.615998591738276,
+            25.009755403998422,
+            17.57705508289498
+          ],
+          [
+            14.236384628177117,
+            38.20312797339052,
+            75.76360140883399
+          ]
+        ]
+      },
+      {
+        "vertices_key": "upper_leg_left_cut_27_v",
+        "faces_key": "upper_leg_left_cut_27_f",
+        "vertices": 520,
+        "triangles": 1036,
+        "bounds": [
+          [
+            -27.032119430072385,
+            27.73676641840772,
+            10.987857081376598
+          ],
+          [
+            21.984920381486262,
+            59.317512817742966,
+            58.36371161871273
+          ]
+        ]
+      },
+      {
+        "vertices_key": "upper_leg_left_cut_31_v",
+        "faces_key": "upper_leg_left_cut_31_f",
+        "vertices": 520,
+        "triangles": 1036,
+        "bounds": [
+          [
+            -22.404529172091234,
+            24.619025603652958,
+            16.348176700092885
+          ],
+          [
+            15.737334124674664,
+            30.159079989227248,
+            41.09444856232184
+          ]
+        ]
+      },
+      {
+        "vertices_key": "upper_leg_left_cut_32_v",
+        "faces_key": "upper_leg_left_cut_32_f",
+        "vertices": 520,
+        "triangles": 1036,
+        "bounds": [
+          [
+            -30.6121840995505,
+            22.05978440517549,
+            4.81456005239086
+          ],
+          [
+            31.791284907384348,
+            63.42108507691056,
+            42.86542183376605
+          ]
+        ]
+      },
+      {
+        "vertices_key": "upper_leg_right_outer_v",
+        "faces_key": "upper_leg_right_outer_f",
+        "vertices": 520,
+        "triangles": 1036,
+        "bounds": [
+          [
+            -41.72004895210263,
+            -71.82844119071953,
+            41.503793534221806
+          ],
+          [
+            17.741990703344378,
+            -27.20501802808561,
+            114.33474110364912
+          ]
+        ]
+      },
+      {
+        "vertices_key": "upper_leg_right_inner_v",
+        "faces_key": "upper_leg_right_inner_f",
+        "vertices": 520,
+        "triangles": 1036,
+        "bounds": [
+          [
+            -41.17004895210263,
+            -71.27844119071953,
+            49.853329122066484
+          ],
+          [
+            17.19199070334438,
+            -34.137793391942914,
+            113.78474110364913
+          ]
+        ]
+      },
+      {
+        "vertices_key": "upper_leg_right_cut_2_v",
+        "faces_key": "upper_leg_right_cut_2_f",
+        "vertices": 520,
+        "triangles": 1036,
+        "bounds": [
+          [
+            -54.16538887322547,
+            -40.60096127014873,
+            114.68976125488241
+          ],
+          [
+            39.647774600090244,
+            2.0283419938591436,
+            164.92848588367747
+          ]
+        ]
+      },
+      {
+        "vertices_key": "upper_leg_right_cut_4_v",
+        "faces_key": "upper_leg_right_cut_4_f",
+        "vertices": 520,
+        "triangles": 1036,
+        "bounds": [
+          [
+            -26.015359852804306,
+            -32.3942973055949,
+            114.74555103342435
+          ],
+          [
+            21.440602945972305,
+            29.839772069773616,
+            126.65404630266728
+          ]
+        ]
+      },
+      {
+        "vertices_key": "upper_leg_right_cut_6_v",
+        "faces_key": "upper_leg_right_cut_6_f",
+        "vertices": 520,
+        "triangles": 1036,
+        "bounds": [
+          [
+            -42.6749490847615,
+            -35.141283423078654,
+            73.27778797891054
+          ],
+          [
+            -8.684335498352393,
+            29.01775775069173,
+            162.36761773295217
+          ]
+        ]
+      },
+      {
+        "vertices_key": "upper_leg_right_cut_8_v",
+        "faces_key": "upper_leg_right_cut_8_f",
+        "vertices": 520,
+        "triangles": 1036,
+        "bounds": [
+          [
+            -54.88449202152857,
+            -27.89251936198864,
+            74.18939529922488
+          ],
+          [
+            -18.931701761207446,
+            23.242320499793507,
+            156.67911085664727
+          ]
+        ]
+      },
+      {
+        "vertices_key": "upper_leg_right_cut_12_v",
+        "faces_key": "upper_leg_right_cut_12_f",
+        "vertices": 520,
+        "triangles": 1036,
+        "bounds": [
+          [
+            -7.359298352716144,
+            -30.09719530184887,
+            113.3359970713022
+          ],
+          [
+            18.804845267177765,
+            -5.4845934345290654,
+            121.19740141702997
+          ]
+        ]
+      },
+      {
+        "vertices_key": "upper_leg_right_cut_94_v",
+        "faces_key": "upper_leg_right_cut_94_f",
+        "vertices": 520,
+        "triangles": 1036,
+        "bounds": [
+          [
+            -10.031609139487824,
+            -30.468260962747788,
+            95.79100168904014
+          ],
+          [
+            19.130361215369057,
+            -5.045540359172815,
+            120.80290054443878
+          ]
+        ]
+      },
+      {
+        "vertices_key": "upper_leg_right_cut_95_v",
+        "faces_key": "upper_leg_right_cut_95_f",
+        "vertices": 520,
+        "triangles": 1036,
+        "bounds": [
+          [
+            -9.718618654070113,
+            -28.973801219332067,
+            76.1140606338837
+          ],
+          [
+            21.681746205234496,
+            -5.112385363300556,
+            114.98254600190234
+          ]
+        ]
+      },
+      {
+        "vertices_key": "upper_leg_right_cut_96_v",
+        "faces_key": "upper_leg_right_cut_96_f",
+        "vertices": 520,
+        "triangles": 1036,
+        "bounds": [
+          [
+            14.0052053761231,
+            -30.482438536800103,
+            76.39451410479647
+          ],
+          [
+            21.94451179133151,
+            -4.09101520951241,
+            120.96486886230849
+          ]
+        ]
+      },
+      {
+        "vertices_key": "upper_leg_right_cut_97_v",
+        "faces_key": "upper_leg_right_cut_97_f",
+        "vertices": 520,
+        "triangles": 1036,
+        "bounds": [
+          [
+            16.666608449932458,
+            -28.96417802371613,
+            89.66585618786137
+          ],
+          [
+            24.029112643886368,
+            -6.092888848059863,
+            116.28814064187542
+          ]
+        ]
+      },
+      {
+        "vertices_key": "upper_leg_right_cut_98_v",
+        "faces_key": "upper_leg_right_cut_98_f",
+        "vertices": 520,
+        "triangles": 1036,
+        "bounds": [
+          [
+            -5.74999997019765,
+            -41.31011326864128,
+            89.60722472840366
+          ],
+          [
+            29.57065246716304,
+            -7.568381852888852,
+            115.15233314246434
+          ]
+        ]
+      },
+      {
+        "vertices_key": "upper_leg_right_cut_100_v",
+        "faces_key": "upper_leg_right_cut_100_f",
+        "vertices": 520,
+        "triangles": 1036,
+        "bounds": [
+          [
+            -7.24999989485791,
+            -43.587720039779754,
+            89.32067877054213
+          ],
+          [
+            15.250000819944248,
+            -37.237101518506265,
+            112.03334081937692
+          ]
+        ]
+      },
+      {
+        "vertices_key": "upper_leg_right_cut_106_v",
+        "faces_key": "upper_leg_right_cut_106_f",
+        "vertices": 520,
+        "triangles": 1036,
+        "bounds": [
+          [
+            -21.76822249201922,
+            -59.511434545816115,
+            11.676076228601424
+          ],
+          [
+            24.5754384037323,
+            -27.959996075805954,
+            59.89103373078392
+          ]
+        ]
+      },
+      {
+        "vertices_key": "upper_leg_right_cut_107_v",
+        "faces_key": "upper_leg_right_cut_107_f",
+        "vertices": 520,
+        "triangles": 1036,
+        "bounds": [
+          [
+            -28.61581435498717,
+            -38.203116381030476,
+            20.12745095212982
+          ],
+          [
+            16.780214468551947,
+            -25.23296774485444,
+            75.76343773153998
+          ]
+        ]
+      },
+      {
+        "vertices_key": "upper_leg_right_cut_109_v",
+        "faces_key": "upper_leg_right_cut_109_f",
+        "vertices": 520,
+        "triangles": 1036,
+        "bounds": [
+          [
+            -18.21718787428092,
+            -63.8146078636917,
+            7.35660323197299
+          ],
+          [
+            34.59459979055535,
+            -22.413862036185705,
+            45.08619497158549
+          ]
+        ]
+      },
+      {
+        "vertices_key": "upper_leg_right_cut_112_v",
+        "faces_key": "upper_leg_right_cut_112_f",
+        "vertices": 520,
+        "triangles": 1036,
+        "bounds": [
+          [
+            -11.236784232902155,
+            -30.353136822490768,
+            18.895112264720048
+          ],
+          [
+            18.282339902483262,
+            -24.84194945652414,
+            43.311615500237096
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "path": "torso_cutters.npz",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/torso_cutters.npz",
+    "source_sha256": "c39b03006ce6af293adb6522c5cdd8d89fcb68df953b0a1d6faf0ec008a54572",
+    "published_sha256": "c39b03006ce6af293adb6522c5cdd8d89fcb68df953b0a1d6faf0ec008a54572",
+    "bytes": 147361,
+    "units": "metres",
+    "generator": "artifacts/shell-fit/torso_prepare.py",
+    "meshes": [
+      {
+        "vertices_key": "torso_v",
+        "faces_key": "torso_f",
+        "vertices": 1280,
+        "triangles": 2556,
+        "bounds": [
+          [
+            -0.04883294250139768,
+            -0.03426448968052864,
+            0.07411472787571619
+          ],
+          [
+            0.036500010007907285,
+            0.03376449220263965,
+            0.16420873876569014
+          ]
+        ]
+      },
+      {
+        "vertices_key": "left_leg_v",
+        "faces_key": "left_leg_f",
+        "vertices": 1280,
+        "triangles": 2556,
+        "bounds": [
+          [
+            -0.051393695637990636,
+            0.0012164765104915945,
+            -0.0015805908026277384
+          ],
+          [
+            0.053730603893773925,
+            0.08238166891555859,
+            0.12329544410267894
+          ]
+        ]
+      },
+      {
+        "vertices_key": "right_leg_v",
+        "faces_key": "right_leg_f",
+        "vertices": 1280,
+        "triangles": 2556,
+        "bounds": [
+          [
+            -0.04854167327506443,
+            -0.07452630200316172,
+            -0.0007285599686935595
+          ],
+          [
+            0.053529191427445,
+            -0.0024868996457614242,
+            0.12018236580639582
+          ]
+        ]
+      },
+      {
+        "vertices_key": "neck_v",
+        "faces_key": "neck_f",
+        "vertices": 1280,
+        "triangles": 2556,
+        "bounds": [
+          [
+            -0.02548636090755463,
+            -0.01950000816726613,
+            0.13689850676059723
+          ],
+          [
+            0.056453555494546906,
+            0.019500012779772712,
+            0.22770817325297363
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "path": "torso_joint_cutters.npz",
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/torso_joint_cutters.npz",
+    "source_sha256": "482fb12c2755de6acff30cd606bff12775ae3d7008a9a63d34188077751d77c1",
+    "published_sha256": "482fb12c2755de6acff30cd606bff12775ae3d7008a9a63d34188077751d77c1",
+    "bytes": 261922,
+    "units": "metres",
+    "generator": "artifacts/shell-fit/torso_add_clearances.py",
+    "meshes": [
+      {
+        "vertices_key": "torso_v",
+        "faces_key": "torso_f",
+        "vertices": 1280,
+        "triangles": 2556,
+        "bounds": [
+          [
+            -0.04883294250139768,
+            -0.03426448968052864,
+            0.07411472787571619
+          ],
+          [
+            0.036500010007907285,
+            0.03376449220263965,
+            0.16420873876569014
+          ]
+        ]
+      },
+      {
+        "vertices_key": "left_leg_v",
+        "faces_key": "left_leg_f",
+        "vertices": 1280,
+        "triangles": 2556,
+        "bounds": [
+          [
+            -0.051393695637990636,
+            0.0012164765104915945,
+            -0.0015805908026277384
+          ],
+          [
+            0.053730603893773925,
+            0.08238166891555859,
+            0.12329544410267894
+          ]
+        ]
+      },
+      {
+        "vertices_key": "right_leg_v",
+        "faces_key": "right_leg_f",
+        "vertices": 1280,
+        "triangles": 2556,
+        "bounds": [
+          [
+            -0.04854167327506443,
+            -0.07452630200316172,
+            -0.0007285599686935595
+          ],
+          [
+            0.053529191427445,
+            -0.0024868996457614242,
+            0.12018236580639582
+          ]
+        ]
+      },
+      {
+        "vertices_key": "neck_v",
+        "faces_key": "neck_f",
+        "vertices": 1280,
+        "triangles": 2556,
+        "bounds": [
+          [
+            -0.02548636090755463,
+            -0.01950000816726613,
+            0.13689850676059723
+          ],
+          [
+            0.056453555494546906,
+            0.019500012779772712,
+            0.22770817325297363
+          ]
+        ]
+      },
+      {
+        "vertices_key": "head_shell_clearance_v",
+        "faces_key": "head_shell_clearance_f",
+        "vertices": 1280,
+        "triangles": 2556,
+        "bounds": [
+          [
+            -0.15922900130458098,
+            -0.14329177347151534,
+            0.14405546843954226
+          ],
+          [
+            0.15257350759625077,
+            0.140631520784895,
+            0.4069789366245795
+          ]
+        ]
+      },
+      {
+        "vertices_key": "left_shoe_clearance_v",
+        "faces_key": "left_shoe_clearance_f",
+        "vertices": 1280,
+        "triangles": 2556,
+        "bounds": [
+          [
+            -0.069568572529129,
+            -0.0034034740993484636,
+            -0.010578646368684566
+          ],
+          [
+            0.10402550866734624,
+            0.1205640431025311,
+            0.07351040459162142
+          ]
+        ]
+      },
+      {
+        "vertices_key": "right_shoe_clearance_v",
+        "faces_key": "right_shoe_clearance_f",
+        "vertices": 1280,
+        "triangles": 2556,
+        "bounds": [
+          [
+            -0.06144564882792796,
+            -0.1075667425996526,
+            -0.0038291777020374416
+          ],
+          [
+            0.10202125348850982,
+            0.004852589018154815,
+            0.07678901548014096
+          ]
+        ]
+      }
+    ]
+  }
+]

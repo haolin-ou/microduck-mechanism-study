@@ -1,0 +1,168 @@
+{
+  "transform": {
+    "scale": 1.12,
+    "translation_mm": [
+      -36.69440718796909,
+      0,
+      -32.46634569944131
+    ]
+  },
+  "coordinate_formula": "v_fitted_reference_world = scale * v_original_reference_world + translation_mm / 1000",
+  "output_coordinates": "head_final_meshes.npz already contains fitted and Boolean-cut reference-pose world coordinates in metres. Attach through inverse reference jaw_soft frame, then follow jaw_soft. Do not apply transform again.",
+  "source_pose": "当前姿态",
+  "target_head_parents": [
+    "jaw_soft",
+    "yaw_roll_motion"
+  ],
+  "target_component_pose_instances": 440,
+  "outer_envelope_containment": {
+    "outside_component_instances": 0,
+    "face_boundary_crossing_triangle_pairs": 0
+  },
+  "final_real_material_occupancy_component_instances": 0,
+  "robot_shell_crossings_after_boolean": {
+    "crossing_pairs": 0,
+    "triangle_pairs": 0
+  },
+  "robot_shell_crossings_without_openings": {
+    "crossing_pairs": 183,
+    "triangle_pairs": 59731
+  },
+  "final_bounds_mm": [
+    [
+      -125.398188829422,
+      -137.4371349811554,
+      175.20025372505188
+    ],
+    [
+      122.21695482730865,
+      137.4371349811554,
+      388.2952630519867
+    ]
+  ],
+  "final_face_bounds_mm": [
+    [
+      -56.40648677945137,
+      -76.16003602743149,
+      183.29070508480072
+    ],
+    [
+      93.89762580394745,
+      76.1600062251091,
+      308.32725763320923
+    ]
+  ],
+  "cutters": [
+    "head_cavity",
+    "neck_sweep",
+    "trunk_sweep"
+  ],
+  "nominal_cutter_clearance_mm": 2,
+  "topology": [
+    {
+      "id": "68",
+      "name": "头脸与鲨鱼帽 · 绒毛 · 奶油脸颊",
+      "triangles": 14150,
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 944697.3394806437,
+      "components": 1
+    },
+    {
+      "id": "72",
+      "name": "头脸与鲨鱼帽 · 眼眶 · 暖米色",
+      "triangles": 9984,
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 5209.901043453145,
+      "components": 2
+    },
+    {
+      "id": "74",
+      "name": "头脸与鲨鱼帽 · 眼睛 · 深棕玻璃",
+      "triangles": 19968,
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 9834.56840665852,
+      "components": 4
+    },
+    {
+      "id": "76",
+      "name": "头脸与鲨鱼帽 · 嘴 · 柔桃色",
+      "triangles": 6912,
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 11584.16983869697,
+      "components": 1
+    },
+    {
+      "id": "78",
+      "name": "头脸与鲨鱼帽 · 下喙 · 杏黄",
+      "triangles": 4992,
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 2132.6153793120075,
+      "components": 1
+    },
+    {
+      "id": "80",
+      "name": "头脸与鲨鱼帽 · 鲨鱼帽 · 灰绒布",
+      "triangles": 37120,
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 302461.00453800405,
+      "components": 4
+    },
+    {
+      "id": "84",
+      "name": "头脸与鲨鱼帽 · 帽沿 · 灰米色绒边",
+      "triangles": 51200,
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 14364.633269091719,
+      "components": 1
+    },
+    {
+      "id": "86",
+      "name": "头脸与鲨鱼帽 · 牙齿 · 象牙白软布",
+      "triangles": 6720,
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 2145.9588368341806,
+      "components": 20
+    },
+    {
+      "id": "90",
+      "name": "头脸与鲨鱼帽 · 暖白",
+      "triangles": 9984,
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 2513.8800034107385,
+      "components": 2
+    },
+    {
+      "id": "92",
+      "name": "头脸与鲨鱼帽 · 鳃线 · 灰色刺绣",
+      "triangles": 21120,
+      "watertight": false,
+      "winding_consistent": true,
+      "volume_mm3": 176.43944342246772,
+      "components": 6
+    }
+  ],
+  "limitations": [
+    "Only the 22 supplied poses are certified; no continuous animation sweep guarantee.",
+    "Swept convex support cutters are conservative, so the opening can be larger than the minimum for individual poses.",
+    "Torso-shell/head-shell adjacency is left to combined integration validation.",
+    "Decorative fur was not supplied in snapshots and is not collision-certified.",
+    "Material 92 embroidery is non-watertight in the source and remains so."
+  ],
+  "files": {
+    "mesh_metadata": "head_final_meshes.json",
+    "mesh_arrays": "head_final_meshes.npz",
+    "validation": "head_final_validation.json",
+    "outer_containment": "head_outer_envelope_validation.json",
+    "cutters": "head_cutters.json",
+    "sections": "head_sections.png"
+  }
+}

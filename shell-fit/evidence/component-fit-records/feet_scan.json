@@ -1,0 +1,3011 @@
+[
+  {
+    "scale": 1.5,
+    "translation_mm": [
+      0.6000000000000014,
+      -21.0,
+      -3.5
+    ],
+    "foot_crossing": 4956,
+    "sole_crossing": 2432,
+    "triangle_pairs": 7004,
+    "pairs": [
+      {
+        "shell": "33",
+        "robot": "27",
+        "name": "leg / xl330",
+        "count": 114
+      },
+      {
+        "shell": "33",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 563
+      },
+      {
+        "shell": "33",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 1521
+      },
+      {
+        "shell": "33",
+        "robot": "32",
+        "name": "ankle_left / ankle_left",
+        "count": 234
+      },
+      {
+        "shell": "35",
+        "robot": "20",
+        "name": "upper_leg_left / upper_leg_left",
+        "count": 325
+      },
+      {
+        "shell": "35",
+        "robot": "21",
+        "name": "upper_leg_left / xl330",
+        "count": 376
+      },
+      {
+        "shell": "35",
+        "robot": "22",
+        "name": "upper_leg_left / upper_leg_rigidity_plate",
+        "count": 36
+      },
+      {
+        "shell": "35",
+        "robot": "23",
+        "name": "upper_leg_left / seeed_bearing__configuration__22x16x4",
+        "count": 388
+      },
+      {
+        "shell": "35",
+        "robot": "25",
+        "name": "leg / leg",
+        "count": 575
+      },
+      {
+        "shell": "35",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 1167
+      },
+      {
+        "shell": "35",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 1639
+      },
+      {
+        "shell": "37",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 46
+      },
+      {
+        "shell": "37",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 20
+      }
+    ],
+    "floor_mm": 0.9999960809946059,
+    "bounds_mm": [
+      [
+        -0.049921563738584515,
+        -0.01369883055239916,
+        0.000999996080994606
+      ],
+      [
+        0.0919500115275383,
+        0.09777588927745819,
+        0.06580000334978103
+      ]
+    ],
+    "score": 105204
+  },
+  {
+    "scale": 1.5,
+    "translation_mm": [
+      -3.3999999999999986,
+      -21.0,
+      -4.5
+    ],
+    "foot_crossing": 4303,
+    "sole_crossing": 3016,
+    "triangle_pairs": 6458,
+    "pairs": [
+      {
+        "shell": "33",
+        "robot": "27",
+        "name": "leg / xl330",
+        "count": 75
+      },
+      {
+        "shell": "33",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 850
+      },
+      {
+        "shell": "33",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 1843
+      },
+      {
+        "shell": "33",
+        "robot": "32",
+        "name": "ankle_left / ankle_left",
+        "count": 248
+      },
+      {
+        "shell": "35",
+        "robot": "20",
+        "name": "upper_leg_left / upper_leg_left",
+        "count": 329
+      },
+      {
+        "shell": "35",
+        "robot": "21",
+        "name": "upper_leg_left / xl330",
+        "count": 386
+      },
+      {
+        "shell": "35",
+        "robot": "22",
+        "name": "upper_leg_left / upper_leg_rigidity_plate",
+        "count": 36
+      },
+      {
+        "shell": "35",
+        "robot": "23",
+        "name": "upper_leg_left / seeed_bearing__configuration__22x16x4",
+        "count": 357
+      },
+      {
+        "shell": "35",
+        "robot": "25",
+        "name": "leg / leg",
+        "count": 598
+      },
+      {
+        "shell": "35",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 1009
+      },
+      {
+        "shell": "35",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 545
+      },
+      {
+        "shell": "35",
+        "robot": "32",
+        "name": "ankle_left / ankle_left",
+        "count": 114
+      },
+      {
+        "shell": "37",
+        "robot": "21",
+        "name": "upper_leg_left / xl330",
+        "count": 6
+      },
+      {
+        "shell": "37",
+        "robot": "23",
+        "name": "upper_leg_left / seeed_bearing__configuration__22x16x4",
+        "count": 6
+      },
+      {
+        "shell": "37",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 36
+      },
+      {
+        "shell": "37",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 20
+      }
+    ],
+    "floor_mm": -3.919005393641928e-06,
+    "bounds_mm": [
+      [
+        -0.05392156373858452,
+        -0.01369883055239916,
+        -3.919005393641928e-09
+      ],
+      [
+        0.0879500115275383,
+        0.09777588927745819,
+        0.06480000334978103
+      ]
+    ],
+    "score": 109808
+  },
+  {
+    "scale": 1.5,
+    "translation_mm": [
+      0.6000000000000014,
+      -17.0,
+      -4.5
+    ],
+    "foot_crossing": 4740,
+    "sole_crossing": 2830,
+    "triangle_pairs": 6593,
+    "pairs": [
+      {
+        "shell": "33",
+        "robot": "27",
+        "name": "leg / xl330",
+        "count": 59
+      },
+      {
+        "shell": "33",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 729
+      },
+      {
+        "shell": "33",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 1819
+      },
+      {
+        "shell": "33",
+        "robot": "32",
+        "name": "ankle_left / ankle_left",
+        "count": 223
+      },
+      {
+        "shell": "35",
+        "robot": "20",
+        "name": "upper_leg_left / upper_leg_left",
+        "count": 332
+      },
+      {
+        "shell": "35",
+        "robot": "21",
+        "name": "upper_leg_left / xl330",
+        "count": 377
+      },
+      {
+        "shell": "35",
+        "robot": "22",
+        "name": "upper_leg_left / upper_leg_rigidity_plate",
+        "count": 33
+      },
+      {
+        "shell": "35",
+        "robot": "23",
+        "name": "upper_leg_left / seeed_bearing__configuration__22x16x4",
+        "count": 171
+      },
+      {
+        "shell": "35",
+        "robot": "25",
+        "name": "leg / leg",
+        "count": 658
+      },
+      {
+        "shell": "35",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 1128
+      },
+      {
+        "shell": "35",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 974
+      },
+      {
+        "shell": "37",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 74
+      },
+      {
+        "shell": "37",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 16
+      }
+    ],
+    "floor_mm": -3.919005393641928e-06,
+    "bounds_mm": [
+      [
+        -0.049921563738584515,
+        -0.00969883055239916,
+        -3.919005393641928e-09
+      ],
+      [
+        0.0919500115275383,
+        0.10177588927745819,
+        0.06480000334978103
+      ]
+    ],
+    "score": 110593
+  },
+  {
+    "scale": 1.5,
+    "translation_mm": [
+      0.6000000000000014,
+      -13.0,
+      -3.5
+    ],
+    "foot_crossing": 5500,
+    "sole_crossing": 2420,
+    "triangle_pairs": 7703,
+    "pairs": [
+      {
+        "shell": "33",
+        "robot": "27",
+        "name": "leg / xl330",
+        "count": 119
+      },
+      {
+        "shell": "33",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 498
+      },
+      {
+        "shell": "33",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 1572
+      },
+      {
+        "shell": "33",
+        "robot": "32",
+        "name": "ankle_left / ankle_left",
+        "count": 231
+      },
+      {
+        "shell": "35",
+        "robot": "20",
+        "name": "upper_leg_left / upper_leg_left",
+        "count": 429
+      },
+      {
+        "shell": "35",
+        "robot": "21",
+        "name": "upper_leg_left / xl330",
+        "count": 382
+      },
+      {
+        "shell": "35",
+        "robot": "22",
+        "name": "upper_leg_left / upper_leg_rigidity_plate",
+        "count": 34
+      },
+      {
+        "shell": "35",
+        "robot": "23",
+        "name": "upper_leg_left / seeed_bearing__configuration__22x16x4",
+        "count": 230
+      },
+      {
+        "shell": "35",
+        "robot": "25",
+        "name": "leg / leg",
+        "count": 742
+      },
+      {
+        "shell": "35",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 1329
+      },
+      {
+        "shell": "35",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 1968
+      },
+      {
+        "shell": "37",
+        "robot": "21",
+        "name": "upper_leg_left / xl330",
+        "count": 18
+      },
+      {
+        "shell": "37",
+        "robot": "25",
+        "name": "leg / leg",
+        "count": 18
+      },
+      {
+        "shell": "37",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 52
+      },
+      {
+        "shell": "37",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 81
+      }
+    ],
+    "floor_mm": 0.9999960809946059,
+    "bounds_mm": [
+      [
+        -0.049921563738584515,
+        -0.005698830552399158,
+        0.000999996080994606
+      ],
+      [
+        0.0919500115275383,
+        0.1057758892774582,
+        0.06580000334978103
+      ]
+    ],
+    "score": 111103
+  },
+  {
+    "scale": 1.5,
+    "translation_mm": [
+      0.6000000000000014,
+      -9.0,
+      -3.5
+    ],
+    "foot_crossing": 5603,
+    "sole_crossing": 2435,
+    "triangle_pairs": 7694,
+    "pairs": [
+      {
+        "shell": "33",
+        "robot": "27",
+        "name": "leg / xl330",
+        "count": 110
+      },
+      {
+        "shell": "33",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 502
+      },
+      {
+        "shell": "33",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 1590
+      },
+      {
+        "shell": "33",
+        "robot": "32",
+        "name": "ankle_left / ankle_left",
+        "count": 233
+      },
+      {
+        "shell": "35",
+        "robot": "20",
+        "name": "upper_leg_left / upper_leg_left",
+        "count": 396
+      },
+      {
+        "shell": "35",
+        "robot": "21",
+        "name": "upper_leg_left / xl330",
+        "count": 441
+      },
+      {
+        "shell": "35",
+        "robot": "22",
+        "name": "upper_leg_left / upper_leg_rigidity_plate",
+        "count": 30
+      },
+      {
+        "shell": "35",
+        "robot": "23",
+        "name": "upper_leg_left / seeed_bearing__configuration__22x16x4",
+        "count": 128
+      },
+      {
+        "shell": "35",
+        "robot": "25",
+        "name": "leg / leg",
+        "count": 717
+      },
+      {
+        "shell": "35",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 1366
+      },
+      {
+        "shell": "35",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 2005
+      },
+      {
+        "shell": "37",
+        "robot": "20",
+        "name": "upper_leg_left / upper_leg_left",
+        "count": 30
+      },
+      {
+        "shell": "37",
+        "robot": "21",
+        "name": "upper_leg_left / xl330",
+        "count": 6
+      },
+      {
+        "shell": "37",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 66
+      },
+      {
+        "shell": "37",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 74
+      }
+    ],
+    "floor_mm": 0.9999960809946059,
+    "bounds_mm": [
+      [
+        -0.049921563738584515,
+        -0.0016988305523991578,
+        0.000999996080994606
+      ],
+      [
+        0.0919500115275383,
+        0.1097758892774582,
+        0.06580000334978103
+      ]
+    ],
+    "score": 112424
+  },
+  {
+    "scale": 1.5,
+    "translation_mm": [
+      0.6000000000000014,
+      -17.0,
+      -3.5
+    ],
+    "foot_crossing": 5724,
+    "sole_crossing": 2375,
+    "triangle_pairs": 7894,
+    "pairs": [
+      {
+        "shell": "33",
+        "robot": "27",
+        "name": "leg / xl330",
+        "count": 120
+      },
+      {
+        "shell": "33",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 506
+      },
+      {
+        "shell": "33",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 1516
+      },
+      {
+        "shell": "33",
+        "robot": "32",
+        "name": "ankle_left / ankle_left",
+        "count": 233
+      },
+      {
+        "shell": "35",
+        "robot": "20",
+        "name": "upper_leg_left / upper_leg_left",
+        "count": 373
+      },
+      {
+        "shell": "35",
+        "robot": "21",
+        "name": "upper_leg_left / xl330",
+        "count": 364
+      },
+      {
+        "shell": "35",
+        "robot": "22",
+        "name": "upper_leg_left / upper_leg_rigidity_plate",
+        "count": 38
+      },
+      {
+        "shell": "35",
+        "robot": "23",
+        "name": "upper_leg_left / seeed_bearing__configuration__22x16x4",
+        "count": 334
+      },
+      {
+        "shell": "35",
+        "robot": "25",
+        "name": "leg / leg",
+        "count": 692
+      },
+      {
+        "shell": "35",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 1228
+      },
+      {
+        "shell": "35",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 2351
+      },
+      {
+        "shell": "37",
+        "robot": "21",
+        "name": "upper_leg_left / xl330",
+        "count": 16
+      },
+      {
+        "shell": "37",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 80
+      },
+      {
+        "shell": "37",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 43
+      }
+    ],
+    "floor_mm": 0.9999960809946059,
+    "bounds_mm": [
+      [
+        -0.049921563738584515,
+        -0.00969883055239916,
+        0.000999996080994606
+      ],
+      [
+        0.0919500115275383,
+        0.10177588927745819,
+        0.06580000334978103
+      ]
+    ],
+    "score": 112634
+  },
+  {
+    "scale": 1.5,
+    "translation_mm": [
+      -3.3999999999999986,
+      -13.0,
+      -3.5
+    ],
+    "foot_crossing": 5620,
+    "sole_crossing": 2415,
+    "triangle_pairs": 8225,
+    "pairs": [
+      {
+        "shell": "33",
+        "robot": "27",
+        "name": "leg / xl330",
+        "count": 154
+      },
+      {
+        "shell": "33",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 486
+      },
+      {
+        "shell": "33",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 1517
+      },
+      {
+        "shell": "33",
+        "robot": "32",
+        "name": "ankle_left / ankle_left",
+        "count": 258
+      },
+      {
+        "shell": "35",
+        "robot": "20",
+        "name": "upper_leg_left / upper_leg_left",
+        "count": 434
+      },
+      {
+        "shell": "35",
+        "robot": "21",
+        "name": "upper_leg_left / xl330",
+        "count": 464
+      },
+      {
+        "shell": "35",
+        "robot": "22",
+        "name": "upper_leg_left / upper_leg_rigidity_plate",
+        "count": 36
+      },
+      {
+        "shell": "35",
+        "robot": "23",
+        "name": "upper_leg_left / seeed_bearing__configuration__22x16x4",
+        "count": 397
+      },
+      {
+        "shell": "35",
+        "robot": "25",
+        "name": "leg / leg",
+        "count": 705
+      },
+      {
+        "shell": "35",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 1492
+      },
+      {
+        "shell": "35",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 2023
+      },
+      {
+        "shell": "35",
+        "robot": "32",
+        "name": "ankle_left / ankle_left",
+        "count": 63
+      },
+      {
+        "shell": "37",
+        "robot": "20",
+        "name": "upper_leg_left / upper_leg_left",
+        "count": 30
+      },
+      {
+        "shell": "37",
+        "robot": "23",
+        "name": "upper_leg_left / seeed_bearing__configuration__22x16x4",
+        "count": 42
+      },
+      {
+        "shell": "37",
+        "robot": "25",
+        "name": "leg / leg",
+        "count": 8
+      },
+      {
+        "shell": "37",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 62
+      },
+      {
+        "shell": "37",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 40
+      },
+      {
+        "shell": "37",
+        "robot": "32",
+        "name": "ankle_left / ankle_left",
+        "count": 14
+      }
+    ],
+    "floor_mm": 0.9999960809946059,
+    "bounds_mm": [
+      [
+        -0.05392156373858452,
+        -0.005698830552399158,
+        0.000999996080994606
+      ],
+      [
+        0.0879500115275383,
+        0.1057758892774582,
+        0.06580000334978103
+      ]
+    ],
+    "score": 112725
+  },
+  {
+    "scale": 1.5,
+    "translation_mm": [
+      -7.399999999999999,
+      -21.0,
+      -3.5
+    ],
+    "foot_crossing": 5548,
+    "sole_crossing": 2485,
+    "triangle_pairs": 8089,
+    "pairs": [
+      {
+        "shell": "33",
+        "robot": "27",
+        "name": "leg / xl330",
+        "count": 211
+      },
+      {
+        "shell": "33",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 508
+      },
+      {
+        "shell": "33",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 1513
+      },
+      {
+        "shell": "33",
+        "robot": "32",
+        "name": "ankle_left / ankle_left",
+        "count": 253
+      },
+      {
+        "shell": "35",
+        "robot": "20",
+        "name": "upper_leg_left / upper_leg_left",
+        "count": 480
+      },
+      {
+        "shell": "35",
+        "robot": "21",
+        "name": "upper_leg_left / xl330",
+        "count": 538
+      },
+      {
+        "shell": "35",
+        "robot": "22",
+        "name": "upper_leg_left / upper_leg_rigidity_plate",
+        "count": 40
+      },
+      {
+        "shell": "35",
+        "robot": "23",
+        "name": "upper_leg_left / seeed_bearing__configuration__22x16x4",
+        "count": 190
+      },
+      {
+        "shell": "35",
+        "robot": "25",
+        "name": "leg / leg",
+        "count": 556
+      },
+      {
+        "shell": "35",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 1285
+      },
+      {
+        "shell": "35",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 2100
+      },
+      {
+        "shell": "35",
+        "robot": "32",
+        "name": "ankle_left / ankle_left",
+        "count": 259
+      },
+      {
+        "shell": "37",
+        "robot": "23",
+        "name": "upper_leg_left / seeed_bearing__configuration__22x16x4",
+        "count": 8
+      },
+      {
+        "shell": "37",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 52
+      },
+      {
+        "shell": "37",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 90
+      },
+      {
+        "shell": "37",
+        "robot": "32",
+        "name": "ankle_left / ankle_left",
+        "count": 6
+      }
+    ],
+    "floor_mm": 0.9999960809946059,
+    "bounds_mm": [
+      [
+        -0.057921563738584515,
+        -0.01369883055239916,
+        0.000999996080994606
+      ],
+      [
+        0.0839500115275383,
+        0.09777588927745819,
+        0.06580000334978103
+      ]
+    ],
+    "score": 113269
+  },
+  {
+    "scale": 1.5,
+    "translation_mm": [
+      0.6000000000000014,
+      -21.0,
+      -4.5
+    ],
+    "foot_crossing": 4748,
+    "sole_crossing": 2958,
+    "triangle_pairs": 6671,
+    "pairs": [
+      {
+        "shell": "33",
+        "robot": "27",
+        "name": "leg / xl330",
+        "count": 63
+      },
+      {
+        "shell": "33",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 798
+      },
+      {
+        "shell": "33",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 1863
+      },
+      {
+        "shell": "33",
+        "robot": "32",
+        "name": "ankle_left / ankle_left",
+        "count": 234
+      },
+      {
+        "shell": "35",
+        "robot": "20",
+        "name": "upper_leg_left / upper_leg_left",
+        "count": 307
+      },
+      {
+        "shell": "35",
+        "robot": "21",
+        "name": "upper_leg_left / xl330",
+        "count": 452
+      },
+      {
+        "shell": "35",
+        "robot": "22",
+        "name": "upper_leg_left / upper_leg_rigidity_plate",
+        "count": 32
+      },
+      {
+        "shell": "35",
+        "robot": "23",
+        "name": "upper_leg_left / seeed_bearing__configuration__22x16x4",
+        "count": 254
+      },
+      {
+        "shell": "35",
+        "robot": "25",
+        "name": "leg / leg",
+        "count": 581
+      },
+      {
+        "shell": "35",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 1189
+      },
+      {
+        "shell": "35",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 806
+      },
+      {
+        "shell": "37",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 66
+      },
+      {
+        "shell": "37",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 26
+      }
+    ],
+    "floor_mm": -3.919005393641928e-06,
+    "bounds_mm": [
+      [
+        -0.049921563738584515,
+        -0.01369883055239916,
+        -3.919005393641928e-09
+      ],
+      [
+        0.0919500115275383,
+        0.09777588927745819,
+        0.06480000334978103
+      ]
+    ],
+    "score": 113311
+  },
+  {
+    "scale": 1.5,
+    "translation_mm": [
+      -3.3999999999999986,
+      -17.0,
+      -4.5
+    ],
+    "foot_crossing": 5008,
+    "sole_crossing": 2847,
+    "triangle_pairs": 7244,
+    "pairs": [
+      {
+        "shell": "33",
+        "robot": "27",
+        "name": "leg / xl330",
+        "count": 79
+      },
+      {
+        "shell": "33",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 723
+      },
+      {
+        "shell": "33",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 1798
+      },
+      {
+        "shell": "33",
+        "robot": "32",
+        "name": "ankle_left / ankle_left",
+        "count": 247
+      },
+      {
+        "shell": "35",
+        "robot": "20",
+        "name": "upper_leg_left / upper_leg_left",
+        "count": 369
+      },
+      {
+        "shell": "35",
+        "robot": "21",
+        "name": "upper_leg_left / xl330",
+        "count": 390
+      },
+      {
+        "shell": "35",
+        "robot": "22",
+        "name": "upper_leg_left / upper_leg_rigidity_plate",
+        "count": 30
+      },
+      {
+        "shell": "35",
+        "robot": "23",
+        "name": "upper_leg_left / seeed_bearing__configuration__22x16x4",
+        "count": 343
+      },
+      {
+        "shell": "35",
+        "robot": "25",
+        "name": "leg / leg",
+        "count": 698
+      },
+      {
+        "shell": "35",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 1317
+      },
+      {
+        "shell": "35",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 1112
+      },
+      {
+        "shell": "35",
+        "robot": "32",
+        "name": "ankle_left / ankle_left",
+        "count": 72
+      },
+      {
+        "shell": "37",
+        "robot": "21",
+        "name": "upper_leg_left / xl330",
+        "count": 8
+      },
+      {
+        "shell": "37",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 46
+      },
+      {
+        "shell": "37",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 12
+      }
+    ],
+    "floor_mm": -3.919005393641928e-06,
+    "bounds_mm": [
+      [
+        -0.05392156373858452,
+        -0.00969883055239916,
+        -3.919005393641928e-09
+      ],
+      [
+        0.0879500115275383,
+        0.10177588927745819,
+        0.06480000334978103
+      ]
+    ],
+    "score": 114264
+  },
+  {
+    "scale": 1.5,
+    "translation_mm": [
+      -3.3999999999999986,
+      -21.0,
+      -3.5
+    ],
+    "foot_crossing": 5820,
+    "sole_crossing": 2432,
+    "triangle_pairs": 7988,
+    "pairs": [
+      {
+        "shell": "33",
+        "robot": "27",
+        "name": "leg / xl330",
+        "count": 149
+      },
+      {
+        "shell": "33",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 516
+      },
+      {
+        "shell": "33",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 1527
+      },
+      {
+        "shell": "33",
+        "robot": "32",
+        "name": "ankle_left / ankle_left",
+        "count": 240
+      },
+      {
+        "shell": "35",
+        "robot": "20",
+        "name": "upper_leg_left / upper_leg_left",
+        "count": 390
+      },
+      {
+        "shell": "35",
+        "robot": "21",
+        "name": "upper_leg_left / xl330",
+        "count": 435
+      },
+      {
+        "shell": "35",
+        "robot": "22",
+        "name": "upper_leg_left / upper_leg_rigidity_plate",
+        "count": 38
+      },
+      {
+        "shell": "35",
+        "robot": "23",
+        "name": "upper_leg_left / seeed_bearing__configuration__22x16x4",
+        "count": 287
+      },
+      {
+        "shell": "35",
+        "robot": "25",
+        "name": "leg / leg",
+        "count": 539
+      },
+      {
+        "shell": "35",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 1388
+      },
+      {
+        "shell": "35",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 2247
+      },
+      {
+        "shell": "35",
+        "robot": "32",
+        "name": "ankle_left / ankle_left",
+        "count": 76
+      },
+      {
+        "shell": "37",
+        "robot": "21",
+        "name": "upper_leg_left / xl330",
+        "count": 6
+      },
+      {
+        "shell": "37",
+        "robot": "23",
+        "name": "upper_leg_left / seeed_bearing__configuration__22x16x4",
+        "count": 8
+      },
+      {
+        "shell": "37",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 44
+      },
+      {
+        "shell": "37",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 98
+      }
+    ],
+    "floor_mm": 0.9999960809946059,
+    "bounds_mm": [
+      [
+        -0.05392156373858452,
+        -0.01369883055239916,
+        0.000999996080994606
+      ],
+      [
+        0.0879500115275383,
+        0.09777588927745819,
+        0.06580000334978103
+      ]
+    ],
+    "score": 114828
+  },
+  {
+    "scale": 1.5,
+    "translation_mm": [
+      -3.3999999999999986,
+      -17.0,
+      -3.5
+    ],
+    "foot_crossing": 5949,
+    "sole_crossing": 2428,
+    "triangle_pairs": 8275,
+    "pairs": [
+      {
+        "shell": "33",
+        "robot": "27",
+        "name": "leg / xl330",
+        "count": 159
+      },
+      {
+        "shell": "33",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 500
+      },
+      {
+        "shell": "33",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 1513
+      },
+      {
+        "shell": "33",
+        "robot": "32",
+        "name": "ankle_left / ankle_left",
+        "count": 256
+      },
+      {
+        "shell": "35",
+        "robot": "20",
+        "name": "upper_leg_left / upper_leg_left",
+        "count": 449
+      },
+      {
+        "shell": "35",
+        "robot": "21",
+        "name": "upper_leg_left / xl330",
+        "count": 491
+      },
+      {
+        "shell": "35",
+        "robot": "22",
+        "name": "upper_leg_left / upper_leg_rigidity_plate",
+        "count": 36
+      },
+      {
+        "shell": "35",
+        "robot": "23",
+        "name": "upper_leg_left / seeed_bearing__configuration__22x16x4",
+        "count": 205
+      },
+      {
+        "shell": "35",
+        "robot": "25",
+        "name": "leg / leg",
+        "count": 605
+      },
+      {
+        "shell": "35",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 1478
+      },
+      {
+        "shell": "35",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 2366
+      },
+      {
+        "shell": "35",
+        "robot": "32",
+        "name": "ankle_left / ankle_left",
+        "count": 73
+      },
+      {
+        "shell": "37",
+        "robot": "21",
+        "name": "upper_leg_left / xl330",
+        "count": 46
+      },
+      {
+        "shell": "37",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 54
+      },
+      {
+        "shell": "37",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 38
+      },
+      {
+        "shell": "37",
+        "robot": "32",
+        "name": "ankle_left / ankle_left",
+        "count": 6
+      }
+    ],
+    "floor_mm": 0.9999960809946059,
+    "bounds_mm": [
+      [
+        -0.05392156373858452,
+        -0.00969883055239916,
+        0.000999996080994606
+      ],
+      [
+        0.0879500115275383,
+        0.10177588927745819,
+        0.06580000334978103
+      ]
+    ],
+    "score": 116325
+  },
+  {
+    "scale": 1.5,
+    "translation_mm": [
+      -3.3999999999999986,
+      -9.0,
+      -3.5
+    ],
+    "foot_crossing": 5859,
+    "sole_crossing": 2491,
+    "triangle_pairs": 8347,
+    "pairs": [
+      {
+        "shell": "33",
+        "robot": "27",
+        "name": "leg / xl330",
+        "count": 136
+      },
+      {
+        "shell": "33",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 482
+      },
+      {
+        "shell": "33",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 1610
+      },
+      {
+        "shell": "33",
+        "robot": "32",
+        "name": "ankle_left / ankle_left",
+        "count": 263
+      },
+      {
+        "shell": "35",
+        "robot": "20",
+        "name": "upper_leg_left / upper_leg_left",
+        "count": 438
+      },
+      {
+        "shell": "35",
+        "robot": "21",
+        "name": "upper_leg_left / xl330",
+        "count": 426
+      },
+      {
+        "shell": "35",
+        "robot": "22",
+        "name": "upper_leg_left / upper_leg_rigidity_plate",
+        "count": 36
+      },
+      {
+        "shell": "35",
+        "robot": "23",
+        "name": "upper_leg_left / seeed_bearing__configuration__22x16x4",
+        "count": 265
+      },
+      {
+        "shell": "35",
+        "robot": "25",
+        "name": "leg / leg",
+        "count": 762
+      },
+      {
+        "shell": "35",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 1486
+      },
+      {
+        "shell": "35",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 2119
+      },
+      {
+        "shell": "35",
+        "robot": "32",
+        "name": "ankle_left / ankle_left",
+        "count": 102
+      },
+      {
+        "shell": "37",
+        "robot": "20",
+        "name": "upper_leg_left / upper_leg_left",
+        "count": 24
+      },
+      {
+        "shell": "37",
+        "robot": "21",
+        "name": "upper_leg_left / xl330",
+        "count": 10
+      },
+      {
+        "shell": "37",
+        "robot": "23",
+        "name": "upper_leg_left / seeed_bearing__configuration__22x16x4",
+        "count": 16
+      },
+      {
+        "shell": "37",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 94
+      },
+      {
+        "shell": "37",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 68
+      },
+      {
+        "shell": "37",
+        "robot": "32",
+        "name": "ankle_left / ankle_left",
+        "count": 10
+      }
+    ],
+    "floor_mm": 0.9999960809946059,
+    "bounds_mm": [
+      [
+        -0.05392156373858452,
+        -0.0016988305523991578,
+        0.000999996080994606
+      ],
+      [
+        0.0879500115275383,
+        0.1097758892774582,
+        0.06580000334978103
+      ]
+    ],
+    "score": 116757
+  },
+  {
+    "scale": 1.5,
+    "translation_mm": [
+      0.6000000000000014,
+      -9.0,
+      -4.5
+    ],
+    "foot_crossing": 5831,
+    "sole_crossing": 2617,
+    "triangle_pairs": 7750,
+    "pairs": [
+      {
+        "shell": "33",
+        "robot": "27",
+        "name": "leg / xl330",
+        "count": 53
+      },
+      {
+        "shell": "33",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 638
+      },
+      {
+        "shell": "33",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 1737
+      },
+      {
+        "shell": "33",
+        "robot": "32",
+        "name": "ankle_left / ankle_left",
+        "count": 189
+      },
+      {
+        "shell": "35",
+        "robot": "20",
+        "name": "upper_leg_left / upper_leg_left",
+        "count": 358
+      },
+      {
+        "shell": "35",
+        "robot": "21",
+        "name": "upper_leg_left / xl330",
+        "count": 498
+      },
+      {
+        "shell": "35",
+        "robot": "22",
+        "name": "upper_leg_left / upper_leg_rigidity_plate",
+        "count": 27
+      },
+      {
+        "shell": "35",
+        "robot": "23",
+        "name": "upper_leg_left / seeed_bearing__configuration__22x16x4",
+        "count": 149
+      },
+      {
+        "shell": "35",
+        "robot": "25",
+        "name": "leg / leg",
+        "count": 607
+      },
+      {
+        "shell": "35",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 1446
+      },
+      {
+        "shell": "35",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 1874
+      },
+      {
+        "shell": "37",
+        "robot": "20",
+        "name": "upper_leg_left / upper_leg_left",
+        "count": 30
+      },
+      {
+        "shell": "37",
+        "robot": "21",
+        "name": "upper_leg_left / xl330",
+        "count": 8
+      },
+      {
+        "shell": "37",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 84
+      },
+      {
+        "shell": "37",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 52
+      }
+    ],
+    "floor_mm": -3.919005393641928e-06,
+    "bounds_mm": [
+      [
+        -0.049921563738584515,
+        -0.0016988305523991578,
+        -3.919005393641928e-09
+      ],
+      [
+        0.0919500115275383,
+        0.1097758892774582,
+        0.06480000334978103
+      ]
+    ],
+    "score": 118400
+  },
+  {
+    "scale": 1.5,
+    "translation_mm": [
+      -7.399999999999999,
+      -9.0,
+      -3.5
+    ],
+    "foot_crossing": 6261,
+    "sole_crossing": 2399,
+    "triangle_pairs": 8881,
+    "pairs": [
+      {
+        "shell": "33",
+        "robot": "27",
+        "name": "leg / xl330",
+        "count": 157
+      },
+      {
+        "shell": "33",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 476
+      },
+      {
+        "shell": "33",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 1517
+      },
+      {
+        "shell": "33",
+        "robot": "32",
+        "name": "ankle_left / ankle_left",
+        "count": 249
+      },
+      {
+        "shell": "35",
+        "robot": "20",
+        "name": "upper_leg_left / upper_leg_left",
+        "count": 431
+      },
+      {
+        "shell": "35",
+        "robot": "21",
+        "name": "upper_leg_left / xl330",
+        "count": 519
+      },
+      {
+        "shell": "35",
+        "robot": "22",
+        "name": "upper_leg_left / upper_leg_rigidity_plate",
+        "count": 34
+      },
+      {
+        "shell": "35",
+        "robot": "23",
+        "name": "upper_leg_left / seeed_bearing__configuration__22x16x4",
+        "count": 259
+      },
+      {
+        "shell": "35",
+        "robot": "25",
+        "name": "leg / leg",
+        "count": 702
+      },
+      {
+        "shell": "35",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 1583
+      },
+      {
+        "shell": "35",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 2513
+      },
+      {
+        "shell": "35",
+        "robot": "32",
+        "name": "ankle_left / ankle_left",
+        "count": 216
+      },
+      {
+        "shell": "37",
+        "robot": "20",
+        "name": "upper_leg_left / upper_leg_left",
+        "count": 8
+      },
+      {
+        "shell": "37",
+        "robot": "21",
+        "name": "upper_leg_left / xl330",
+        "count": 12
+      },
+      {
+        "shell": "37",
+        "robot": "23",
+        "name": "upper_leg_left / seeed_bearing__configuration__22x16x4",
+        "count": 27
+      },
+      {
+        "shell": "37",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 96
+      },
+      {
+        "shell": "37",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 76
+      },
+      {
+        "shell": "37",
+        "robot": "32",
+        "name": "ankle_left / ankle_left",
+        "count": 6
+      }
+    ],
+    "floor_mm": 0.9999960809946059,
+    "bounds_mm": [
+      [
+        -0.057921563738584515,
+        -0.0016988305523991578,
+        0.000999996080994606
+      ],
+      [
+        0.0839500115275383,
+        0.1097758892774582,
+        0.06580000334978103
+      ]
+    ],
+    "score": 119471
+  },
+  {
+    "scale": 1.5,
+    "translation_mm": [
+      0.6000000000000014,
+      -13.0,
+      -4.5
+    ],
+    "foot_crossing": 5817,
+    "sole_crossing": 2730,
+    "triangle_pairs": 7791,
+    "pairs": [
+      {
+        "shell": "33",
+        "robot": "27",
+        "name": "leg / xl330",
+        "count": 59
+      },
+      {
+        "shell": "33",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 710
+      },
+      {
+        "shell": "33",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 1757
+      },
+      {
+        "shell": "33",
+        "robot": "32",
+        "name": "ankle_left / ankle_left",
+        "count": 204
+      },
+      {
+        "shell": "35",
+        "robot": "20",
+        "name": "upper_leg_left / upper_leg_left",
+        "count": 353
+      },
+      {
+        "shell": "35",
+        "robot": "21",
+        "name": "upper_leg_left / xl330",
+        "count": 416
+      },
+      {
+        "shell": "35",
+        "robot": "22",
+        "name": "upper_leg_left / upper_leg_rigidity_plate",
+        "count": 32
+      },
+      {
+        "shell": "35",
+        "robot": "23",
+        "name": "upper_leg_left / seeed_bearing__configuration__22x16x4",
+        "count": 118
+      },
+      {
+        "shell": "35",
+        "robot": "25",
+        "name": "leg / leg",
+        "count": 728
+      },
+      {
+        "shell": "35",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 1335
+      },
+      {
+        "shell": "35",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 1857
+      },
+      {
+        "shell": "37",
+        "robot": "25",
+        "name": "leg / leg",
+        "count": 64
+      },
+      {
+        "shell": "37",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 98
+      },
+      {
+        "shell": "37",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 60
+      }
+    ],
+    "floor_mm": -3.919005393641928e-06,
+    "bounds_mm": [
+      [
+        -0.049921563738584515,
+        -0.005698830552399158,
+        -3.919005393641928e-09
+      ],
+      [
+        0.0919500115275383,
+        0.1057758892774582,
+        0.06480000334978103
+      ]
+    ],
+    "score": 120561
+  },
+  {
+    "scale": 1.5,
+    "translation_mm": [
+      -7.399999999999999,
+      -17.0,
+      -3.5
+    ],
+    "foot_crossing": 6276,
+    "sole_crossing": 2462,
+    "triangle_pairs": 8852,
+    "pairs": [
+      {
+        "shell": "33",
+        "robot": "27",
+        "name": "leg / xl330",
+        "count": 203
+      },
+      {
+        "shell": "33",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 494
+      },
+      {
+        "shell": "33",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 1514
+      },
+      {
+        "shell": "33",
+        "robot": "32",
+        "name": "ankle_left / ankle_left",
+        "count": 251
+      },
+      {
+        "shell": "35",
+        "robot": "20",
+        "name": "upper_leg_left / upper_leg_left",
+        "count": 447
+      },
+      {
+        "shell": "35",
+        "robot": "21",
+        "name": "upper_leg_left / xl330",
+        "count": 565
+      },
+      {
+        "shell": "35",
+        "robot": "22",
+        "name": "upper_leg_left / upper_leg_rigidity_plate",
+        "count": 39
+      },
+      {
+        "shell": "35",
+        "robot": "23",
+        "name": "upper_leg_left / seeed_bearing__configuration__22x16x4",
+        "count": 291
+      },
+      {
+        "shell": "35",
+        "robot": "25",
+        "name": "leg / leg",
+        "count": 569
+      },
+      {
+        "shell": "35",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 1529
+      },
+      {
+        "shell": "35",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 2593
+      },
+      {
+        "shell": "35",
+        "robot": "32",
+        "name": "ankle_left / ankle_left",
+        "count": 197
+      },
+      {
+        "shell": "37",
+        "robot": "21",
+        "name": "upper_leg_left / xl330",
+        "count": 8
+      },
+      {
+        "shell": "37",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 76
+      },
+      {
+        "shell": "37",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 70
+      },
+      {
+        "shell": "37",
+        "robot": "32",
+        "name": "ankle_left / ankle_left",
+        "count": 6
+      }
+    ],
+    "floor_mm": 0.9999960809946059,
+    "bounds_mm": [
+      [
+        -0.057921563738584515,
+        -0.00969883055239916,
+        0.000999996080994606
+      ],
+      [
+        0.0839500115275383,
+        0.10177588927745819,
+        0.06580000334978103
+      ]
+    ],
+    "score": 120852
+  },
+  {
+    "scale": 1.5,
+    "translation_mm": [
+      -7.399999999999999,
+      -13.0,
+      -3.5
+    ],
+    "foot_crossing": 6389,
+    "sole_crossing": 2445,
+    "triangle_pairs": 9058,
+    "pairs": [
+      {
+        "shell": "33",
+        "robot": "27",
+        "name": "leg / xl330",
+        "count": 199
+      },
+      {
+        "shell": "33",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 484
+      },
+      {
+        "shell": "33",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 1518
+      },
+      {
+        "shell": "33",
+        "robot": "32",
+        "name": "ankle_left / ankle_left",
+        "count": 244
+      },
+      {
+        "shell": "35",
+        "robot": "20",
+        "name": "upper_leg_left / upper_leg_left",
+        "count": 446
+      },
+      {
+        "shell": "35",
+        "robot": "21",
+        "name": "upper_leg_left / xl330",
+        "count": 572
+      },
+      {
+        "shell": "35",
+        "robot": "22",
+        "name": "upper_leg_left / upper_leg_rigidity_plate",
+        "count": 37
+      },
+      {
+        "shell": "35",
+        "robot": "23",
+        "name": "upper_leg_left / seeed_bearing__configuration__22x16x4",
+        "count": 195
+      },
+      {
+        "shell": "35",
+        "robot": "25",
+        "name": "leg / leg",
+        "count": 680
+      },
+      {
+        "shell": "35",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 1622
+      },
+      {
+        "shell": "35",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 2636
+      },
+      {
+        "shell": "35",
+        "robot": "32",
+        "name": "ankle_left / ankle_left",
+        "count": 246
+      },
+      {
+        "shell": "37",
+        "robot": "20",
+        "name": "upper_leg_left / upper_leg_left",
+        "count": 10
+      },
+      {
+        "shell": "37",
+        "robot": "21",
+        "name": "upper_leg_left / xl330",
+        "count": 6
+      },
+      {
+        "shell": "37",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 73
+      },
+      {
+        "shell": "37",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 56
+      },
+      {
+        "shell": "37",
+        "robot": "32",
+        "name": "ankle_left / ankle_left",
+        "count": 34
+      }
+    ],
+    "floor_mm": 0.9999960809946059,
+    "bounds_mm": [
+      [
+        -0.057921563738584515,
+        -0.005698830552399158,
+        0.000999996080994606
+      ],
+      [
+        0.0839500115275383,
+        0.1057758892774582,
+        0.06580000334978103
+      ]
+    ],
+    "score": 121848
+  },
+  {
+    "scale": 1.5,
+    "translation_mm": [
+      -3.3999999999999986,
+      -9.0,
+      -4.5
+    ],
+    "foot_crossing": 6019,
+    "sole_crossing": 2681,
+    "triangle_pairs": 8302,
+    "pairs": [
+      {
+        "shell": "33",
+        "robot": "27",
+        "name": "leg / xl330",
+        "count": 61
+      },
+      {
+        "shell": "33",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 622
+      },
+      {
+        "shell": "33",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 1769
+      },
+      {
+        "shell": "33",
+        "robot": "32",
+        "name": "ankle_left / ankle_left",
+        "count": 229
+      },
+      {
+        "shell": "35",
+        "robot": "20",
+        "name": "upper_leg_left / upper_leg_left",
+        "count": 401
+      },
+      {
+        "shell": "35",
+        "robot": "21",
+        "name": "upper_leg_left / xl330",
+        "count": 477
+      },
+      {
+        "shell": "35",
+        "robot": "22",
+        "name": "upper_leg_left / upper_leg_rigidity_plate",
+        "count": 28
+      },
+      {
+        "shell": "35",
+        "robot": "23",
+        "name": "upper_leg_left / seeed_bearing__configuration__22x16x4",
+        "count": 163
+      },
+      {
+        "shell": "35",
+        "robot": "25",
+        "name": "leg / leg",
+        "count": 739
+      },
+      {
+        "shell": "35",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 1557
+      },
+      {
+        "shell": "35",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 1945
+      },
+      {
+        "shell": "35",
+        "robot": "32",
+        "name": "ankle_left / ankle_left",
+        "count": 109
+      },
+      {
+        "shell": "37",
+        "robot": "20",
+        "name": "upper_leg_left / upper_leg_left",
+        "count": 10
+      },
+      {
+        "shell": "37",
+        "robot": "21",
+        "name": "upper_leg_left / xl330",
+        "count": 10
+      },
+      {
+        "shell": "37",
+        "robot": "22",
+        "name": "upper_leg_left / upper_leg_rigidity_plate",
+        "count": 10
+      },
+      {
+        "shell": "37",
+        "robot": "23",
+        "name": "upper_leg_left / seeed_bearing__configuration__22x16x4",
+        "count": 38
+      },
+      {
+        "shell": "37",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 80
+      },
+      {
+        "shell": "37",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 46
+      },
+      {
+        "shell": "37",
+        "robot": "32",
+        "name": "ankle_left / ankle_left",
+        "count": 8
+      }
+    ],
+    "floor_mm": -3.919005393641928e-06,
+    "bounds_mm": [
+      [
+        -0.05392156373858452,
+        -0.0016988305523991578,
+        -3.919005393641928e-09
+      ],
+      [
+        0.0879500115275383,
+        0.1097758892774582,
+        0.06480000334978103
+      ]
+    ],
+    "score": 122112
+  },
+  {
+    "scale": 1.4,
+    "translation_mm": [
+      -2.639999999999999,
+      -16.799999999999997,
+      -4.199999999999999
+    ],
+    "foot_crossing": 5192,
+    "sole_crossing": 3224,
+    "triangle_pairs": 7080,
+    "pairs": [
+      {
+        "shell": "33",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 957
+      },
+      {
+        "shell": "33",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 2050
+      },
+      {
+        "shell": "33",
+        "robot": "32",
+        "name": "ankle_left / ankle_left",
+        "count": 217
+      },
+      {
+        "shell": "35",
+        "robot": "20",
+        "name": "upper_leg_left / upper_leg_left",
+        "count": 174
+      },
+      {
+        "shell": "35",
+        "robot": "21",
+        "name": "upper_leg_left / xl330",
+        "count": 287
+      },
+      {
+        "shell": "35",
+        "robot": "22",
+        "name": "upper_leg_left / upper_leg_rigidity_plate",
+        "count": 45
+      },
+      {
+        "shell": "35",
+        "robot": "23",
+        "name": "upper_leg_left / seeed_bearing__configuration__22x16x4",
+        "count": 430
+      },
+      {
+        "shell": "35",
+        "robot": "25",
+        "name": "leg / leg",
+        "count": 603
+      },
+      {
+        "shell": "35",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 1141
+      },
+      {
+        "shell": "35",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 934
+      },
+      {
+        "shell": "35",
+        "robot": "32",
+        "name": "ankle_left / ankle_left",
+        "count": 126
+      },
+      {
+        "shell": "37",
+        "robot": "21",
+        "name": "upper_leg_left / xl330",
+        "count": 6
+      },
+      {
+        "shell": "37",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 80
+      },
+      {
+        "shell": "37",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 30
+      }
+    ],
+    "floor_mm": -3.4093856800254674e-06,
+    "bounds_mm": [
+      [
+        -0.04979345799922943,
+        -0.009985575585812326,
+        -3.4093856800254674e-09
+      ],
+      [
+        0.08262001125574112,
+        0.09405750162601471,
+        0.06048000262975693
+      ]
+    ],
+    "score": 123480
+  },
+  {
+    "scale": 1.4,
+    "translation_mm": [
+      1.3600000000000012,
+      -4.799999999999997,
+      -3.1999999999999993
+    ],
+    "foot_crossing": 6142,
+    "sole_crossing": 2706,
+    "triangle_pairs": 8101,
+    "pairs": [
+      {
+        "shell": "33",
+        "robot": "27",
+        "name": "leg / xl330",
+        "count": 53
+      },
+      {
+        "shell": "33",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 670
+      },
+      {
+        "shell": "33",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 1784
+      },
+      {
+        "shell": "33",
+        "robot": "32",
+        "name": "ankle_left / ankle_left",
+        "count": 199
+      },
+      {
+        "shell": "35",
+        "robot": "20",
+        "name": "upper_leg_left / upper_leg_left",
+        "count": 286
+      },
+      {
+        "shell": "35",
+        "robot": "21",
+        "name": "upper_leg_left / xl330",
+        "count": 499
+      },
+      {
+        "shell": "35",
+        "robot": "22",
+        "name": "upper_leg_left / upper_leg_rigidity_plate",
+        "count": 66
+      },
+      {
+        "shell": "35",
+        "robot": "23",
+        "name": "upper_leg_left / seeed_bearing__configuration__22x16x4",
+        "count": 145
+      },
+      {
+        "shell": "35",
+        "robot": "25",
+        "name": "leg / leg",
+        "count": 683
+      },
+      {
+        "shell": "35",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 1461
+      },
+      {
+        "shell": "35",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 2123
+      },
+      {
+        "shell": "37",
+        "robot": "21",
+        "name": "upper_leg_left / xl330",
+        "count": 18
+      },
+      {
+        "shell": "37",
+        "robot": "22",
+        "name": "upper_leg_left / upper_leg_rigidity_plate",
+        "count": 10
+      },
+      {
+        "shell": "37",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 40
+      },
+      {
+        "shell": "37",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 64
+      }
+    ],
+    "floor_mm": 0.9999965906143196,
+    "bounds_mm": [
+      [
+        -0.04579345799922943,
+        0.0020144244141876728,
+        0.0009999965906143196
+      ],
+      [
+        0.08662001125574112,
+        0.10605750162601471,
+        0.061480002629756926
+      ]
+    ],
+    "score": 123641
+  },
+  {
+    "scale": 1.5,
+    "translation_mm": [
+      0.6000000000000014,
+      -17.0,
+      -2.5
+    ],
+    "foot_crossing": 6273,
+    "sole_crossing": 2612,
+    "triangle_pairs": 8769,
+    "pairs": [
+      {
+        "shell": "33",
+        "robot": "27",
+        "name": "leg / xl330",
+        "count": 248
+      },
+      {
+        "shell": "33",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 509
+      },
+      {
+        "shell": "33",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 1437
+      },
+      {
+        "shell": "33",
+        "robot": "32",
+        "name": "ankle_left / ankle_left",
+        "count": 418
+      },
+      {
+        "shell": "35",
+        "robot": "20",
+        "name": "upper_leg_left / upper_leg_left",
+        "count": 447
+      },
+      {
+        "shell": "35",
+        "robot": "21",
+        "name": "upper_leg_left / xl330",
+        "count": 379
+      },
+      {
+        "shell": "35",
+        "robot": "22",
+        "name": "upper_leg_left / upper_leg_rigidity_plate",
+        "count": 36
+      },
+      {
+        "shell": "35",
+        "robot": "23",
+        "name": "upper_leg_left / seeed_bearing__configuration__22x16x4",
+        "count": 353
+      },
+      {
+        "shell": "35",
+        "robot": "25",
+        "name": "leg / leg",
+        "count": 576
+      },
+      {
+        "shell": "35",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 1367
+      },
+      {
+        "shell": "35",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 2806
+      },
+      {
+        "shell": "37",
+        "robot": "21",
+        "name": "upper_leg_left / xl330",
+        "count": 21
+      },
+      {
+        "shell": "37",
+        "robot": "25",
+        "name": "leg / leg",
+        "count": 18
+      },
+      {
+        "shell": "37",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 52
+      },
+      {
+        "shell": "37",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 102
+      }
+    ],
+    "floor_mm": 1.999996080994606,
+    "bounds_mm": [
+      [
+        -0.049921563738584515,
+        -0.00969883055239916,
+        0.001999996080994606
+      ],
+      [
+        0.0919500115275383,
+        0.10177588927745819,
+        0.06680000334978103
+      ]
+    ],
+    "score": 123739
+  },
+  {
+    "scale": 1.5,
+    "translation_mm": [
+      -11.399999999999999,
+      -21.0,
+      -3.5
+    ],
+    "foot_crossing": 6348,
+    "sole_crossing": 2564,
+    "triangle_pairs": 9132,
+    "pairs": [
+      {
+        "shell": "33",
+        "robot": "27",
+        "name": "leg / xl330",
+        "count": 223
+      },
+      {
+        "shell": "33",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 586
+      },
+      {
+        "shell": "33",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 1510
+      },
+      {
+        "shell": "33",
+        "robot": "32",
+        "name": "ankle_left / ankle_left",
+        "count": 245
+      },
+      {
+        "shell": "35",
+        "robot": "20",
+        "name": "upper_leg_left / upper_leg_left",
+        "count": 471
+      },
+      {
+        "shell": "35",
+        "robot": "21",
+        "name": "upper_leg_left / xl330",
+        "count": 532
+      },
+      {
+        "shell": "35",
+        "robot": "22",
+        "name": "upper_leg_left / upper_leg_rigidity_plate",
+        "count": 41
+      },
+      {
+        "shell": "35",
+        "robot": "23",
+        "name": "upper_leg_left / seeed_bearing__configuration__22x16x4",
+        "count": 225
+      },
+      {
+        "shell": "35",
+        "robot": "25",
+        "name": "leg / leg",
+        "count": 548
+      },
+      {
+        "shell": "35",
+        "robot": "27",
+        "name": "leg / xl330",
+        "count": 224
+      },
+      {
+        "shell": "35",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 1374
+      },
+      {
+        "shell": "35",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 2733
+      },
+      {
+        "shell": "35",
+        "robot": "32",
+        "name": "ankle_left / ankle_left",
+        "count": 195
+      },
+      {
+        "shell": "37",
+        "robot": "21",
+        "name": "upper_leg_left / xl330",
+        "count": 6
+      },
+      {
+        "shell": "37",
+        "robot": "27",
+        "name": "leg / xl330",
+        "count": 46
+      },
+      {
+        "shell": "37",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 77
+      },
+      {
+        "shell": "37",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 68
+      },
+      {
+        "shell": "37",
+        "robot": "32",
+        "name": "ankle_left / ankle_left",
+        "count": 28
+      }
+    ],
+    "floor_mm": 0.9999960809946059,
+    "bounds_mm": [
+      [
+        -0.06192156373858452,
+        -0.01369883055239916,
+        0.000999996080994606
+      ],
+      [
+        0.0799500115275383,
+        0.09777588927745819,
+        0.06580000334978103
+      ]
+    ],
+    "score": 123892
+  },
+  {
+    "scale": 1.4,
+    "translation_mm": [
+      1.3600000000000012,
+      -16.799999999999997,
+      -3.1999999999999993
+    ],
+    "foot_crossing": 5649,
+    "sole_crossing": 2998,
+    "triangle_pairs": 7486,
+    "pairs": [
+      {
+        "shell": "33",
+        "robot": "27",
+        "name": "leg / xl330",
+        "count": 65
+      },
+      {
+        "shell": "33",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 819
+      },
+      {
+        "shell": "33",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 1872
+      },
+      {
+        "shell": "33",
+        "robot": "32",
+        "name": "ankle_left / ankle_left",
+        "count": 242
+      },
+      {
+        "shell": "35",
+        "robot": "20",
+        "name": "upper_leg_left / upper_leg_left",
+        "count": 169
+      },
+      {
+        "shell": "35",
+        "robot": "21",
+        "name": "upper_leg_left / xl330",
+        "count": 308
+      },
+      {
+        "shell": "35",
+        "robot": "22",
+        "name": "upper_leg_left / upper_leg_rigidity_plate",
+        "count": 40
+      },
+      {
+        "shell": "35",
+        "robot": "23",
+        "name": "upper_leg_left / seeed_bearing__configuration__22x16x4",
+        "count": 405
+      },
+      {
+        "shell": "35",
+        "robot": "25",
+        "name": "leg / leg",
+        "count": 596
+      },
+      {
+        "shell": "35",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 1202
+      },
+      {
+        "shell": "35",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 1702
+      },
+      {
+        "shell": "37",
+        "robot": "21",
+        "name": "upper_leg_left / xl330",
+        "count": 6
+      },
+      {
+        "shell": "37",
+        "robot": "23",
+        "name": "upper_leg_left / seeed_bearing__configuration__22x16x4",
+        "count": 6
+      },
+      {
+        "shell": "37",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 20
+      },
+      {
+        "shell": "37",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 34
+      }
+    ],
+    "floor_mm": 0.9999965906143196,
+    "bounds_mm": [
+      [
+        -0.04579345799922943,
+        -0.009985575585812326,
+        0.0009999965906143196
+      ],
+      [
+        0.08662001125574112,
+        0.09405750162601471,
+        0.061480002629756926
+      ]
+    ],
+    "score": 123936
+  },
+  {
+    "scale": 1.5,
+    "translation_mm": [
+      -7.399999999999999,
+      -17.0,
+      -4.5
+    ],
+    "foot_crossing": 5929,
+    "sole_crossing": 2819,
+    "triangle_pairs": 8571,
+    "pairs": [
+      {
+        "shell": "33",
+        "robot": "27",
+        "name": "leg / xl330",
+        "count": 101
+      },
+      {
+        "shell": "33",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 695
+      },
+      {
+        "shell": "33",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 1762
+      },
+      {
+        "shell": "33",
+        "robot": "32",
+        "name": "ankle_left / ankle_left",
+        "count": 261
+      },
+      {
+        "shell": "35",
+        "robot": "20",
+        "name": "upper_leg_left / upper_leg_left",
+        "count": 467
+      },
+      {
+        "shell": "35",
+        "robot": "21",
+        "name": "upper_leg_left / xl330",
+        "count": 550
+      },
+      {
+        "shell": "35",
+        "robot": "22",
+        "name": "upper_leg_left / upper_leg_rigidity_plate",
+        "count": 38
+      },
+      {
+        "shell": "35",
+        "robot": "23",
+        "name": "upper_leg_left / seeed_bearing__configuration__22x16x4",
+        "count": 305
+      },
+      {
+        "shell": "35",
+        "robot": "25",
+        "name": "leg / leg",
+        "count": 637
+      },
+      {
+        "shell": "35",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 1549
+      },
+      {
+        "shell": "35",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 1831
+      },
+      {
+        "shell": "35",
+        "robot": "32",
+        "name": "ankle_left / ankle_left",
+        "count": 271
+      },
+      {
+        "shell": "37",
+        "robot": "28",
+        "name": "ankle_left / sole_left",
+        "count": 62
+      },
+      {
+        "shell": "37",
+        "robot": "30",
+        "name": "ankle_left / foot_left",
+        "count": 30
+      },
+      {
+        "shell": "37",
+        "robot": "32",
+        "name": "ankle_left / ankle_left",
+        "count": 12
+      }
+    ],
+    "floor_mm": -3.919005393641928e-06,
+    "bounds_mm": [
+      [
+        -0.057921563738584515,
+        -0.00969883055239916,
+        -3.919005393641928e-09
+      ],
+      [
+        0.0839500115275383,
+        0.10177588927745819,
+        0.06480000334978103
+      ]
+    ],
+    "score": 124241
+  }
+]

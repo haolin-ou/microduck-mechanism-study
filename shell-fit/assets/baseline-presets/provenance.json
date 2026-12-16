@@ -1,0 +1,522 @@
+[
+  {
+    "path": "shark-shell.json",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/shark-shell.json",
+    "source_sha256": "72bad6cf8fb419d75592615a1f24e4f474e9c58d89d5db797e3fdc534fec3239",
+    "published_sha256": "888a5861a477ea463acc0807c53fbc44fede47ae39c975719cb09e4d0fa1c335",
+    "bytes": 15675,
+    "changes": "Only mesh_file paths and JSON formatting changed",
+    "mesh_mappings": [
+      {
+        "part_id": "75537b417925b58d2323724ab251749c",
+        "mesh": "shell_00.stl",
+        "verified_mesh_sha256": "cd43cfcb39254c6c813e185fa08622226dfe442759b9fa22025020ad79b7db08"
+      },
+      {
+        "part_id": "d639e71b64cb84f47142b4b2d1d643ab",
+        "mesh": "shell_01.stl",
+        "verified_mesh_sha256": "3f5e9f51a4e54bdd658ba190258ee0fff0f985670266420a59f4a89ed4025083"
+      },
+      {
+        "part_id": "5d140cdece0e750d42ef3867911a37f2",
+        "mesh": "shell_02.stl",
+        "verified_mesh_sha256": "7ceb328d0c548e58429a9041156ec41cc3abc012c7bcb4062550e4829a8f20e1"
+      },
+      {
+        "part_id": "3bc1f58c49859a63f278d1c04ac4a61b",
+        "mesh": "shell_03.stl",
+        "verified_mesh_sha256": "8fb74a7c866baec42750c8a36ac004ccdbc5c28fbbfbca6416f43d1ee72e7bb6"
+      },
+      {
+        "part_id": "d068d9b88ba50c1341b266bca5e371be",
+        "mesh": "shell_04.stl",
+        "verified_mesh_sha256": "b3dffff1168c56ce07db4f38c5fed972fdf8f722097d23504a354975936f0823"
+      },
+      {
+        "part_id": "0549e5dd996e8509f94a8f783c2e6ae9",
+        "mesh": "shell_05.stl",
+        "verified_mesh_sha256": "c41a312508e07703be24777f3b521772f07632514ebaa03394710db924ceb6c6"
+      },
+      {
+        "part_id": "34c0a3f9d669e40e27b109cadef02868",
+        "mesh": "shell_06.stl",
+        "verified_mesh_sha256": "17b139150bedcd4650f9ba4b7ebf5a0ca10ef58d44d94d7636d7bedccf74b1a0"
+      },
+      {
+        "part_id": "1e6df233f23908b32bb4d539a3d6d600",
+        "mesh": "shell_07.stl",
+        "verified_mesh_sha256": "c1b3a2bffdeeb09b3ae3004c2146ed4f024e0a9506bf8805db8d525a2b53809b"
+      },
+      {
+        "part_id": "a2908e7ce0bea97eb572bedfb40dc6aa",
+        "mesh": "shell_08.stl",
+        "verified_mesh_sha256": "d52ea7d0d9cb53449f0f5b9d070168fad21e82f5e574eb02667522ac013aae8f"
+      },
+      {
+        "part_id": "5cb1a5a649589a0b6cc6c3fb8e63905c",
+        "mesh": "shell_09.stl",
+        "verified_mesh_sha256": "5243ec826b2c9d46fbdda04f757d487ecb392335bbaad10ba8583f2ef5936607"
+      },
+      {
+        "part_id": "c659231b7506644f3b7de576d9dcd89f",
+        "mesh": "shell_10.stl",
+        "verified_mesh_sha256": "d15f033e2a10da62beeb497844bbee20e7c0fe5faea7edd3cd2dedd5d173acc6"
+      },
+      {
+        "part_id": "2ffc769833ff81e5cd2f8252103f5d7e",
+        "mesh": "shell_11.stl",
+        "verified_mesh_sha256": "2c69f735465e30d36f26d3c41309718748421e3c5d65dea1f8a8c7011cafec98"
+      },
+      {
+        "part_id": "5fb2b95d94074ad9d69a75014036a66d",
+        "mesh": "shell_12.stl",
+        "verified_mesh_sha256": "e86c4640bf3f786033e0c937a87ac9b9889c6ebd52bbf6c42fafba1efabaed21"
+      },
+      {
+        "part_id": "fce5cd8856e693f704ceac285e6ba48b",
+        "mesh": "shell_13.stl",
+        "verified_mesh_sha256": "aef1b61f29c3870e789225ae7948cf285ddffc73ba791ff465e0da9912d7ebe5"
+      },
+      {
+        "part_id": "0edc36793e3371cc19d044549e6695d5",
+        "mesh": "shell_14.stl",
+        "verified_mesh_sha256": "b259e0ee84a420e848a688bbefb18b859a768e17d581b83829d9f8367365fa0d"
+      },
+      {
+        "part_id": "71a38e62552d844a9cc42e5d178a68ea",
+        "mesh": "shell_15.stl",
+        "verified_mesh_sha256": "520b64660ae97c454c1f5ef223217cdf9918c1135342da3fca47d1f99fc5df16"
+      },
+      {
+        "part_id": "a8c04437a7b8229457511334b981299a",
+        "mesh": "shell_16.stl",
+        "verified_mesh_sha256": "bed5d97a728d445ae83636d2b755162c7ed6bf2ddb9da68e851e8b12cb77abc7"
+      },
+      {
+        "part_id": "8dd31b90a5e0432f14f45f3af65a4683",
+        "mesh": "shell_17.stl",
+        "verified_mesh_sha256": "822ac55453a49b07a8813d1844c55badb97ad57fa26e98febda8c03d650e27c8"
+      },
+      {
+        "part_id": "c494fb28ab3bafed9b0896c02051df61",
+        "mesh": "shell_18.stl",
+        "verified_mesh_sha256": "d20c28033219479ee47c86bbce6d499741a7476111835661a4fd5b322adf451e"
+      },
+      {
+        "part_id": "0bbe01ba552075d9af7547ce3e9919ed",
+        "mesh": "shell_19.stl",
+        "verified_mesh_sha256": "d5433ed2da33791bfe3021df438d0932ce0354ee5b3270271f7707ff95ad032b"
+      },
+      {
+        "part_id": "38710085e719e227ebf574a062b0f7eb",
+        "mesh": "shell_20.stl",
+        "verified_mesh_sha256": "3fde2097e7eac2e7d5ac3faa3a346102a8d3e010b5e8ad301f7a7f3b7209a480"
+      },
+      {
+        "part_id": "6d863ed1cbaad7261c57adf5754e401f",
+        "mesh": "shell_21.stl",
+        "verified_mesh_sha256": "426115db29ed7811245c77c38fc03edcccaef1a62f91fe2de522e851c090b8be"
+      },
+      {
+        "part_id": "8974ddf6a9f1477edd9a2227d7636747",
+        "mesh": "shell_22.stl",
+        "verified_mesh_sha256": "a1e5066fa657a231b60336c1f03114303a95f4ad633016ffc18aefe7e002d4b8"
+      },
+      {
+        "part_id": "f01f2002db78c03f36732c58a479f5a5",
+        "mesh": "shell_23.stl",
+        "verified_mesh_sha256": "d01aafa807a3a9f5d6f631c3077743ec59531d6205248aeb2c1e814c79f9cc2e"
+      }
+    ]
+  },
+  {
+    "path": "shark-shell-reference.json",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/shark-shell-reference.json",
+    "source_sha256": "bf3155d5fc53f271bbd90ee8d7fde74b3ce71ebaa35700c8cb2202476da2d336",
+    "published_sha256": "74ee86f5880ef86e423326c317d18b9096cec8e77576fc9bf9051473359c5368",
+    "bytes": 28119,
+    "changes": "Only mesh_file paths and JSON formatting changed",
+    "mesh_mappings": [
+      {
+        "part_id": "75537b417925b58d2323724ab251749c",
+        "mesh": "shell_00.stl",
+        "verified_mesh_sha256": "cd43cfcb39254c6c813e185fa08622226dfe442759b9fa22025020ad79b7db08"
+      },
+      {
+        "part_id": "d639e71b64cb84f47142b4b2d1d643ab",
+        "mesh": "shell_01.stl",
+        "verified_mesh_sha256": "3f5e9f51a4e54bdd658ba190258ee0fff0f985670266420a59f4a89ed4025083"
+      },
+      {
+        "part_id": "5d140cdece0e750d42ef3867911a37f2",
+        "mesh": "shell_02.stl",
+        "verified_mesh_sha256": "7ceb328d0c548e58429a9041156ec41cc3abc012c7bcb4062550e4829a8f20e1"
+      },
+      {
+        "part_id": "3bc1f58c49859a63f278d1c04ac4a61b",
+        "mesh": "shell_03.stl",
+        "verified_mesh_sha256": "8fb74a7c866baec42750c8a36ac004ccdbc5c28fbbfbca6416f43d1ee72e7bb6"
+      },
+      {
+        "part_id": "d068d9b88ba50c1341b266bca5e371be",
+        "mesh": "shell_04.stl",
+        "verified_mesh_sha256": "b3dffff1168c56ce07db4f38c5fed972fdf8f722097d23504a354975936f0823"
+      },
+      {
+        "part_id": "0549e5dd996e8509f94a8f783c2e6ae9",
+        "mesh": "shell_05.stl",
+        "verified_mesh_sha256": "c41a312508e07703be24777f3b521772f07632514ebaa03394710db924ceb6c6"
+      },
+      {
+        "part_id": "34c0a3f9d669e40e27b109cadef02868",
+        "mesh": "shell_06.stl",
+        "verified_mesh_sha256": "17b139150bedcd4650f9ba4b7ebf5a0ca10ef58d44d94d7636d7bedccf74b1a0"
+      },
+      {
+        "part_id": "1e6df233f23908b32bb4d539a3d6d600",
+        "mesh": "shell_07.stl",
+        "verified_mesh_sha256": "c1b3a2bffdeeb09b3ae3004c2146ed4f024e0a9506bf8805db8d525a2b53809b"
+      },
+      {
+        "part_id": "a2908e7ce0bea97eb572bedfb40dc6aa",
+        "mesh": "shell_08.stl",
+        "verified_mesh_sha256": "d52ea7d0d9cb53449f0f5b9d070168fad21e82f5e574eb02667522ac013aae8f"
+      },
+      {
+        "part_id": "5cb1a5a649589a0b6cc6c3fb8e63905c",
+        "mesh": "shell_09.stl",
+        "verified_mesh_sha256": "5243ec826b2c9d46fbdda04f757d487ecb392335bbaad10ba8583f2ef5936607"
+      },
+      {
+        "part_id": "c659231b7506644f3b7de576d9dcd89f",
+        "mesh": "shell_10.stl",
+        "verified_mesh_sha256": "d15f033e2a10da62beeb497844bbee20e7c0fe5faea7edd3cd2dedd5d173acc6"
+      },
+      {
+        "part_id": "2ffc769833ff81e5cd2f8252103f5d7e",
+        "mesh": "shell_11.stl",
+        "verified_mesh_sha256": "2c69f735465e30d36f26d3c41309718748421e3c5d65dea1f8a8c7011cafec98"
+      },
+      {
+        "part_id": "5fb2b95d94074ad9d69a75014036a66d",
+        "mesh": "shell_12.stl",
+        "verified_mesh_sha256": "e86c4640bf3f786033e0c937a87ac9b9889c6ebd52bbf6c42fafba1efabaed21"
+      },
+      {
+        "part_id": "fce5cd8856e693f704ceac285e6ba48b",
+        "mesh": "shell_13.stl",
+        "verified_mesh_sha256": "aef1b61f29c3870e789225ae7948cf285ddffc73ba791ff465e0da9912d7ebe5"
+      },
+      {
+        "part_id": "0edc36793e3371cc19d044549e6695d5",
+        "mesh": "shell_14.stl",
+        "verified_mesh_sha256": "b259e0ee84a420e848a688bbefb18b859a768e17d581b83829d9f8367365fa0d"
+      },
+      {
+        "part_id": "71a38e62552d844a9cc42e5d178a68ea",
+        "mesh": "shell_15.stl",
+        "verified_mesh_sha256": "520b64660ae97c454c1f5ef223217cdf9918c1135342da3fca47d1f99fc5df16"
+      },
+      {
+        "part_id": "a8c04437a7b8229457511334b981299a",
+        "mesh": "shell_16.stl",
+        "verified_mesh_sha256": "bed5d97a728d445ae83636d2b755162c7ed6bf2ddb9da68e851e8b12cb77abc7"
+      },
+      {
+        "part_id": "8dd31b90a5e0432f14f45f3af65a4683",
+        "mesh": "shell_17.stl",
+        "verified_mesh_sha256": "822ac55453a49b07a8813d1844c55badb97ad57fa26e98febda8c03d650e27c8"
+      },
+      {
+        "part_id": "c494fb28ab3bafed9b0896c02051df61",
+        "mesh": "shell_18.stl",
+        "verified_mesh_sha256": "d20c28033219479ee47c86bbce6d499741a7476111835661a4fd5b322adf451e"
+      },
+      {
+        "part_id": "0bbe01ba552075d9af7547ce3e9919ed",
+        "mesh": "shell_19.stl",
+        "verified_mesh_sha256": "d5433ed2da33791bfe3021df438d0932ce0354ee5b3270271f7707ff95ad032b"
+      },
+      {
+        "part_id": "38710085e719e227ebf574a062b0f7eb",
+        "mesh": "shell_20.stl",
+        "verified_mesh_sha256": "3fde2097e7eac2e7d5ac3faa3a346102a8d3e010b5e8ad301f7a7f3b7209a480"
+      },
+      {
+        "part_id": "6d863ed1cbaad7261c57adf5754e401f",
+        "mesh": "shell_21.stl",
+        "verified_mesh_sha256": "426115db29ed7811245c77c38fc03edcccaef1a62f91fe2de522e851c090b8be"
+      },
+      {
+        "part_id": "8974ddf6a9f1477edd9a2227d7636747",
+        "mesh": "shell_22.stl",
+        "verified_mesh_sha256": "a1e5066fa657a231b60336c1f03114303a95f4ad633016ffc18aefe7e002d4b8"
+      },
+      {
+        "part_id": "f01f2002db78c03f36732c58a479f5a5",
+        "mesh": "shell_23.stl",
+        "verified_mesh_sha256": "d01aafa807a3a9f5d6f631c3077743ec59531d6205248aeb2c1e814c79f9cc2e"
+      }
+    ]
+  },
+  {
+    "path": "shark-shell-inspection.json",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/shark-shell-inspection.json",
+    "source_sha256": "dbf924e200d82fa051d58ba5b985fe988fec549faf98714aa6981b865d467565",
+    "published_sha256": "fac580e8ea3e98d1b99b461c5ca82a62cfbee6424571938bcf4a1df576c3b991",
+    "bytes": 28417,
+    "changes": "Only mesh_file paths and JSON formatting changed",
+    "mesh_mappings": [
+      {
+        "part_id": "75537b417925b58d2323724ab251749c",
+        "mesh": "shell_00.stl",
+        "verified_mesh_sha256": "cd43cfcb39254c6c813e185fa08622226dfe442759b9fa22025020ad79b7db08"
+      },
+      {
+        "part_id": "d639e71b64cb84f47142b4b2d1d643ab",
+        "mesh": "shell_01.stl",
+        "verified_mesh_sha256": "3f5e9f51a4e54bdd658ba190258ee0fff0f985670266420a59f4a89ed4025083"
+      },
+      {
+        "part_id": "5d140cdece0e750d42ef3867911a37f2",
+        "mesh": "shell_02.stl",
+        "verified_mesh_sha256": "7ceb328d0c548e58429a9041156ec41cc3abc012c7bcb4062550e4829a8f20e1"
+      },
+      {
+        "part_id": "3bc1f58c49859a63f278d1c04ac4a61b",
+        "mesh": "shell_03.stl",
+        "verified_mesh_sha256": "8fb74a7c866baec42750c8a36ac004ccdbc5c28fbbfbca6416f43d1ee72e7bb6"
+      },
+      {
+        "part_id": "d068d9b88ba50c1341b266bca5e371be",
+        "mesh": "shell_04.stl",
+        "verified_mesh_sha256": "b3dffff1168c56ce07db4f38c5fed972fdf8f722097d23504a354975936f0823"
+      },
+      {
+        "part_id": "0549e5dd996e8509f94a8f783c2e6ae9",
+        "mesh": "shell_05.stl",
+        "verified_mesh_sha256": "c41a312508e07703be24777f3b521772f07632514ebaa03394710db924ceb6c6"
+      },
+      {
+        "part_id": "34c0a3f9d669e40e27b109cadef02868",
+        "mesh": "shell_06.stl",
+        "verified_mesh_sha256": "17b139150bedcd4650f9ba4b7ebf5a0ca10ef58d44d94d7636d7bedccf74b1a0"
+      },
+      {
+        "part_id": "1e6df233f23908b32bb4d539a3d6d600",
+        "mesh": "shell_07.stl",
+        "verified_mesh_sha256": "c1b3a2bffdeeb09b3ae3004c2146ed4f024e0a9506bf8805db8d525a2b53809b"
+      },
+      {
+        "part_id": "a2908e7ce0bea97eb572bedfb40dc6aa",
+        "mesh": "shell_08.stl",
+        "verified_mesh_sha256": "d52ea7d0d9cb53449f0f5b9d070168fad21e82f5e574eb02667522ac013aae8f"
+      },
+      {
+        "part_id": "5cb1a5a649589a0b6cc6c3fb8e63905c",
+        "mesh": "shell_09.stl",
+        "verified_mesh_sha256": "5243ec826b2c9d46fbdda04f757d487ecb392335bbaad10ba8583f2ef5936607"
+      },
+      {
+        "part_id": "c659231b7506644f3b7de576d9dcd89f",
+        "mesh": "shell_10.stl",
+        "verified_mesh_sha256": "d15f033e2a10da62beeb497844bbee20e7c0fe5faea7edd3cd2dedd5d173acc6"
+      },
+      {
+        "part_id": "2ffc769833ff81e5cd2f8252103f5d7e",
+        "mesh": "shell_11.stl",
+        "verified_mesh_sha256": "2c69f735465e30d36f26d3c41309718748421e3c5d65dea1f8a8c7011cafec98"
+      },
+      {
+        "part_id": "5fb2b95d94074ad9d69a75014036a66d",
+        "mesh": "shell_12.stl",
+        "verified_mesh_sha256": "e86c4640bf3f786033e0c937a87ac9b9889c6ebd52bbf6c42fafba1efabaed21"
+      },
+      {
+        "part_id": "fce5cd8856e693f704ceac285e6ba48b",
+        "mesh": "shell_13.stl",
+        "verified_mesh_sha256": "aef1b61f29c3870e789225ae7948cf285ddffc73ba791ff465e0da9912d7ebe5"
+      },
+      {
+        "part_id": "0edc36793e3371cc19d044549e6695d5",
+        "mesh": "shell_14.stl",
+        "verified_mesh_sha256": "b259e0ee84a420e848a688bbefb18b859a768e17d581b83829d9f8367365fa0d"
+      },
+      {
+        "part_id": "71a38e62552d844a9cc42e5d178a68ea",
+        "mesh": "shell_15.stl",
+        "verified_mesh_sha256": "520b64660ae97c454c1f5ef223217cdf9918c1135342da3fca47d1f99fc5df16"
+      },
+      {
+        "part_id": "a8c04437a7b8229457511334b981299a",
+        "mesh": "shell_16.stl",
+        "verified_mesh_sha256": "bed5d97a728d445ae83636d2b755162c7ed6bf2ddb9da68e851e8b12cb77abc7"
+      },
+      {
+        "part_id": "8dd31b90a5e0432f14f45f3af65a4683",
+        "mesh": "shell_17.stl",
+        "verified_mesh_sha256": "822ac55453a49b07a8813d1844c55badb97ad57fa26e98febda8c03d650e27c8"
+      },
+      {
+        "part_id": "c494fb28ab3bafed9b0896c02051df61",
+        "mesh": "shell_18.stl",
+        "verified_mesh_sha256": "d20c28033219479ee47c86bbce6d499741a7476111835661a4fd5b322adf451e"
+      },
+      {
+        "part_id": "0bbe01ba552075d9af7547ce3e9919ed",
+        "mesh": "shell_19.stl",
+        "verified_mesh_sha256": "d5433ed2da33791bfe3021df438d0932ce0354ee5b3270271f7707ff95ad032b"
+      },
+      {
+        "part_id": "38710085e719e227ebf574a062b0f7eb",
+        "mesh": "shell_20.stl",
+        "verified_mesh_sha256": "3fde2097e7eac2e7d5ac3faa3a346102a8d3e010b5e8ad301f7a7f3b7209a480"
+      },
+      {
+        "part_id": "6d863ed1cbaad7261c57adf5754e401f",
+        "mesh": "shell_21.stl",
+        "verified_mesh_sha256": "426115db29ed7811245c77c38fc03edcccaef1a62f91fe2de522e851c090b8be"
+      },
+      {
+        "part_id": "8974ddf6a9f1477edd9a2227d7636747",
+        "mesh": "shell_22.stl",
+        "verified_mesh_sha256": "a1e5066fa657a231b60336c1f03114303a95f4ad633016ffc18aefe7e002d4b8"
+      },
+      {
+        "part_id": "f01f2002db78c03f36732c58a479f5a5",
+        "mesh": "shell_23.stl",
+        "verified_mesh_sha256": "d01aafa807a3a9f5d6f631c3077743ec59531d6205248aeb2c1e814c79f9cc2e"
+      }
+    ]
+  },
+  {
+    "path": "parts.json",
+    "archive_entry": "Portfolio/robot-simulation/shark_duck_plush_v2/assembly/parts.json",
+    "source_sha256": "3b6d73e1f205c25c72d14e1cc9e637dc00853d97ea9048660de32aa68e74bc78",
+    "published_sha256": "81085a963adff873e27a9ec9fe9ddf6c6959bf503a4b4fa015e58689af9c20cc",
+    "bytes": 13719,
+    "changes": "Only mesh_file paths and JSON formatting changed",
+    "mesh_mappings": [
+      {
+        "part_id": "75537b417925b58d2323724ab251749c",
+        "mesh": "shell_00.stl",
+        "verified_mesh_sha256": "cd43cfcb39254c6c813e185fa08622226dfe442759b9fa22025020ad79b7db08"
+      },
+      {
+        "part_id": "d639e71b64cb84f47142b4b2d1d643ab",
+        "mesh": "shell_01.stl",
+        "verified_mesh_sha256": "3f5e9f51a4e54bdd658ba190258ee0fff0f985670266420a59f4a89ed4025083"
+      },
+      {
+        "part_id": "5d140cdece0e750d42ef3867911a37f2",
+        "mesh": "shell_02.stl",
+        "verified_mesh_sha256": "7ceb328d0c548e58429a9041156ec41cc3abc012c7bcb4062550e4829a8f20e1"
+      },
+      {
+        "part_id": "3bc1f58c49859a63f278d1c04ac4a61b",
+        "mesh": "shell_03.stl",
+        "verified_mesh_sha256": "8fb74a7c866baec42750c8a36ac004ccdbc5c28fbbfbca6416f43d1ee72e7bb6"
+      },
+      {
+        "part_id": "d068d9b88ba50c1341b266bca5e371be",
+        "mesh": "shell_04.stl",
+        "verified_mesh_sha256": "b3dffff1168c56ce07db4f38c5fed972fdf8f722097d23504a354975936f0823"
+      },
+      {
+        "part_id": "0549e5dd996e8509f94a8f783c2e6ae9",
+        "mesh": "shell_05.stl",
+        "verified_mesh_sha256": "c41a312508e07703be24777f3b521772f07632514ebaa03394710db924ceb6c6"
+      },
+      {
+        "part_id": "34c0a3f9d669e40e27b109cadef02868",
+        "mesh": "shell_06.stl",
+        "verified_mesh_sha256": "17b139150bedcd4650f9ba4b7ebf5a0ca10ef58d44d94d7636d7bedccf74b1a0"
+      },
+      {
+        "part_id": "1e6df233f23908b32bb4d539a3d6d600",
+        "mesh": "shell_07.stl",
+        "verified_mesh_sha256": "c1b3a2bffdeeb09b3ae3004c2146ed4f024e0a9506bf8805db8d525a2b53809b"
+      },
+      {
+        "part_id": "a2908e7ce0bea97eb572bedfb40dc6aa",
+        "mesh": "shell_08.stl",
+        "verified_mesh_sha256": "d52ea7d0d9cb53449f0f5b9d070168fad21e82f5e574eb02667522ac013aae8f"
+      },
+      {
+        "part_id": "5cb1a5a649589a0b6cc6c3fb8e63905c",
+        "mesh": "shell_09.stl",
+        "verified_mesh_sha256": "5243ec826b2c9d46fbdda04f757d487ecb392335bbaad10ba8583f2ef5936607"
+      },
+      {
+        "part_id": "c659231b7506644f3b7de576d9dcd89f",
+        "mesh": "shell_10.stl",
+        "verified_mesh_sha256": "d15f033e2a10da62beeb497844bbee20e7c0fe5faea7edd3cd2dedd5d173acc6"
+      },
+      {
+        "part_id": "2ffc769833ff81e5cd2f8252103f5d7e",
+        "mesh": "shell_11.stl",
+        "verified_mesh_sha256": "2c69f735465e30d36f26d3c41309718748421e3c5d65dea1f8a8c7011cafec98"
+      },
+      {
+        "part_id": "5fb2b95d94074ad9d69a75014036a66d",
+        "mesh": "shell_12.stl",
+        "verified_mesh_sha256": "e86c4640bf3f786033e0c937a87ac9b9889c6ebd52bbf6c42fafba1efabaed21"
+      },
+      {
+        "part_id": "fce5cd8856e693f704ceac285e6ba48b",
+        "mesh": "shell_13.stl",
+        "verified_mesh_sha256": "aef1b61f29c3870e789225ae7948cf285ddffc73ba791ff465e0da9912d7ebe5"
+      },
+      {
+        "part_id": "0edc36793e3371cc19d044549e6695d5",
+        "mesh": "shell_14.stl",
+        "verified_mesh_sha256": "b259e0ee84a420e848a688bbefb18b859a768e17d581b83829d9f8367365fa0d"
+      },
+      {
+        "part_id": "71a38e62552d844a9cc42e5d178a68ea",
+        "mesh": "shell_15.stl",
+        "verified_mesh_sha256": "520b64660ae97c454c1f5ef223217cdf9918c1135342da3fca47d1f99fc5df16"
+      },
+      {
+        "part_id": "a8c04437a7b8229457511334b981299a",
+        "mesh": "shell_16.stl",
+        "verified_mesh_sha256": "bed5d97a728d445ae83636d2b755162c7ed6bf2ddb9da68e851e8b12cb77abc7"
+      },
+      {
+        "part_id": "8dd31b90a5e0432f14f45f3af65a4683",
+        "mesh": "shell_17.stl",
+        "verified_mesh_sha256": "822ac55453a49b07a8813d1844c55badb97ad57fa26e98febda8c03d650e27c8"
+      },
+      {
+        "part_id": "c494fb28ab3bafed9b0896c02051df61",
+        "mesh": "shell_18.stl",
+        "verified_mesh_sha256": "d20c28033219479ee47c86bbce6d499741a7476111835661a4fd5b322adf451e"
+      },
+      {
+        "part_id": "0bbe01ba552075d9af7547ce3e9919ed",
+        "mesh": "shell_19.stl",
+        "verified_mesh_sha256": "d5433ed2da33791bfe3021df438d0932ce0354ee5b3270271f7707ff95ad032b"
+      },
+      {
+        "part_id": "38710085e719e227ebf574a062b0f7eb",
+        "mesh": "shell_20.stl",
+        "verified_mesh_sha256": "3fde2097e7eac2e7d5ac3faa3a346102a8d3e010b5e8ad301f7a7f3b7209a480"
+      },
+      {
+        "part_id": "6d863ed1cbaad7261c57adf5754e401f",
+        "mesh": "shell_21.stl",
+        "verified_mesh_sha256": "426115db29ed7811245c77c38fc03edcccaef1a62f91fe2de522e851c090b8be"
+      },
+      {
+        "part_id": "8974ddf6a9f1477edd9a2227d7636747",
+        "mesh": "shell_22.stl",
+        "verified_mesh_sha256": "a1e5066fa657a231b60336c1f03114303a95f4ad633016ffc18aefe7e002d4b8"
+      },
+      {
+        "part_id": "f01f2002db78c03f36732c58a479f5a5",
+        "mesh": "shell_23.stl",
+        "verified_mesh_sha256": "d01aafa807a3a9f5d6f631c3077743ec59531d6205248aeb2c1e814c79f9cc2e"
+      }
+    ]
+  }
+]

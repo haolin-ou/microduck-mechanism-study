@@ -1,0 +1,8 @@
+{
+  "verified_meshes": 21,
+  "triangles": 277038,
+  "unit": "mm",
+  "metadata_bounds_tolerance_mm": 0.001,
+  "maximum_observed_bounds_difference_mm": 1.2874603271484375e-05,
+  "geometry_or_hardware_rerun": false
+}

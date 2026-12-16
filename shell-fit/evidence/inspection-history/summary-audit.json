@@ -1,0 +1,104 @@
+[
+  {
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/verification/shell-check-20261014-193356-892cda/report.json",
+    "stored_summary": {
+      "status": "crossing",
+      "poses_checked": 22,
+      "worst_pose": "\u62ac\u5934 \u00b7 \u9888\u4fef\u4ef0 +20\u00b0",
+      "worst_pose_index": 3,
+      "crossing_pairs": 216,
+      "near_pairs": 794
+    },
+    "recounted_pair_statuses": {
+      "clear": 7258,
+      "near": 794,
+      "crossing": 216
+    },
+    "crossing_count_matches": true
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-inspection/installed-smoke/shell-inspections/shell-check-20261014-182622-2081ee/report.json",
+    "stored_summary": {
+      "status": "crossing",
+      "poses_checked": 1,
+      "worst_pose": "\u5f53\u524d\u59ff\u6001",
+      "worst_pose_index": 0,
+      "crossing_pairs": 90,
+      "near_pairs": 17
+    },
+    "recounted_pair_statuses": {
+      "clear": 91,
+      "crossing": 90,
+      "near": 17
+    },
+    "crossing_count_matches": true
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-inspection/reference-report.json",
+    "stored_summary": {
+      "status": "crossing",
+      "poses_checked": 1,
+      "worst_pose": "\u5f53\u524d\u59ff\u6001",
+      "worst_pose_index": 0,
+      "crossing_pairs": 45,
+      "near_pairs": 8
+    },
+    "recounted_pair_statuses": {
+      "clear": 118,
+      "crossing": 45,
+      "near": 8
+    },
+    "crossing_count_matches": true
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-inspection/shell-check-20261014-180623-492c97/report.json",
+    "stored_summary": {
+      "status": "crossing",
+      "poses_checked": 1,
+      "worst_pose": "\u5f53\u524d\u59ff\u6001",
+      "worst_pose_index": 0,
+      "crossing_pairs": 64,
+      "near_pairs": 11
+    },
+    "recounted_pair_statuses": {
+      "clear": 130,
+      "crossing": 64,
+      "near": 11
+    },
+    "crossing_count_matches": true
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-inspection/shell-check-20261014-180653-466fad/report.json",
+    "stored_summary": {
+      "status": "crossing",
+      "poses_checked": 1,
+      "worst_pose": "\u5f53\u524d\u59ff\u6001",
+      "worst_pose_index": 0,
+      "crossing_pairs": 64,
+      "near_pairs": 11
+    },
+    "recounted_pair_statuses": {
+      "clear": 130,
+      "crossing": 64,
+      "near": 11
+    },
+    "crossing_count_matches": true
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-inspection/shell-check-20261014-181156-6c35ba/report.json",
+    "stored_summary": {
+      "status": "crossing",
+      "poses_checked": 1,
+      "worst_pose": "\u5f53\u524d\u59ff\u6001",
+      "worst_pose_index": 0,
+      "crossing_pairs": 45,
+      "near_pairs": 8
+    },
+    "recounted_pair_statuses": {
+      "clear": 118,
+      "crossing": 45,
+      "near": 8
+    },
+    "crossing_count_matches": true
+  }
+]

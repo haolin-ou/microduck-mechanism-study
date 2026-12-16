@@ -1,0 +1,36 @@
+[
+  {
+    "source_file": "microduck_shell_wrapped.blend",
+    "source_sha256": "ffd8302a650482332cfc13362747983099cc41a511a435e06f4bc7832562852c",
+    "file": "microduck_shell_wrapped-shell-only.blend",
+    "sha256": "286824b9269fc1873a5c9c6f5fc543a8d851c4c7131dd5522c46699e60680fa2",
+    "bytes": 73858122,
+    "removed_robot_mesh_objects": 70,
+    "removed_images": [
+      "Render Result",
+      "原始参考 · 毛绒鲨鱼帽"
+    ],
+    "preserved_objects": 166,
+    "preserved_mesh_geometry_and_hair_positions": true,
+    "preserved_parent_and_world_transforms": true,
+    "reopened": true,
+    "physics_rerun": false
+  },
+  {
+    "source_file": "microduck_with_shark_shell.blend",
+    "source_sha256": "9a16e9212d7e6fdb6bb828899b59e3650c5b13075927d60db1abc4c56e7557be",
+    "file": "microduck_with_shark_shell-shell-only.blend",
+    "sha256": "cb0c6b3d6481991cd26b4dfb8a075bf981918b1d86bcda9c42be4ab06e68e56c",
+    "bytes": 68053023,
+    "removed_robot_mesh_objects": 70,
+    "removed_images": [
+      "Render Result",
+      "原始参考 · 毛绒鲨鱼帽"
+    ],
+    "preserved_objects": 144,
+    "preserved_mesh_geometry_and_hair_positions": true,
+    "preserved_parent_and_world_transforms": true,
+    "reopened": true,
+    "physics_rerun": false
+  }
+]

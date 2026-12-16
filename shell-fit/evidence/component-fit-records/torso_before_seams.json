@@ -1,0 +1,119 @@
+{
+  "arrays_file": "torso_final_meshes.npz",
+  "units": "metres",
+  "reference_pose": 0,
+  "transform": {
+    "scale": 1.05,
+    "translation_mm": [
+      7.759936792685934,
+      0.0,
+      -35.12606451711721
+    ],
+    "body_center_mm": [
+      -4.840063207314065,
+      0.0,
+      91.92393548288278
+    ],
+    "body_bounds_z_mm": [
+      8.427935482882788,
+      175.41993548288278
+    ],
+    "target": "all torso plus non-ankle leg surfaces above reference z45mm across22poses",
+    "margin_mm": 2,
+    "optimizer_success": true,
+    "minimum_constraint": 0.08966055377665949,
+    "target_hull_vertices": 3076
+  },
+  "meshes": [
+    {
+      "id": "120",
+      "name": "身体外壳 · 绒毛 · 奶黄色",
+      "kind": "shell",
+      "parent": "trunk_base",
+      "region": "torso",
+      "layer": "surface",
+      "vertices": "torso_120_v",
+      "faces": "torso_120_f",
+      "source_triangles": 12096,
+      "output_triangles": 16106,
+      "boolean_cutters": [
+        "torso",
+        "left_leg",
+        "right_leg",
+        "neck"
+      ],
+      "world_bounds_mm": [
+        [
+          -82.64512568712234,
+          -92.61004626750946,
+          8.427935652434826
+        ],
+        [
+          72.96495884656906,
+          92.61000156402588,
+          175.0594675540924
+        ]
+      ]
+    },
+    {
+      "id": "124",
+      "name": "身体外壳 · 绒毛 · 奶油脸颊",
+      "kind": "shell",
+      "parent": "trunk_base",
+      "region": "torso",
+      "layer": "surface",
+      "vertices": "torso_124_v",
+      "faces": "torso_124_f",
+      "source_triangles": 27840,
+      "output_triangles": 10944,
+      "boolean_cutters": [
+        "torso",
+        "left_leg",
+        "right_leg",
+        "neck"
+      ],
+      "world_bounds_mm": [
+        [
+          -14.815076254308224,
+          -104.64414954185486,
+          99.02707487344742
+        ],
+        [
+          52.01743170619011,
+          109.50428992509842,
+          176.5487790107727
+        ]
+      ]
+    },
+    {
+      "id": "126",
+      "name": "身体外壳 · 鲨鱼帽 · 灰绒布",
+      "kind": "shell",
+      "parent": "trunk_base",
+      "region": "torso",
+      "layer": "surface",
+      "vertices": "torso_126_v",
+      "faces": "torso_126_f",
+      "source_triangles": 17856,
+      "output_triangles": 17856,
+      "boolean_cutters": [
+        "torso",
+        "left_leg",
+        "right_leg"
+      ],
+      "world_bounds_mm": [
+        [
+          -14.815074391663074,
+          -109.3384250998497,
+          86.4885151386261
+        ],
+        [
+          43.03993657231331,
+          109.3384400010109,
+          126.75933539867401
+        ]
+      ]
+    }
+  ],
+  "method": "Blender Exact solid Boolean difference. Original material groups are preserved. Void geometry is the conservative 2mm-offset relative swept robot envelope, applied to the material solids; generated inner walls and real openings retained."
+}

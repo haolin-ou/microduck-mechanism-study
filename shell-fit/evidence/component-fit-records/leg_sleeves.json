@@ -1,0 +1,63 @@
+{
+  "arrays_file": "leg_sleeves.npz",
+  "units": "metres",
+  "reference_pose": 0,
+  "meshes": [
+    {
+      "id": "leg_sleeve_left",
+      "name": "左腿口护套 · 奶黄色",
+      "parent": "upper_leg_left",
+      "kind": "shell",
+      "region": "legs",
+      "layer": "surface",
+      "color": "#e7bf79",
+      "vertices": "left_v",
+      "faces": "left_f",
+      "triangles": 3570,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_mm3": 20104.475716450146,
+      "bounds_mm": [
+        [
+          -41.72005081176758,
+          27.1711483001709,
+          44.84859085083008
+        ],
+        [
+          17.74199104309082,
+          71.82843780517578,
+          114.3347396850586
+        ]
+      ],
+      "stl": "leg_sleeves_left_world_mm.stl"
+    },
+    {
+      "id": "leg_sleeve_right",
+      "name": "右腿口护套 · 奶黄色",
+      "parent": "upper_leg_right",
+      "kind": "shell",
+      "region": "legs",
+      "layer": "surface",
+      "color": "#e7bf79",
+      "vertices": "right_v",
+      "faces": "right_f",
+      "triangles": 3818,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_mm3": 19374.822704812592,
+      "bounds_mm": [
+        [
+          -41.72005081176758,
+          -71.82843780517578,
+          44.206939697265625
+        ],
+        [
+          17.74199104309082,
+          -27.74405288696289,
+          114.3347396850586
+        ]
+      ],
+      "stl": "leg_sleeves_right_world_mm.stl"
+    }
+  ]
+}

@@ -1,0 +1,730 @@
+{
+  "pose_count": 22,
+  "summary_crossing_pairs": {
+    "robot": 0,
+    "head": 0,
+    "feet": 41,
+    "torso": 2,
+    "sleeve": 0
+  },
+  "poses": [
+    {
+      "index": 0,
+      "name": "当前姿态",
+      "crossings": [
+        {
+          "type": "feet",
+          "sleeve": "leg_sleeve_left",
+          "other": "35",
+          "name": "左脚套 · 脚套 · 蜜桃绒",
+          "triangle_pairs": 41,
+          "contacts_mm": [
+            [
+              10.886006392024392,
+              35.20904794540257,
+              59.47587431361804
+            ],
+            [
+              11.044982221112605,
+              35.40797963758517,
+              59.969822367892874
+            ],
+            [
+              10.97487780483614,
+              35.10157130318824,
+              59.9326250228028
+            ],
+            [
+              10.937218304935259,
+              35.50100676946096,
+              59.446779728238035
+            ],
+            [
+              11.121440355032396,
+              35.74217551063441,
+              60.01037651301339
+            ],
+            [
+              11.1155343443868,
+              35.71634461664153,
+              60.007257236123394
+            ],
+            [
+              10.995694169702055,
+              35.83437658277457,
+              59.41355819310711
+            ],
+            [
+              11.253494241101537,
+              37.30409040713278,
+              59.267096063169724
+            ],
+            [
+              11.679003027702214,
+              38.26938879824825,
+              60.23167062492986
+            ],
+            [
+              11.58397959328114,
+              37.82912459554982,
+              60.20185247418033
+            ],
+            [
+              11.558460824896109,
+              37.71122135602955,
+              60.19357155228301
+            ],
+            [
+              11.438145842734587,
+              37.15533476919606,
+              60.154529438249114
+            ],
+            [
+              11.281551919976472,
+              36.44460575509768,
+              60.093162722677704
+            ],
+            [
+              11.17462757651208,
+              35.975514684734144,
+              60.03787718815068
+            ],
+            [
+              11.177847586542809,
+              42.845380793284,
+              60.435499048043354
+            ],
+            [
+              11.184217809135449,
+              42.74528467749371,
+              60.406175767220915
+            ],
+            [
+              11.193896613994562,
+              42.593199325305434,
+              60.361621957052854
+            ],
+            [
+              11.299382360681562,
+              40.935660901936735,
+              59.876038382236366
+            ],
+            [
+              11.446143434469697,
+              38.62955340829134,
+              59.20045474867183
+            ],
+            [
+              11.400320072677253,
+              39.349590321401884,
+              59.411392220675225
+            ],
+            [
+              11.418415151807329,
+              39.065257716165455,
+              59.328096154090495
+            ],
+            [
+              11.54547995787357,
+              40.35608165011561,
+              60.38102537590222
+            ],
+            [
+              11.580716361739487,
+              40.08969825641265,
+              60.36195794016272
+            ],
+            [
+              11.183853227836273,
+              42.82473734683709,
+              60.44458426381886
+            ]
+          ]
+        },
+        {
+          "type": "feet",
+          "sleeve": "leg_sleeve_right",
+          "other": "116",
+          "name": "右脚套 · 脚套 · 蜜桃绒",
+          "triangle_pairs": 154,
+          "contacts_mm": [
+            [
+              10.497788368859286,
+              -33.33937547122441,
+              56.04069523234164
+            ],
+            [
+              10.550281109125311,
+              -33.50263936241633,
+              55.989207357670935
+            ],
+            [
+              10.464193138141153,
+              -33.234887035205674,
+              56.073647218733115
+            ],
+            [
+              10.5882871203506,
+              -33.62084693362733,
+              55.95192817504092
+            ],
+            [
+              10.66769134802963,
+              -34.1170666327301,
+              55.91084615102841
+            ],
+            [
+              12.129771625796607,
+              -35.45522161310127,
+              59.95982205518408
+            ],
+            [
+              10.723572258603026,
+              -34.5207203639628,
+              55.889973268843185
+            ],
+            [
+              10.838941788768361,
+              -35.35409343045008,
+              55.84687911715513
+            ],
+            [
+              12.445322863760397,
+              -37.13701501751002,
+              60.13968160574456
+            ],
+            [
+              12.617502506547948,
+              -38.12147745695682,
+              60.20454307584335
+            ],
+            [
+              12.750311395349442,
+              -38.88319175186103,
+              60.25339751550958
+            ],
+            [
+              10.975975902555428,
+              -36.34396111688188,
+              55.79569267269657
+            ],
+            [
+              10.985052357024006,
+              -36.40952559967287,
+              55.79230244518814
+            ],
+            [
+              12.896774040875243,
+              -39.72818819873675,
+              60.30479749152945
+            ],
+            [
+              12.907268860653845,
+              -39.789148340496695,
+              60.308275461453924
+            ],
+            [
+              12.909330941029275,
+              -39.81590401261684,
+              60.30988459898894
+            ],
+            [
+              12.598569387394338,
+              -45.46681633599176,
+              60.41807509674618
+            ],
+            [
+              12.901909939448274,
+              -40.023318637102264,
+              60.32311922995949
+            ],
+            [
+              12.873481325260537,
+              -40.804047795684276,
+              60.371785018443965
+            ],
+            [
+              12.843816337545052,
+              -41.44153874789303,
+              60.39652493666317
+            ],
+            [
+              12.701986341858035,
+              -43.89223893322172,
+              60.42703898419685
+            ],
+            [
+              12.715475383174253,
+              -43.67343200243418,
+              60.426234481214145
+            ],
+            [
+              12.759167211037624,
+              -42.94082204195501,
+              60.420118809631305
+            ],
+            [
+              12.7950985792362,
+              -42.31464373489299,
+              60.411607159272066
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "name": "初始站姿",
+      "crossings": [
+        {
+          "type": "feet",
+          "sleeve": "leg_sleeve_left",
+          "other": "35",
+          "name": "左脚套 · 脚套 · 蜜桃绒",
+          "triangle_pairs": 41,
+          "contacts_mm": []
+        },
+        {
+          "type": "feet",
+          "sleeve": "leg_sleeve_right",
+          "other": "116",
+          "name": "右脚套 · 脚套 · 蜜桃绒",
+          "triangle_pairs": 154,
+          "contacts_mm": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "低头 · 颈俯仰 −30°",
+      "crossings": [
+        {
+          "type": "feet",
+          "sleeve": "leg_sleeve_left",
+          "other": "35",
+          "name": "左脚套 · 脚套 · 蜜桃绒",
+          "triangle_pairs": 41,
+          "contacts_mm": []
+        },
+        {
+          "type": "feet",
+          "sleeve": "leg_sleeve_right",
+          "other": "116",
+          "name": "右脚套 · 脚套 · 蜜桃绒",
+          "triangle_pairs": 154,
+          "contacts_mm": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "抬头 · 颈俯仰 +20°",
+      "crossings": [
+        {
+          "type": "feet",
+          "sleeve": "leg_sleeve_left",
+          "other": "35",
+          "name": "左脚套 · 脚套 · 蜜桃绒",
+          "triangle_pairs": 41,
+          "contacts_mm": []
+        },
+        {
+          "type": "feet",
+          "sleeve": "leg_sleeve_right",
+          "other": "116",
+          "name": "右脚套 · 脚套 · 蜜桃绒",
+          "triangle_pairs": 154,
+          "contacts_mm": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "头俯仰 −25°",
+      "crossings": [
+        {
+          "type": "feet",
+          "sleeve": "leg_sleeve_left",
+          "other": "35",
+          "name": "左脚套 · 脚套 · 蜜桃绒",
+          "triangle_pairs": 41,
+          "contacts_mm": []
+        },
+        {
+          "type": "feet",
+          "sleeve": "leg_sleeve_right",
+          "other": "116",
+          "name": "右脚套 · 脚套 · 蜜桃绒",
+          "triangle_pairs": 154,
+          "contacts_mm": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "name": "头俯仰 +25°",
+      "crossings": [
+        {
+          "type": "feet",
+          "sleeve": "leg_sleeve_left",
+          "other": "35",
+          "name": "左脚套 · 脚套 · 蜜桃绒",
+          "triangle_pairs": 41,
+          "contacts_mm": []
+        },
+        {
+          "type": "feet",
+          "sleeve": "leg_sleeve_right",
+          "other": "116",
+          "name": "右脚套 · 脚套 · 蜜桃绒",
+          "triangle_pairs": 154,
+          "contacts_mm": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "name": "向左转头 45°",
+      "crossings": [
+        {
+          "type": "feet",
+          "sleeve": "leg_sleeve_left",
+          "other": "35",
+          "name": "左脚套 · 脚套 · 蜜桃绒",
+          "triangle_pairs": 41,
+          "contacts_mm": []
+        },
+        {
+          "type": "feet",
+          "sleeve": "leg_sleeve_right",
+          "other": "116",
+          "name": "右脚套 · 脚套 · 蜜桃绒",
+          "triangle_pairs": 154,
+          "contacts_mm": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "name": "向右转头 45°",
+      "crossings": [
+        {
+          "type": "feet",
+          "sleeve": "leg_sleeve_left",
+          "other": "35",
+          "name": "左脚套 · 脚套 · 蜜桃绒",
+          "triangle_pairs": 41,
+          "contacts_mm": []
+        },
+        {
+          "type": "feet",
+          "sleeve": "leg_sleeve_right",
+          "other": "116",
+          "name": "右脚套 · 脚套 · 蜜桃绒",
+          "triangle_pairs": 154,
+          "contacts_mm": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "name": "向左侧倾 12°",
+      "crossings": [
+        {
+          "type": "feet",
+          "sleeve": "leg_sleeve_left",
+          "other": "35",
+          "name": "左脚套 · 脚套 · 蜜桃绒",
+          "triangle_pairs": 41,
+          "contacts_mm": []
+        },
+        {
+          "type": "feet",
+          "sleeve": "leg_sleeve_right",
+          "other": "116",
+          "name": "右脚套 · 脚套 · 蜜桃绒",
+          "triangle_pairs": 154,
+          "contacts_mm": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "name": "向右侧倾 12°",
+      "crossings": [
+        {
+          "type": "feet",
+          "sleeve": "leg_sleeve_left",
+          "other": "35",
+          "name": "左脚套 · 脚套 · 蜜桃绒",
+          "triangle_pairs": 41,
+          "contacts_mm": []
+        },
+        {
+          "type": "feet",
+          "sleeve": "leg_sleeve_right",
+          "other": "116",
+          "name": "右脚套 · 脚套 · 蜜桃绒",
+          "triangle_pairs": 154,
+          "contacts_mm": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "name": "低头并左转",
+      "crossings": [
+        {
+          "type": "feet",
+          "sleeve": "leg_sleeve_left",
+          "other": "35",
+          "name": "左脚套 · 脚套 · 蜜桃绒",
+          "triangle_pairs": 41,
+          "contacts_mm": []
+        },
+        {
+          "type": "feet",
+          "sleeve": "leg_sleeve_right",
+          "other": "116",
+          "name": "右脚套 · 脚套 · 蜜桃绒",
+          "triangle_pairs": 154,
+          "contacts_mm": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "name": "抬头并右转",
+      "crossings": [
+        {
+          "type": "feet",
+          "sleeve": "leg_sleeve_left",
+          "other": "35",
+          "name": "左脚套 · 脚套 · 蜜桃绒",
+          "triangle_pairs": 41,
+          "contacts_mm": []
+        },
+        {
+          "type": "feet",
+          "sleeve": "leg_sleeve_right",
+          "other": "116",
+          "name": "右脚套 · 脚套 · 蜜桃绒",
+          "triangle_pairs": 154,
+          "contacts_mm": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "name": "步态采样 30 / 160",
+      "crossings": [
+        {
+          "type": "feet",
+          "sleeve": "leg_sleeve_left",
+          "other": "35",
+          "name": "左脚套 · 脚套 · 蜜桃绒",
+          "triangle_pairs": 138,
+          "contacts_mm": []
+        },
+        {
+          "type": "feet",
+          "sleeve": "leg_sleeve_right",
+          "other": "116",
+          "name": "右脚套 · 脚套 · 蜜桃绒",
+          "triangle_pairs": 141,
+          "contacts_mm": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "name": "步态采样 45 / 160",
+      "crossings": [
+        {
+          "type": "feet",
+          "sleeve": "leg_sleeve_left",
+          "other": "35",
+          "name": "左脚套 · 脚套 · 蜜桃绒",
+          "triangle_pairs": 214,
+          "contacts_mm": []
+        },
+        {
+          "type": "feet",
+          "sleeve": "leg_sleeve_right",
+          "other": "116",
+          "name": "右脚套 · 脚套 · 蜜桃绒",
+          "triangle_pairs": 136,
+          "contacts_mm": []
+        },
+        {
+          "type": "torso",
+          "sleeve": "leg_sleeve_left",
+          "other": "120",
+          "name": "身体外壳 · 绒毛 · 奶黄色",
+          "triangle_pairs": 8,
+          "contacts_mm": []
+        },
+        {
+          "type": "torso",
+          "sleeve": "leg_sleeve_right",
+          "other": "120",
+          "name": "身体外壳 · 绒毛 · 奶黄色",
+          "triangle_pairs": 17,
+          "contacts_mm": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "name": "步态采样 60 / 160",
+      "crossings": [
+        {
+          "type": "feet",
+          "sleeve": "leg_sleeve_left",
+          "other": "35",
+          "name": "左脚套 · 脚套 · 蜜桃绒",
+          "triangle_pairs": 128,
+          "contacts_mm": []
+        },
+        {
+          "type": "feet",
+          "sleeve": "leg_sleeve_right",
+          "other": "116",
+          "name": "右脚套 · 脚套 · 蜜桃绒",
+          "triangle_pairs": 184,
+          "contacts_mm": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "name": "步态采样 75 / 160",
+      "crossings": [
+        {
+          "type": "feet",
+          "sleeve": "leg_sleeve_left",
+          "other": "35",
+          "name": "左脚套 · 脚套 · 蜜桃绒",
+          "triangle_pairs": 223,
+          "contacts_mm": []
+        },
+        {
+          "type": "feet",
+          "sleeve": "leg_sleeve_right",
+          "other": "116",
+          "name": "右脚套 · 脚套 · 蜜桃绒",
+          "triangle_pairs": 127,
+          "contacts_mm": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "name": "步态采样 90 / 160",
+      "crossings": [
+        {
+          "type": "feet",
+          "sleeve": "leg_sleeve_right",
+          "other": "116",
+          "name": "右脚套 · 脚套 · 蜜桃绒",
+          "triangle_pairs": 236,
+          "contacts_mm": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "name": "步态采样 105 / 160",
+      "crossings": [
+        {
+          "type": "feet",
+          "sleeve": "leg_sleeve_left",
+          "other": "35",
+          "name": "左脚套 · 脚套 · 蜜桃绒",
+          "triangle_pairs": 206,
+          "contacts_mm": []
+        },
+        {
+          "type": "feet",
+          "sleeve": "leg_sleeve_right",
+          "other": "116",
+          "name": "右脚套 · 脚套 · 蜜桃绒",
+          "triangle_pairs": 148,
+          "contacts_mm": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "name": "步态采样 120 / 160",
+      "crossings": [
+        {
+          "type": "feet",
+          "sleeve": "leg_sleeve_right",
+          "other": "116",
+          "name": "右脚套 · 脚套 · 蜜桃绒",
+          "triangle_pairs": 219,
+          "contacts_mm": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "name": "步态采样 135 / 160",
+      "crossings": [
+        {
+          "type": "feet",
+          "sleeve": "leg_sleeve_left",
+          "other": "35",
+          "name": "左脚套 · 脚套 · 蜜桃绒",
+          "triangle_pairs": 209,
+          "contacts_mm": []
+        },
+        {
+          "type": "feet",
+          "sleeve": "leg_sleeve_right",
+          "other": "116",
+          "name": "右脚套 · 脚套 · 蜜桃绒",
+          "triangle_pairs": 164,
+          "contacts_mm": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "name": "步态采样 150 / 160",
+      "crossings": [
+        {
+          "type": "feet",
+          "sleeve": "leg_sleeve_right",
+          "other": "116",
+          "name": "右脚套 · 脚套 · 蜜桃绒",
+          "triangle_pairs": 200,
+          "contacts_mm": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "name": "步态采样 160 / 160",
+      "crossings": [
+        {
+          "type": "feet",
+          "sleeve": "leg_sleeve_left",
+          "other": "35",
+          "name": "左脚套 · 脚套 · 蜜桃绒",
+          "triangle_pairs": 197,
+          "contacts_mm": []
+        },
+        {
+          "type": "feet",
+          "sleeve": "leg_sleeve_right",
+          "other": "116",
+          "name": "右脚套 · 脚套 · 蜜桃绒",
+          "triangle_pairs": 184,
+          "contacts_mm": []
+        }
+      ]
+    }
+  ]
+}

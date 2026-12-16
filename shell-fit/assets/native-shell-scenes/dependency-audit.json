@@ -1,0 +1,34 @@
+[
+  {
+    "file": "microduck_shell_wrapped-shell-only.blend",
+    "external_paths": [],
+    "suspicious_properties": [],
+    "custom_properties_checked": 311,
+    "images": 0,
+    "libraries": 0,
+    "fonts": [],
+    "render_paths": [
+      "//renders\\shell-preview"
+    ],
+    "text_modules": [],
+    "cache_files": 0,
+    "movieclips": 0,
+    "sounds": 0
+  },
+  {
+    "file": "microduck_with_shark_shell-shell-only.blend",
+    "external_paths": [],
+    "suspicious_properties": [],
+    "custom_properties_checked": 267,
+    "images": 0,
+    "libraries": 0,
+    "fonts": [],
+    "render_paths": [
+      "//renders\\shell-preview"
+    ],
+    "text_modules": [],
+    "cache_files": 0,
+    "movieclips": 0,
+    "sounds": 0
+  }
+]

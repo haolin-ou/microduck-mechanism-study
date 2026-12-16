@@ -1,0 +1,234 @@
+{
+  "summary": {
+    "pose_count": 22,
+    "robot_crossing_pairs": 0,
+    "foot_mutual_crossing_pairs": 0,
+    "standing_floor_mm": {
+      "ankle_left": 6.450915888273068e-06,
+      "ankle_right": 6.124953003117106e-06
+    },
+    "all_pose_min_floor_mm": -10.772143920949024
+  },
+  "poses": [
+    {
+      "index": 0,
+      "name": "当前姿态",
+      "robot_crossings": [],
+      "foot_mutual_crossings": [],
+      "floor_mm": {
+        "ankle_left": 6.450915888273068e-06,
+        "ankle_right": 6.124953003117106e-06
+      }
+    },
+    {
+      "index": 1,
+      "name": "初始站姿",
+      "robot_crossings": [],
+      "foot_mutual_crossings": [],
+      "floor_mm": {
+        "ankle_left": 6.450915888273068e-06,
+        "ankle_right": 6.124953003117106e-06
+      }
+    },
+    {
+      "index": 2,
+      "name": "低头 · 颈俯仰 −30°",
+      "robot_crossings": [],
+      "foot_mutual_crossings": [],
+      "floor_mm": {
+        "ankle_left": 6.450915888273068e-06,
+        "ankle_right": 6.124953003117106e-06
+      }
+    },
+    {
+      "index": 3,
+      "name": "抬头 · 颈俯仰 +20°",
+      "robot_crossings": [],
+      "foot_mutual_crossings": [],
+      "floor_mm": {
+        "ankle_left": 6.450915888273068e-06,
+        "ankle_right": 6.124953003117106e-06
+      }
+    },
+    {
+      "index": 4,
+      "name": "头俯仰 −25°",
+      "robot_crossings": [],
+      "foot_mutual_crossings": [],
+      "floor_mm": {
+        "ankle_left": 6.450915888273068e-06,
+        "ankle_right": 6.124953003117106e-06
+      }
+    },
+    {
+      "index": 5,
+      "name": "头俯仰 +25°",
+      "robot_crossings": [],
+      "foot_mutual_crossings": [],
+      "floor_mm": {
+        "ankle_left": 6.450915888273068e-06,
+        "ankle_right": 6.124953003117106e-06
+      }
+    },
+    {
+      "index": 6,
+      "name": "向左转头 45°",
+      "robot_crossings": [],
+      "foot_mutual_crossings": [],
+      "floor_mm": {
+        "ankle_left": 6.450915888273068e-06,
+        "ankle_right": 6.124953003117106e-06
+      }
+    },
+    {
+      "index": 7,
+      "name": "向右转头 45°",
+      "robot_crossings": [],
+      "foot_mutual_crossings": [],
+      "floor_mm": {
+        "ankle_left": 6.450915888273068e-06,
+        "ankle_right": 6.124953003117106e-06
+      }
+    },
+    {
+      "index": 8,
+      "name": "向左侧倾 12°",
+      "robot_crossings": [],
+      "foot_mutual_crossings": [],
+      "floor_mm": {
+        "ankle_left": 6.450915888273068e-06,
+        "ankle_right": 6.124953003117106e-06
+      }
+    },
+    {
+      "index": 9,
+      "name": "向右侧倾 12°",
+      "robot_crossings": [],
+      "foot_mutual_crossings": [],
+      "floor_mm": {
+        "ankle_left": 6.450915888273068e-06,
+        "ankle_right": 6.124953003117106e-06
+      }
+    },
+    {
+      "index": 10,
+      "name": "低头并左转",
+      "robot_crossings": [],
+      "foot_mutual_crossings": [],
+      "floor_mm": {
+        "ankle_left": 6.450915888273068e-06,
+        "ankle_right": 6.124953003117106e-06
+      }
+    },
+    {
+      "index": 11,
+      "name": "抬头并右转",
+      "robot_crossings": [],
+      "foot_mutual_crossings": [],
+      "floor_mm": {
+        "ankle_left": 6.450915888273068e-06,
+        "ankle_right": 6.124953003117106e-06
+      }
+    },
+    {
+      "index": 12,
+      "name": "步态采样 30 / 160",
+      "robot_crossings": [],
+      "foot_mutual_crossings": [],
+      "floor_mm": {
+        "ankle_left": -7.049846429318392,
+        "ankle_right": -3.976661201205874
+      }
+    },
+    {
+      "index": 13,
+      "name": "步态采样 45 / 160",
+      "robot_crossings": [],
+      "foot_mutual_crossings": [],
+      "floor_mm": {
+        "ankle_left": -10.772143920949024,
+        "ankle_right": -0.4409898443174312
+      }
+    },
+    {
+      "index": 14,
+      "name": "步态采样 60 / 160",
+      "robot_crossings": [],
+      "foot_mutual_crossings": [],
+      "floor_mm": {
+        "ankle_left": -1.155860702044459,
+        "ankle_right": -3.5258881141071523
+      }
+    },
+    {
+      "index": 15,
+      "name": "步态采样 75 / 160",
+      "robot_crossings": [],
+      "foot_mutual_crossings": [],
+      "floor_mm": {
+        "ankle_left": -7.784050203883182,
+        "ankle_right": -5.180403494652649
+      }
+    },
+    {
+      "index": 16,
+      "name": "步态采样 90 / 160",
+      "robot_crossings": [],
+      "foot_mutual_crossings": [],
+      "floor_mm": {
+        "ankle_left": -5.09645353218614,
+        "ankle_right": -3.5689287730085937
+      }
+    },
+    {
+      "index": 17,
+      "name": "步态采样 105 / 160",
+      "robot_crossings": [],
+      "foot_mutual_crossings": [],
+      "floor_mm": {
+        "ankle_left": -4.446163064414178,
+        "ankle_right": -4.753152114876942
+      }
+    },
+    {
+      "index": 18,
+      "name": "步态采样 120 / 160",
+      "robot_crossings": [],
+      "foot_mutual_crossings": [],
+      "floor_mm": {
+        "ankle_left": -4.240997243215277,
+        "ankle_right": -1.9902379847751075
+      }
+    },
+    {
+      "index": 19,
+      "name": "步态采样 135 / 160",
+      "robot_crossings": [],
+      "foot_mutual_crossings": [],
+      "floor_mm": {
+        "ankle_left": -2.446720537495499,
+        "ankle_right": -4.063640408927386
+      }
+    },
+    {
+      "index": 20,
+      "name": "步态采样 150 / 160",
+      "robot_crossings": [],
+      "foot_mutual_crossings": [],
+      "floor_mm": {
+        "ankle_left": -3.99289234203358,
+        "ankle_right": -0.8272477998226002
+      }
+    },
+    {
+      "index": 21,
+      "name": "步态采样 160 / 160",
+      "robot_crossings": [],
+      "foot_mutual_crossings": [],
+      "floor_mm": {
+        "ankle_left": -3.5373218249009595,
+        "ankle_right": 4.755781053699108
+      }
+    }
+  ]
+}

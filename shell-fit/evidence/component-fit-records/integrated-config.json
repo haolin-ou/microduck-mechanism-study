@@ -1,0 +1,53 @@
+{
+  "preset": "shark-shell-wrapped.json",
+  "transforms": {
+    "trunk_base": {
+      "scale": 1.05,
+      "translation_mm": [
+        7.759936792685934,
+        0.0,
+        -35.12606451711721
+      ],
+      "body_center_mm": [
+        -4.840063207314065,
+        0.0,
+        91.92393548288278
+      ],
+      "body_bounds_z_mm": [
+        8.427935482882788,
+        175.41993548288278
+      ],
+      "target": "all torso plus non-ankle leg surfaces above reference z45mm across22poses",
+      "margin_mm": 2,
+      "optimizer_success": true,
+      "minimum_constraint": 0.08966055377665949,
+      "target_hull_vertices": 3076
+    },
+    "jaw_soft": {
+      "scale": 1.12,
+      "translation_mm": [
+        -36.69440718796909,
+        0,
+        -32.46634569944131
+      ]
+    },
+    "ankle_left": {
+      "scale": 1.4,
+      "translation_mm": [
+        1.36,
+        -14.8,
+        -4.19999
+      ]
+    },
+    "ankle_right": {
+      "scale": 1.4,
+      "translation_mm": [
+        1.36,
+        14.8,
+        -4.19999
+      ]
+    }
+  },
+  "parts": 27,
+  "unchanged_robot_mass_and_qpos": true
+}

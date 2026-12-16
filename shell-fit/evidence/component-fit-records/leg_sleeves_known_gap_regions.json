@@ -1,0 +1,30 @@
+{
+  "25": {
+    "direction": [
+      0,
+      1,
+      0
+    ],
+    "selected_vertices": 67,
+    "covered_vertices": 67,
+    "misses": [],
+    "distance_range_mm": [
+      4.486360549926758,
+      10.269317626953125
+    ]
+  },
+  "27": {
+    "direction": [
+      -1,
+      0,
+      0
+    ],
+    "selected_vertices": 31,
+    "covered_vertices": 31,
+    "misses": [],
+    "distance_range_mm": [
+      11.266743659973145,
+      17.97878646850586
+    ]
+  }
+}

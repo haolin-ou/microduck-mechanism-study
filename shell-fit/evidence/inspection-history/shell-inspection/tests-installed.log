@@ -1,0 +1,43 @@
+......................................................................ssssssssssssssssssssscan't invoke "event" command: application has been destroyed
+    while executing
+"event generate $w <<ThemeChanged>>"
+    (procedure "ttk::ThemeChanged" line 6)
+    invoked from within
+"ttk::ThemeChanged"
+.....E................................
+======================================================================
+ERROR: test_actual_shell_preset_supports_all_control_extremes (test_shell_geometry.ShellGeometryTests.test_actual_shell_preset_supports_all_control_extremes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Microduck\model_editor\test_shell_geometry.py", line 187, in test_actual_shell_preset_supports_all_control_extremes
+    _, _, original = editor.load_design(preset)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Microduck\model_editor\model.py", line 115, in load_design
+    return load_configuration(path)[:3]
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Microduck\model_editor\model.py", line 119, in load_configuration
+    return load_editor_configuration(path)[:4]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Microduck\model_editor\model.py", line 124, in load_editor_configuration
+    payload = json.loads(Path(path).read_text(encoding='utf-8'))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Microduck\.runtime\cpython-3.12-windows-x86_64-none\Lib\pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Microduck\.runtime\cpython-3.12-windows-x86_64-none\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'D:\\Microduck\\shark_duck_plush_v2\\assembly\\shark-shell.json'
+
+----------------------------------------------------------------------
+Ran 129 tests in 102.989s
+
+FAILED (errors=1, skipped=21)
+Vel cmd: [0.00, 0.00, 0.00] [walking]
+Vel cmd: [0.34, 0.00, 0.00] [walking]
+Vel cmd: [0.34, 0.00, 0.00] [walking]
+Vel cmd: [0.00, 0.00, 0.00] [walking]
+Vel cmd: [0.00, 0.00, 0.00] [walking]
+Vel cmd: [0.00, 0.00, 0.00] [walking]
+Vel cmd: [0.34, 0.00, 0.00] [walking]
+Vel cmd: [0.26, 0.00, 0.00] [walking]

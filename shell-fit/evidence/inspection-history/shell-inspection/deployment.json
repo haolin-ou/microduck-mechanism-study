@@ -1,0 +1,62 @@
+{
+  "backup": "before-shell-inspection-20261014-182112",
+  "files": [
+    {
+      "name": "editor.py",
+      "sha256": "48ac5bf704455e525a83aa4f710e721962035e9ad864356abbad12de279bf7a7"
+    },
+    {
+      "name": "parts.py",
+      "sha256": "2c61a784318ee8dd630bd6f6a7727ced96beec5fbb5a5883e44497b38b77c7be"
+    },
+    {
+      "name": "shell_geometry.py",
+      "sha256": "2f0ad9ef9bc3c1be5667cbedf9506416edb0cb8e821e1df8e967e51ae014738c"
+    },
+    {
+      "name": "shell_panel.py",
+      "sha256": "20be1c0c4ac6c10148e6f0754dee9987c90444b65d9cf254aacf0bda7a0e5d4a"
+    },
+    {
+      "name": "shell_collision.py",
+      "sha256": "3c079f5f0bb79e80ee7963e4fd7e24cc75fb7c936fed9a903270347f8b46d0f7"
+    },
+    {
+      "name": "shell_inspection.py",
+      "sha256": "3255f74ed8b14ad14217a1464bf18ffd7b50552fa385180b652651fbef8d4b97"
+    },
+    {
+      "name": "README.md",
+      "sha256": "cdf871aef75abbe418c2bcd7f3d984c60e0d8016cd9d77af7cc0a2a55b77d9bb"
+    },
+    {
+      "name": "test_shell_geometry.py",
+      "sha256": "fa9415723ee6a15b9dbb81f5f5f1ab6a8a2aa39d27f7afcef0d867853c3adc6e"
+    },
+    {
+      "name": "test_shell_panel.py",
+      "sha256": "9564fd229e910d25614f0e61ea8fcca14f250498e52f0f8b7865928a41665ed2"
+    },
+    {
+      "name": "test_shell_collision.py",
+      "sha256": "68d12c1de7525780218787eb67214a159f3d1a6c9f995242354b1257cc24bd9d"
+    },
+    {
+      "name": "test_shell_inspection.py",
+      "sha256": "285217955ec34c3c20f1f84d74bdc2dd64e41bd0f4a2aaad31623ce7655f4948"
+    },
+    {
+      "name": "test_shell_editor.py",
+      "sha256": "6b2ff2ddaed6c51549f26ed6d31034ae2a50d9cd0189bd8025f32f81123e2c6b"
+    }
+  ],
+  "installed_at": "2026-10-14T18:21:13.357241",
+  "validation": {
+    "workspace_suite": "126 tests OK, 21 Blender-only skipped; subsequent fixes verified separately",
+    "installed_suite": "129 tests: 107 passed, 21 Blender-only skipped, 1 fixture-path error; fixture path fixed and all13 geometry tests passed",
+    "blender_installed": "21 passed",
+    "review": "All reported issues resolved",
+    "source_installed_hashes_match": true
+  },
+  "verified_at": "2026-10-14T18:27:16.404147"
+}

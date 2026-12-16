@@ -1,0 +1,46 @@
+{
+  "source_report_hashes_verified": 47,
+  "source_python_files_parsed": 44,
+  "records": [
+    {
+      "snapshot": "baseline",
+      "generated_at_in_original_record": "2026-10-14T18:08:23",
+      "model_signature": "fbb8633ea87a996ec04e3e3264dffd62403afb26c53d0d44aeb653e37438c162",
+      "poses": 22,
+      "crossing_pair_records": 2412,
+      "near_pair_records": 432,
+      "crossing_pair_types": {
+        "robot-shell": 1944,
+        "shell-shell": 468
+      },
+      "status": "crossing"
+    },
+    {
+      "snapshot": "proportional",
+      "generated_at_in_original_record": "2026-10-14T18:13:25",
+      "model_signature": "dcab3c2e608bf96504d1bbbd16290cf9cc394ad5610241b9705615ecfa1bd932",
+      "poses": 22,
+      "crossing_pair_records": 1994,
+      "near_pair_records": 322,
+      "crossing_pair_types": {
+        "robot-shell": 1944,
+        "shell-shell": 50
+      },
+      "status": "crossing"
+    },
+    {
+      "snapshot": "wrapped",
+      "generated_at_in_original_record": "2026-10-14T19:35:27",
+      "model_signature": "4db4489b27522a0f5c541478b8098464ed5ef9b825b51a850f8bc998b9de51d7",
+      "poses": 22,
+      "crossing_pair_records": 216,
+      "near_pair_records": 794,
+      "crossing_pair_types": {
+        "shell-shell": 216
+      },
+      "status": "crossing"
+    }
+  ],
+  "geometry_recomputed": false,
+  "scope": "Stored report consistency only. Different model signatures; counts are per-pose pair records, not unique physical collisions or a controlled benchmark."
+}

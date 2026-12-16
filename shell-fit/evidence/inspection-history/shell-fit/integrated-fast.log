@@ -1,0 +1,25 @@
+0 当前姿态 robot 0 shell 0
+1 初始站姿 robot 0 shell 0
+2 低头 · 颈俯仰 −30° robot 0 shell 0
+3 抬头 · 颈俯仰 +20° robot 0 shell 0
+4 头俯仰 −25° robot 0 shell 0
+5 头俯仰 +25° robot 0 shell 0
+6 向左转头 45° robot 0 shell 0
+7 向右转头 45° robot 0 shell 0
+8 向左侧倾 12° robot 0 shell 0
+9 向右侧倾 12° robot 0 shell 0
+10 低头并左转 robot 0 shell 0
+11 抬头并右转 robot 0 shell 0
+12 步态采样 30 / 160 robot 0 shell 0
+13 步态采样 45 / 160 robot 0 shell 0
+14 步态采样 60 / 160 robot 0 shell 0
+15 步态采样 75 / 160 robot 0 shell 0
+16 步态采样 90 / 160 robot 0 shell 0
+17 步态采样 105 / 160 robot 0 shell 0
+18 步态采样 120 / 160 robot 0 shell 0
+19 步态采样 135 / 160 robot 0 shell 0
+20 步态采样 150 / 160 robot 0 shell 0
+21 步态采样 160 / 160 robot 0 shell 0
+Blender 4.5.4 LTS (hash b3efe983cc58 built 2025-10-28 14:22:47)
+
+Blender quit

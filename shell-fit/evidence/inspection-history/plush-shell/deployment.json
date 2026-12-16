@@ -1,0 +1,17 @@
+{
+  "backup": "before-plush-shell-20261014-145044",
+  "files": {
+    "parts.py": "8b37b9ed7e70682532bdfa6d61e08db8d6dbe36153e14265a1a5989ff0196d12",
+    "parts_panel.py": "ef2aec621ae0d5348858bff056b5cdd148ebbfa667ba1152ba074f5ee4ee8518",
+    "servos.py": "1fdd8cc39467609d82b8afef7f636d1eaa044ab443d7add84ace72146ec7071e",
+    "grasp.py": "010daab8aa5524cff040c3f137b573a8133b7ad2c499b578d294e570594a0067",
+    "README.md": "ddcc5edf6bf00fa8d3f949a9ab05287f5abb316c9fef28faa88073fc0f803bd0",
+    "test_visual_shell.py": "392f173237c1cc3707875690e826a856c3adb4c974674f6301e8e9d2529d8530"
+  },
+  "preset": "shark-shell.json",
+  "asset_count": 24,
+  "tests_passed": 75,
+  "test_seconds": 60.633,
+  "live_window_pid": 23600,
+  "review": "Massless shell compatibility fixed and rechecked"
+}

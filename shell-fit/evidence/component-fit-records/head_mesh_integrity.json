@@ -1,0 +1,92 @@
+[
+  {
+    "id": "68",
+    "name": "头脸与鲨鱼帽 · 绒毛 · 奶油脸颊",
+    "triangles": 14150,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume_mm3": 944697.3394806437,
+    "components": 1
+  },
+  {
+    "id": "72",
+    "name": "头脸与鲨鱼帽 · 眼眶 · 暖米色",
+    "triangles": 9984,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume_mm3": 5209.901043453145,
+    "components": 2
+  },
+  {
+    "id": "74",
+    "name": "头脸与鲨鱼帽 · 眼睛 · 深棕玻璃",
+    "triangles": 19968,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume_mm3": 9834.56840665852,
+    "components": 4
+  },
+  {
+    "id": "76",
+    "name": "头脸与鲨鱼帽 · 嘴 · 柔桃色",
+    "triangles": 6912,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume_mm3": 11584.16983869697,
+    "components": 1
+  },
+  {
+    "id": "78",
+    "name": "头脸与鲨鱼帽 · 下喙 · 杏黄",
+    "triangles": 4992,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume_mm3": 2132.6153793120075,
+    "components": 1
+  },
+  {
+    "id": "80",
+    "name": "头脸与鲨鱼帽 · 鲨鱼帽 · 灰绒布",
+    "triangles": 37120,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume_mm3": 302461.00453800405,
+    "components": 4
+  },
+  {
+    "id": "84",
+    "name": "头脸与鲨鱼帽 · 帽沿 · 灰米色绒边",
+    "triangles": 51200,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume_mm3": 14364.633269091719,
+    "components": 1
+  },
+  {
+    "id": "86",
+    "name": "头脸与鲨鱼帽 · 牙齿 · 象牙白软布",
+    "triangles": 6720,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume_mm3": 2145.9588368341806,
+    "components": 20
+  },
+  {
+    "id": "90",
+    "name": "头脸与鲨鱼帽 · 暖白",
+    "triangles": 9984,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume_mm3": 2513.8800034107385,
+    "components": 2
+  },
+  {
+    "id": "92",
+    "name": "头脸与鲨鱼帽 · 鳃线 · 灰色刺绣",
+    "triangles": 21120,
+    "watertight": false,
+    "winding_consistent": true,
+    "volume_mm3": 176.43944342246772,
+    "components": 6
+  }
+]

@@ -1,0 +1,11 @@
+[
+  {
+    "path": "shell-inspection/tests-installed.log",
+    "lines": [
+      "ERROR: test_actual_shell_preset_supports_all_control_extremes (test_shell_geometry.ShellGeometryTests.test_actual_shell_preset_supports_all_control_extremes)",
+      "Traceback (most recent call last):",
+      "FileNotFoundError: [Errno 2] No such file or directory: 'D:\\\\Microduck\\\\shark_duck_plush_v2\\\\assembly\\\\shark-shell.json'",
+      "FAILED (errors=1, skipped=21)"
+    ]
+  }
+]

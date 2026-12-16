@@ -1,0 +1,28 @@
+{
+  "ankle_left": {
+    "sample_count": 53545,
+    "sample_definition": "all mechanical foot/sole vertices and every face centroid",
+    "outer_min_sampled_distance_mm": 2.4999988079071045,
+    "outer_closest_robot_point_mm": [
+      -18.599729984998703,
+      23.21084775030613,
+      11.396639980375767
+    ],
+    "outer_samples_within_1mm": 0,
+    "fitted_min_sampled_distance_mm": 0.999997615814209,
+    "method": "nearest BVH triangles; sampled distances are upper bounds on true minimum"
+  },
+  "ankle_right": {
+    "sample_count": 53761,
+    "sample_definition": "all mechanical foot/sole vertices and every face centroid",
+    "outer_min_sampled_distance_mm": 2.4999992847442627,
+    "outer_closest_robot_point_mm": [
+      -18.97539757192135,
+      -23.670807480812073,
+      11.188063770532608
+    ],
+    "outer_samples_within_1mm": 0,
+    "fitted_min_sampled_distance_mm": 0.9999967813491821,
+    "method": "nearest BVH triangles; sampled distances are upper bounds on true minimum"
+  }
+}

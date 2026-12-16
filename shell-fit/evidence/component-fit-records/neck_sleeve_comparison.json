@@ -1,0 +1,153 @@
+{
+  "neck_sleeve": {
+    "watertight": true,
+    "winding_consistent": true,
+    "euler_number": 0,
+    "triangles": 1024,
+    "volume_mm3": 40181.39802695265,
+    "validation_summary": {
+      "robot_crossing_pairs": 0,
+      "neighbor_shell_crossing_pairs": 102,
+      "uncovered_direction_rays_before": 84627,
+      "uncovered_direction_rays_after": 0
+    },
+    "reference_pose": {
+      "pose": 0,
+      "name": "当前姿态",
+      "robot_crossing_pairs": [],
+      "neighbor_shell_crossing_pairs": [
+        {
+          "id": "68",
+          "name": "头脸与鲨鱼帽 · 绒毛 · 奶油脸颊",
+          "triangle_pairs": 244
+        },
+        {
+          "id": "80",
+          "name": "头脸与鲨鱼帽 · 鲨鱼帽 · 灰绒布",
+          "triangle_pairs": 1132
+        },
+        {
+          "id": "84",
+          "name": "头脸与鲨鱼帽 · 帽沿 · 灰米色绒边",
+          "triangle_pairs": 324
+        },
+        {
+          "id": "120",
+          "name": "身体外壳 · 绒毛 · 奶黄色",
+          "triangle_pairs": 354
+        }
+      ],
+      "neck_vertices_tested": 5570,
+      "uncovered_direction_rays_before": 3995,
+      "uncovered_direction_rays_after": 0,
+      "remaining_examples": [],
+      "covered_examples": [
+        {
+          "point_mm": [
+            25.33522605895996,
+            -13.5,
+            177.5253448486328
+          ],
+          "direction": 0
+        },
+        {
+          "point_mm": [
+            25.33522605895996,
+            -13.5,
+            177.5253448486328
+          ],
+          "direction": 1
+        },
+        {
+          "point_mm": [
+            25.33522605895996,
+            -13.5,
+            177.5253448486328
+          ],
+          "direction": 2
+        },
+        {
+          "point_mm": [
+            25.33522605895996,
+            -13.5,
+            177.5253448486328
+          ],
+          "direction": 3
+        }
+      ]
+    }
+  },
+  "neck_sleeve_compact": {
+    "watertight": true,
+    "winding_consistent": true,
+    "euler_number": 0,
+    "triangles": 1024,
+    "volume_mm3": 15306.909325685128,
+    "validation_summary": {
+      "robot_crossing_pairs": 0,
+      "neighbor_shell_crossing_pairs": 64,
+      "uncovered_direction_rays_before": 84627,
+      "uncovered_direction_rays_after": 1354
+    },
+    "reference_pose": {
+      "pose": 0,
+      "name": "当前姿态",
+      "robot_crossing_pairs": [],
+      "neighbor_shell_crossing_pairs": [
+        {
+          "id": "68",
+          "name": "头脸与鲨鱼帽 · 绒毛 · 奶油脸颊",
+          "triangle_pairs": 153
+        },
+        {
+          "id": "80",
+          "name": "头脸与鲨鱼帽 · 鲨鱼帽 · 灰绒布",
+          "triangle_pairs": 538
+        },
+        {
+          "id": "120",
+          "name": "身体外壳 · 绒毛 · 奶黄色",
+          "triangle_pairs": 1696
+        }
+      ],
+      "neck_vertices_tested": 5570,
+      "uncovered_direction_rays_before": 3995,
+      "uncovered_direction_rays_after": 0,
+      "remaining_examples": [],
+      "covered_examples": [
+        {
+          "point_mm": [
+            25.33522605895996,
+            -13.5,
+            177.5253448486328
+          ],
+          "direction": 0
+        },
+        {
+          "point_mm": [
+            25.33522605895996,
+            -13.5,
+            177.5253448486328
+          ],
+          "direction": 1
+        },
+        {
+          "point_mm": [
+            25.33522605895996,
+            -13.5,
+            177.5253448486328
+          ],
+          "direction": 2
+        },
+        {
+          "point_mm": [
+            25.33522605895996,
+            -13.5,
+            177.5253448486328
+          ],
+          "direction": 3
+        }
+      ]
+    }
+  }
+}

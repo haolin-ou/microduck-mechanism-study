@@ -1,0 +1,66 @@
+{
+  "arrays_file": "neck_sleeve.npz",
+  "units": "metres",
+  "reference_pose": 0,
+  "parts": [
+    {
+      "id": "neck_sleeve",
+      "name": "颈部护领 · 中空奶油色",
+      "parent": "trunk_base",
+      "parent_mount": "trunk_base",
+      "region": "head",
+      "shell_region": "head",
+      "kind": "shell",
+      "layer": "surface",
+      "color": "#D3AF65",
+      "vertices": "neck_sleeve_v",
+      "faces": "neck_sleeve_f",
+      "world_bounds_mm": [
+        [
+          -73.61067223548889,
+          -48.88147625327111,
+          149.0
+        ],
+        [
+          113.16519367694855,
+          48.88155075907707,
+          202.0
+        ]
+      ],
+      "nominal_clearance_mm": 1.5,
+      "wall_mm": 1.5,
+      "open_ends": true
+    }
+  ],
+  "meshes": [
+    {
+      "id": "neck_sleeve",
+      "name": "颈部护领 · 中空奶油色",
+      "parent": "trunk_base",
+      "parent_mount": "trunk_base",
+      "region": "head",
+      "shell_region": "head",
+      "kind": "shell",
+      "layer": "surface",
+      "color": "#D3AF65",
+      "vertices": "neck_sleeve_v",
+      "faces": "neck_sleeve_f",
+      "world_bounds_mm": [
+        [
+          -73.61067223548889,
+          -48.88147625327111,
+          149.0
+        ],
+        [
+          113.16519367694855,
+          48.88155075907707,
+          202.0
+        ]
+      ],
+      "nominal_clearance_mm": 1.5,
+      "wall_mm": 1.5,
+      "open_ends": true
+    }
+  ],
+  "method": "True hollow vertical support-profile collar: 22-pose robot triangle sweep within Z149..202mm, then 1.5mm inner clearance and 1.5mm wall. Full circumferential walls retained, no collision-face deletion."
+}

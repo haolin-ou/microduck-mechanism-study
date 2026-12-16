@@ -1,0 +1,203 @@
+{
+  "arrays_file": "shell-9799d374dab78373.npz",
+  "coordinate_frame": "historical world coordinates",
+  "units": "metres",
+  "scope": "shell-only subset; robot geometry omitted",
+  "poses": [
+    {
+      "name": "当前姿态",
+      "meshes": [
+        {
+          "id": "33",
+          "name": "左脚套 · 脚底 · 软黑胶",
+          "kind": "shell",
+          "parent": "ankle_left",
+          "region": "legs",
+          "layer": "surface",
+          "vertices": "pose0_mesh33_v",
+          "faces": "mesh33_f"
+        },
+        {
+          "id": "35",
+          "name": "左脚套 · 脚套 · 蜜桃绒",
+          "kind": "shell",
+          "parent": "ankle_left",
+          "region": "legs",
+          "layer": "surface",
+          "vertices": "pose0_mesh35_v",
+          "faces": "mesh35_f"
+        },
+        {
+          "id": "37",
+          "name": "左脚套 · 脚绒 · 柔蜜桃",
+          "kind": "shell",
+          "parent": "ankle_left",
+          "region": "legs",
+          "layer": "surface",
+          "vertices": "pose0_mesh37_v",
+          "faces": "mesh37_f"
+        },
+        {
+          "id": "68",
+          "name": "头脸与鲨鱼帽 · 绒毛 · 奶油脸颊",
+          "kind": "shell",
+          "parent": "jaw_soft",
+          "region": "head",
+          "layer": "surface",
+          "vertices": "pose0_mesh68_v",
+          "faces": "mesh68_f"
+        },
+        {
+          "id": "72",
+          "name": "头脸与鲨鱼帽 · 眼眶 · 暖米色",
+          "kind": "shell",
+          "parent": "jaw_soft",
+          "region": "head",
+          "layer": "surface",
+          "vertices": "pose0_mesh72_v",
+          "faces": "mesh72_f"
+        },
+        {
+          "id": "74",
+          "name": "头脸与鲨鱼帽 · 眼睛 · 深棕玻璃",
+          "kind": "shell",
+          "parent": "jaw_soft",
+          "region": "head",
+          "layer": "surface",
+          "vertices": "pose0_mesh74_v",
+          "faces": "mesh74_f"
+        },
+        {
+          "id": "76",
+          "name": "头脸与鲨鱼帽 · 嘴 · 柔桃色",
+          "kind": "shell",
+          "parent": "jaw_soft",
+          "region": "head",
+          "layer": "surface",
+          "vertices": "pose0_mesh76_v",
+          "faces": "mesh76_f"
+        },
+        {
+          "id": "78",
+          "name": "头脸与鲨鱼帽 · 下喙 · 杏黄",
+          "kind": "shell",
+          "parent": "jaw_soft",
+          "region": "head",
+          "layer": "surface",
+          "vertices": "pose0_mesh78_v",
+          "faces": "mesh78_f"
+        },
+        {
+          "id": "80",
+          "name": "头脸与鲨鱼帽 · 鲨鱼帽 · 灰绒布",
+          "kind": "shell",
+          "parent": "jaw_soft",
+          "region": "head",
+          "layer": "surface",
+          "vertices": "pose0_mesh80_v",
+          "faces": "mesh80_f"
+        },
+        {
+          "id": "84",
+          "name": "头脸与鲨鱼帽 · 帽沿 · 灰米色绒边",
+          "kind": "shell",
+          "parent": "jaw_soft",
+          "region": "head",
+          "layer": "surface",
+          "vertices": "pose0_mesh84_v",
+          "faces": "mesh84_f"
+        },
+        {
+          "id": "86",
+          "name": "头脸与鲨鱼帽 · 牙齿 · 象牙白软布",
+          "kind": "shell",
+          "parent": "jaw_soft",
+          "region": "head",
+          "layer": "surface",
+          "vertices": "pose0_mesh86_v",
+          "faces": "mesh86_f"
+        },
+        {
+          "id": "90",
+          "name": "头脸与鲨鱼帽 · 暖白",
+          "kind": "shell",
+          "parent": "jaw_soft",
+          "region": "head",
+          "layer": "surface",
+          "vertices": "pose0_mesh90_v",
+          "faces": "mesh90_f"
+        },
+        {
+          "id": "92",
+          "name": "头脸与鲨鱼帽 · 鳃线 · 灰色刺绣",
+          "kind": "shell",
+          "parent": "jaw_soft",
+          "region": "head",
+          "layer": "surface",
+          "vertices": "pose0_mesh92_v",
+          "faces": "mesh92_f"
+        },
+        {
+          "id": "114",
+          "name": "右脚套 · 脚底 · 软黑胶",
+          "kind": "shell",
+          "parent": "ankle_right",
+          "region": "legs",
+          "layer": "surface",
+          "vertices": "pose0_mesh114_v",
+          "faces": "mesh114_f"
+        },
+        {
+          "id": "116",
+          "name": "右脚套 · 脚套 · 蜜桃绒",
+          "kind": "shell",
+          "parent": "ankle_right",
+          "region": "legs",
+          "layer": "surface",
+          "vertices": "pose0_mesh116_v",
+          "faces": "mesh116_f"
+        },
+        {
+          "id": "118",
+          "name": "右脚套 · 脚绒 · 柔蜜桃",
+          "kind": "shell",
+          "parent": "ankle_right",
+          "region": "legs",
+          "layer": "surface",
+          "vertices": "pose0_mesh118_v",
+          "faces": "mesh118_f"
+        },
+        {
+          "id": "120",
+          "name": "身体外壳 · 绒毛 · 奶黄色",
+          "kind": "shell",
+          "parent": "trunk_base",
+          "region": "torso",
+          "layer": "surface",
+          "vertices": "pose0_mesh120_v",
+          "faces": "mesh120_f"
+        },
+        {
+          "id": "124",
+          "name": "身体外壳 · 绒毛 · 奶油脸颊",
+          "kind": "shell",
+          "parent": "trunk_base",
+          "region": "torso",
+          "layer": "surface",
+          "vertices": "pose0_mesh124_v",
+          "faces": "mesh124_f"
+        },
+        {
+          "id": "126",
+          "name": "身体外壳 · 鲨鱼帽 · 灰绒布",
+          "kind": "shell",
+          "parent": "trunk_base",
+          "region": "torso",
+          "layer": "surface",
+          "vertices": "pose0_mesh126_v",
+          "faces": "mesh126_f"
+        }
+      ]
+    }
+  ]
+}

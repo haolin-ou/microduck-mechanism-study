@@ -1,0 +1,7 @@
+{
+  "installed_real_check": "passed",
+  "crossing_pairs": 90,
+  "preview_and_visibility_preserve_qpos_and_mass": true,
+  "report_signature_valid": true,
+  "report_path": "report.json"
+}

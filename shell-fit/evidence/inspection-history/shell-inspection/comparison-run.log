@@ -1,0 +1,78 @@
+BAM m6 actuators on 14 joints: kt=0.3660 R=2.8114 vin=7.40V kp_fw=200 vin_drop_gain=0.1 vin_min=6.0 max_current=None forcerange=+/-0.963Nm armature=1.81e-03
+Loading walking policy from: D:\Microduck\policies\velstand.onnx
+Walking policy input: obs, shape: [1, 61]
+Walking policy output: actions, shape: [1, 14]
+Sensors found:
+  imu_ang_vel: id=2
+Body IDs:
+  trunk_base: id=1
+Number of actuators: 14
+Default pose: [ 0.     -0.0873 -0.4579 -0.0049  0.453   0.3491  0.3491  0.      0.
+  0.      0.0873  0.4579  0.0049 -0.453 ]
+Action scale: 1.0
+Vel cmd: [0.00, 0.00, 0.00] [walking]
+{"reference_size_mm": {"robot": [122.69002317917307, 142.0568774936413, 271.61579383140935], "shell": [253.620262163408, 248.89857344427608, 375.9253806131229]}, "proportional_scale_percent": 72.2525819853962}
+BAM m6 actuators on 14 joints: kt=0.3660 R=2.8114 vin=7.40V kp_fw=200 vin_drop_gain=0.1 vin_min=6.0 max_current=None forcerange=+/-0.963Nm armature=1.81e-03
+Loading walking policy from: D:\Microduck\policies\velstand.onnx
+Walking policy input: obs, shape: [1, 61]
+Walking policy output: actions, shape: [1, 14]
+Sensors found:
+  imu_ang_vel: id=2
+Body IDs:
+  trunk_base: id=1
+Number of actuators: 14
+Default pose: [ 0.     -0.0873 -0.4579 -0.0049  0.453   0.3491  0.3491  0.      0.
+  0.      0.0873  0.4579  0.0049 -0.453 ]
+Action scale: 1.0
+Vel cmd: [0.00, 0.00, 0.00] [walking]
+REFERENCE REPORT 已检查 1 个离散姿态。
+面片相交记录：45；采样近距 ≤2 mm：8。
+存在面片穿插，需要调整外壳空间或开口。
+头部：13 条相交记录；采样最大外露 0.0 mm。
+上半身：11 条相交记录；采样最大外露 0.0 mm。
+腿部：32 条相交记录；采样最大外露 0.0 mm。
+最严重姿态：当前姿态
+• upper_leg_left / upper_leg_left ↔ 身体外壳 · 绒毛 · 奶黄色
+• upper_leg_left / xl330 ↔ 身体外壳 · 绒毛 · 奶黄色
+• leg / leg ↔ 左脚套 · 脚套 · 蜜桃绒
+• leg / leg ↔ 左脚套 · 脚绒 · 柔蜜桃
+• leg / leg ↔ 身体外壳 · 绒毛 · 奶黄色
+• leg / xl330 ↔ 左脚套 · 脚套 · 蜜桃绒
+• leg / xl330 ↔ 左脚套 · 脚绒 · 柔蜜桃
+• leg / xl330 ↔ 身体外壳 · 绒毛 · 奶黄色
+记录跨姿态重复计数。红色：面片相交；橙色：近距或外露采样点。
+外露按全部外壳区域包围盒并集抽样；盒内不代表完整包覆。近距数值是抽样上界。
+不含毛发、同安装点的装饰层互相重叠；不含壁厚、软料压缩、制造公差和姿态间连续扫掠。
+BAM m6 actuators on 14 joints: kt=0.3660 R=2.8114 vin=7.40V kp_fw=200 vin_drop_gain=0.1 vin_min=6.0 max_current=None forcerange=+/-0.963Nm armature=1.81e-03
+Loading walking policy from: D:\Microduck\policies\velstand.onnx
+Walking policy input: obs, shape: [1, 61]
+Walking policy output: actions, shape: [1, 14]
+Sensors found:
+  imu_ang_vel: id=2
+Body IDs:
+  trunk_base: id=1
+Number of actuators: 14
+Default pose: [ 0.     -0.0873 -0.4579 -0.0049  0.453   0.3491  0.3491  0.      0.
+  0.      0.0873  0.4579  0.0049 -0.453 ]
+Action scale: 1.0
+Vel cmd: [0.00, 0.00, 0.00] [walking]
+Vel cmd: [0.34, 0.00, 0.00] [walking]
+Vel cmd: [0.26, 0.00, 0.00] [walking]
+PROPORTIONAL REPORT 已检查 22 个离散姿态。
+面片相交记录：1994；采样近距 ≤2 mm：322。
+存在面片穿插，需要调整外壳空间或开口。
+头部：871 条相交记录；采样最大外露 37.0 mm。
+上半身：851 条相交记录；采样最大外露 8.3 mm。
+腿部：991 条相交记录；采样最大外露 12.6 mm。
+最严重姿态：抬头并右转
+• trunk_base / right_shell ↔ 头脸与鲨鱼帽 · 绒毛 · 奶油脸颊
+• trunk_base / right_shell ↔ 头脸与鲨鱼帽 · 鲨鱼帽 · 灰绒布
+• trunk_base / right_shell ↔ 身体外壳 · 绒毛 · 奶黄色
+• trunk_base / banana_pcb_locker ↔ 头脸与鲨鱼帽 · 鲨鱼帽 · 灰绒布
+• trunk_base / xl330 ↔ 头脸与鲨鱼帽 · 绒毛 · 奶油脸颊
+• trunk_base / xl330 ↔ 头脸与鲨鱼帽 · 鲨鱼帽 · 灰绒布
+• trunk_base / xl330 ↔ 身体外壳 · 绒毛 · 奶黄色
+• trunk_base / power_support ↔ 头脸与鲨鱼帽 · 鲨鱼帽 · 灰绒布
+记录跨姿态重复计数。红色：面片相交；橙色：近距或外露采样点。
+外露按全部外壳区域包围盒并集抽样；盒内不代表完整包覆。近距数值是抽样上界。
+不含毛发、同安装点的装饰层互相重叠；不含壁厚、软料压缩、制造公差和姿态间连续扫掠。

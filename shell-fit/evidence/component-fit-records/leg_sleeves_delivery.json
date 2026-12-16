@@ -1,0 +1,84 @@
+{
+  "status": "ready to integrate; rigid shells retain disclosed joint-seam intersections",
+  "arrays_file": "leg_sleeves.npz",
+  "units": "metres",
+  "parents": [
+    "upper_leg_left",
+    "upper_leg_right"
+  ],
+  "nominal_shell": {
+    "outer_offset_mm": 0.8,
+    "inner_offset_mm": 0.25,
+    "nominal_wall_mm": 0.55
+  },
+  "validation": {
+    "robot": 0,
+    "head": 0,
+    "feet": 41,
+    "torso": 2,
+    "sleeve": 0
+  },
+  "coverage": {
+    "left_outer": {
+      "selected_vertices": 3866,
+      "covered_by_direct_shell_ray": 3866,
+      "missed_vertices": 0,
+      "min_shell_hit_mm": 0.24999628961086273,
+      "max_shell_hit_mm": 8.058260917663574,
+      "method": "cast from known-region robot vertices toward nearest closed outer-envelope surface; final hollow sleeve material must intercept before that outer boundary"
+    },
+    "right_rear": {
+      "selected_vertices": 498,
+      "covered_by_direct_shell_ray": 498,
+      "missed_vertices": 0,
+      "min_shell_hit_mm": 0.2499944269657135,
+      "max_shell_hit_mm": 3.388760805130005,
+      "method": "cast from known-region robot vertices toward nearest closed outer-envelope surface; final hollow sleeve material must intercept before that outer boundary"
+    },
+    "left_lower_band": {
+      "selected_vertices": 457,
+      "covered_by_direct_shell_ray": 1,
+      "missed_vertices": 456,
+      "min_shell_hit_mm": 3.2851667404174805,
+      "max_shell_hit_mm": 3.2851667404174805,
+      "method": "cast from known-region robot vertices toward nearest closed outer-envelope surface; final hollow sleeve material must intercept before that outer boundary"
+    }
+  },
+  "limitations": [
+    "Foot seams intersect in standing and some sampled gait poses; total 41 foot-material crossing pairs across 22 poses.",
+    "Body seams intersect twice at pose 13; no robot, head or opposite-sleeve crossings in 22 poses.",
+    "Original feet and torso data were not modified.",
+    "Outer and inner envelopes are conservative support-plane convex shapes with true closed Boolean material surfaces.",
+    "Known left outer/right rear exposure regions and the exact lower-left-leg gap regions are now covered in the tested outward directions. Joint outlets remain genuine apertures; no all-direction visual occlusion claim is made."
+  ],
+  "known_lower_gap_region_coverage": {
+    "25": {
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "selected_vertices": 67,
+      "covered_vertices": 67,
+      "misses": [],
+      "distance_range_mm": [
+        4.486360549926758,
+        10.269317626953125
+      ]
+    },
+    "27": {
+      "direction": [
+        -1,
+        0,
+        0
+      ],
+      "selected_vertices": 31,
+      "covered_vertices": 31,
+      "misses": [],
+      "distance_range_mm": [
+        11.266743659973145,
+        17.97878646850586
+      ]
+    }
+  }
+}

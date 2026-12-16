@@ -1,0 +1,14 @@
+{
+  "ankle_left": {
+    "total_vertices": 17835,
+    "exposed_count": 0,
+    "exposed": [],
+    "crossings": []
+  },
+  "ankle_right": {
+    "total_vertices": 17907,
+    "exposed_count": 0,
+    "exposed": [],
+    "crossings": []
+  }
+}

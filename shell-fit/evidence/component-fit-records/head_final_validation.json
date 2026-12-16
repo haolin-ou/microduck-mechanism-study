@@ -1,0 +1,3321 @@
+{
+  "scale": 1.0,
+  "translation_mm": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "bounds_mm": [
+    [
+      -125.398188829422,
+      -137.4371349811554,
+      175.20025372505188
+    ],
+    [
+      122.21695482730865,
+      137.4371349811554,
+      388.2952630519867
+    ]
+  ],
+  "face_bounds_mm": [
+    [
+      -56.40648677945137,
+      -76.16003602743149,
+      183.29070508480072
+    ],
+    [
+      93.89762580394745,
+      76.1600062251091,
+      308.32725763320923
+    ]
+  ],
+  "poses": [
+    {
+      "pose_index": 0,
+      "name": "当前姿态",
+      "crossing_pairs": 0,
+      "triangle_pairs": 0,
+      "pairs": [],
+      "head_containment": [
+        {
+          "robot_id": "45",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "46",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "47",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "48",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "49",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "50",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "51",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "52",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "53",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "54",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "56",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "57",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "58",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "59",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "60",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "61",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "63",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "65",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "66",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "67",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        }
+      ]
+    },
+    {
+      "pose_index": 1,
+      "name": "初始站姿",
+      "crossing_pairs": 0,
+      "triangle_pairs": 0,
+      "pairs": [],
+      "head_containment": [
+        {
+          "robot_id": "45",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "46",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "47",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "48",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "49",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "50",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "51",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "52",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "53",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "54",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "56",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "57",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "58",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "59",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "60",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "61",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "63",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "65",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "66",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "67",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        }
+      ]
+    },
+    {
+      "pose_index": 2,
+      "name": "低头 · 颈俯仰 −30°",
+      "crossing_pairs": 0,
+      "triangle_pairs": 0,
+      "pairs": [],
+      "head_containment": [
+        {
+          "robot_id": "45",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "46",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "47",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "48",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "49",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "50",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "51",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "52",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "53",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "54",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "56",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "57",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "58",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "59",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "60",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "61",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "63",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "65",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "66",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "67",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        }
+      ]
+    },
+    {
+      "pose_index": 3,
+      "name": "抬头 · 颈俯仰 +20°",
+      "crossing_pairs": 0,
+      "triangle_pairs": 0,
+      "pairs": [],
+      "head_containment": [
+        {
+          "robot_id": "45",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "46",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "47",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "48",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "49",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "50",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "51",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "52",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "53",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "54",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "56",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "57",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "58",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "59",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "60",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "61",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "63",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "65",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "66",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "67",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        }
+      ]
+    },
+    {
+      "pose_index": 4,
+      "name": "头俯仰 −25°",
+      "crossing_pairs": 0,
+      "triangle_pairs": 0,
+      "pairs": [],
+      "head_containment": [
+        {
+          "robot_id": "45",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "46",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "47",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "48",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "49",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "50",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "51",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "52",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "53",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "54",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "56",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "57",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "58",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "59",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "60",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "61",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "63",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "65",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "66",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "67",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        }
+      ]
+    },
+    {
+      "pose_index": 5,
+      "name": "头俯仰 +25°",
+      "crossing_pairs": 0,
+      "triangle_pairs": 0,
+      "pairs": [],
+      "head_containment": [
+        {
+          "robot_id": "45",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "46",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "47",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "48",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "49",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "50",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "51",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "52",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "53",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "54",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "56",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "57",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "58",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "59",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "60",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "61",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "63",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "65",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "66",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "67",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        }
+      ]
+    },
+    {
+      "pose_index": 6,
+      "name": "向左转头 45°",
+      "crossing_pairs": 0,
+      "triangle_pairs": 0,
+      "pairs": [],
+      "head_containment": [
+        {
+          "robot_id": "45",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "46",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "47",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "48",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "49",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "50",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "51",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "52",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "53",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "54",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "56",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "57",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "58",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "59",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "60",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "61",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "63",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "65",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "66",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "67",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        }
+      ]
+    },
+    {
+      "pose_index": 7,
+      "name": "向右转头 45°",
+      "crossing_pairs": 0,
+      "triangle_pairs": 0,
+      "pairs": [],
+      "head_containment": [
+        {
+          "robot_id": "45",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "46",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "47",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "48",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "49",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "50",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "51",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "52",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "53",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "54",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "56",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "57",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "58",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "59",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "60",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "61",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "63",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "65",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "66",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "67",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        }
+      ]
+    },
+    {
+      "pose_index": 8,
+      "name": "向左侧倾 12°",
+      "crossing_pairs": 0,
+      "triangle_pairs": 0,
+      "pairs": [],
+      "head_containment": [
+        {
+          "robot_id": "45",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "46",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "47",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "48",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "49",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "50",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "51",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "52",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "53",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "54",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "56",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "57",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "58",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "59",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "60",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "61",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "63",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "65",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "66",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "67",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        }
+      ]
+    },
+    {
+      "pose_index": 9,
+      "name": "向右侧倾 12°",
+      "crossing_pairs": 0,
+      "triangle_pairs": 0,
+      "pairs": [],
+      "head_containment": [
+        {
+          "robot_id": "45",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "46",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "47",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "48",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "49",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "50",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "51",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "52",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "53",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "54",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "56",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "57",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "58",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "59",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "60",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "61",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "63",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "65",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "66",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "67",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        }
+      ]
+    },
+    {
+      "pose_index": 10,
+      "name": "低头并左转",
+      "crossing_pairs": 0,
+      "triangle_pairs": 0,
+      "pairs": [],
+      "head_containment": [
+        {
+          "robot_id": "45",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "46",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "47",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "48",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "49",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "50",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "51",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "52",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "53",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "54",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "56",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "57",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "58",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "59",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "60",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "61",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "63",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "65",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "66",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "67",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        }
+      ]
+    },
+    {
+      "pose_index": 11,
+      "name": "抬头并右转",
+      "crossing_pairs": 0,
+      "triangle_pairs": 0,
+      "pairs": [],
+      "head_containment": [
+        {
+          "robot_id": "45",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "46",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "47",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "48",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "49",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "50",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "51",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "52",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "53",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "54",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "56",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "57",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "58",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "59",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "60",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "61",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "63",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "65",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "66",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "67",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        }
+      ]
+    },
+    {
+      "pose_index": 12,
+      "name": "步态采样 30 / 160",
+      "crossing_pairs": 0,
+      "triangle_pairs": 0,
+      "pairs": [],
+      "head_containment": [
+        {
+          "robot_id": "45",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "46",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "47",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "48",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "49",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "50",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "51",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "52",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "53",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "54",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "56",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "57",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "58",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "59",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "60",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "61",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "63",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "65",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "66",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "67",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        }
+      ]
+    },
+    {
+      "pose_index": 13,
+      "name": "步态采样 45 / 160",
+      "crossing_pairs": 0,
+      "triangle_pairs": 0,
+      "pairs": [],
+      "head_containment": [
+        {
+          "robot_id": "45",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "46",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "47",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "48",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "49",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "50",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "51",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "52",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "53",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "54",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "56",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "57",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "58",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "59",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "60",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "61",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "63",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "65",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "66",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "67",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        }
+      ]
+    },
+    {
+      "pose_index": 14,
+      "name": "步态采样 60 / 160",
+      "crossing_pairs": 0,
+      "triangle_pairs": 0,
+      "pairs": [],
+      "head_containment": [
+        {
+          "robot_id": "45",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "46",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "47",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "48",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "49",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "50",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "51",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "52",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "53",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "54",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "56",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "57",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "58",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "59",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "60",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "61",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "63",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "65",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "66",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "67",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        }
+      ]
+    },
+    {
+      "pose_index": 15,
+      "name": "步态采样 75 / 160",
+      "crossing_pairs": 0,
+      "triangle_pairs": 0,
+      "pairs": [],
+      "head_containment": [
+        {
+          "robot_id": "45",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "46",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "47",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "48",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "49",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "50",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "51",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "52",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "53",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "54",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "56",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "57",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "58",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "59",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "60",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "61",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "63",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "65",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "66",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "67",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        }
+      ]
+    },
+    {
+      "pose_index": 16,
+      "name": "步态采样 90 / 160",
+      "crossing_pairs": 0,
+      "triangle_pairs": 0,
+      "pairs": [],
+      "head_containment": [
+        {
+          "robot_id": "45",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "46",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "47",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "48",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "49",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "50",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "51",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "52",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "53",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "54",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "56",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "57",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "58",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "59",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "60",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "61",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "63",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "65",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "66",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "67",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        }
+      ]
+    },
+    {
+      "pose_index": 17,
+      "name": "步态采样 105 / 160",
+      "crossing_pairs": 0,
+      "triangle_pairs": 0,
+      "pairs": [],
+      "head_containment": [
+        {
+          "robot_id": "45",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "46",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "47",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "48",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "49",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "50",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "51",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "52",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "53",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "54",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "56",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "57",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "58",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "59",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "60",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "61",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "63",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "65",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "66",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "67",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        }
+      ]
+    },
+    {
+      "pose_index": 18,
+      "name": "步态采样 120 / 160",
+      "crossing_pairs": 0,
+      "triangle_pairs": 0,
+      "pairs": [],
+      "head_containment": [
+        {
+          "robot_id": "45",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "46",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "47",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "48",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "49",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "50",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "51",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "52",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "53",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "54",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "56",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "57",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "58",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "59",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "60",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "61",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "63",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "65",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "66",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "67",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        }
+      ]
+    },
+    {
+      "pose_index": 19,
+      "name": "步态采样 135 / 160",
+      "crossing_pairs": 0,
+      "triangle_pairs": 0,
+      "pairs": [],
+      "head_containment": [
+        {
+          "robot_id": "45",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "46",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "47",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "48",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "49",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "50",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "51",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "52",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "53",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "54",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "56",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "57",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "58",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "59",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "60",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "61",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "63",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "65",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "66",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "67",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        }
+      ]
+    },
+    {
+      "pose_index": 20,
+      "name": "步态采样 150 / 160",
+      "crossing_pairs": 0,
+      "triangle_pairs": 0,
+      "pairs": [],
+      "head_containment": [
+        {
+          "robot_id": "45",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "46",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "47",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "48",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "49",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "50",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "51",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "52",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "53",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "54",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "56",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "57",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "58",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "59",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "60",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "61",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "63",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "65",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "66",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "67",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        }
+      ]
+    },
+    {
+      "pose_index": 21,
+      "name": "步态采样 160 / 160",
+      "crossing_pairs": 0,
+      "triangle_pairs": 0,
+      "pairs": [],
+      "head_containment": [
+        {
+          "robot_id": "45",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "46",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "47",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "48",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "49",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "50",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "51",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "52",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "53",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "54",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "56",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "57",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "58",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "59",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "60",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "61",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "63",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "65",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "66",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        },
+        {
+          "robot_id": "67",
+          "components": 1,
+          "inside_face_components": 0,
+          "outside_face_components": 1,
+          "boundary_crossings": 0
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "crossing_pairs": 0,
+    "triangle_pairs": 0
+  },
+  "method": "Actual Blender BVHTree triangle overlap of all robot meshes versus 10 non-fur head shell meshes. Shell transformed uniformly once in reference world then follows jaw_soft frame. Containment checks one vertex per connected robot component with ray parity, combined with no face crossings.",
+  "limitations": [
+    "Discrete poses only, no continuous sweep certificate.",
+    "Crossings include internal closed face boundary; containment in closed shape is intentional hollow-shell interpretation."
+  ]
+}

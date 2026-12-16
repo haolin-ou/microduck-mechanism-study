@@ -1,0 +1,3 @@
+# Historical component fit records
+
+Recovered intermediate head, foot, torso, neck and leg-sleeve reports and configurations. These are historical records, not newly rerun geometry checks or proof of hardware fit. All numeric values, booleans, nulls and structure are preserved. Only absolute local path values were reduced to basenames; manifest.json records each changed field and source/output hashes. Identical prepared records share one file. Referenced intermediate arrays and upstream robot geometry are not included, so this collection alone cannot reproduce the full geometry pipeline. Failure fields, limitations and intermediate candidates remain intact.

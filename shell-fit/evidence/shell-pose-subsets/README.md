@@ -1,0 +1,9 @@
+# Historical shell pose subsets
+
+Nine original snapshot records contain both Pollen Robotics Microduck meshes and locally fitted visual shell geometry. This recovery selects only mesh entries explicitly labelled `kind=shell`. Upstream robot arrays are omitted; all original local files remain untouched. Five distinct numeric-array subsets serve the nine records. Different records can share identical arrays but have different parent labels, so their metadata remains separate.
+
+These are recorded discrete inspection poses, not newly run dynamics, motion capture or hardware footage. Coordinates are metres in each historical world frame. Original mesh IDs, names, parents, region/layer labels, pose names, vertices and face references are retained. No fitting transform was reapplied. Each retained NPY entry is byte-identical to its original archive member; the NPZ container was rebuilt to omit robot data. Manifest hashes document both the original containers and the retained entries.
+
+The shell-only subset cannot reproduce robot-shell intersections without the omitted upstream geometry and exact matching runtime. It does not establish continuous clearance, stability, cloth/contact response or successful real payload handling. Existing crossing counts and failures in the full historical reports remain applicable. Do not run the collision checker on this subset and interpret absence of robot collisions as a pass. The original reference artwork is not included. Existing attribution and rights notices remain applicable.
+
+Checks performed: source archive hashes; no overlap between selected shell keys and robot keys; exact retained NPY hashes; numeric loading with pickle disabled; finite 3D coordinates; integral triangular faces and valid indices. No simulator or renderer was executed.

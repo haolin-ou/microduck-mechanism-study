@@ -1,0 +1,286 @@
+{
+  "arrays_file": "head_final_meshes.npz",
+  "units": "metres",
+  "reference_pose": 0,
+  "transform": {
+    "scale": 1.12,
+    "translation_mm": [
+      -36.69440718796909,
+      0,
+      -32.46634569944131
+    ]
+  },
+  "meshes": [
+    {
+      "id": "68",
+      "name": "头脸与鲨鱼帽 · 绒毛 · 奶油脸颊",
+      "kind": "shell",
+      "parent": "jaw_soft",
+      "region": "head",
+      "layer": "surface",
+      "vertices": "head_68_v",
+      "faces": "head_68_f",
+      "source_triangles": 12096,
+      "output_triangles": 14150,
+      "boolean_cutters": [
+        "head_cavity",
+        "neck_sweep",
+        "trunk_sweep"
+      ],
+      "world_bounds_mm": [
+        [
+          -56.40648677945137,
+          -76.16003602743149,
+          183.29070508480072
+        ],
+        [
+          93.89762580394745,
+          76.1600062251091,
+          308.32725763320923
+        ]
+      ]
+    },
+    {
+      "id": "72",
+      "name": "头脸与鲨鱼帽 · 眼眶 · 暖米色",
+      "kind": "shell",
+      "parent": "jaw_soft",
+      "region": "head",
+      "layer": "surface",
+      "vertices": "head_72_v",
+      "faces": "head_72_f",
+      "source_triangles": 9984,
+      "output_triangles": 9984,
+      "boolean_cutters": [],
+      "world_bounds_mm": [
+        [
+          78.38035374879837,
+          -50.06399750709534,
+          241.83958768844604
+        ],
+        [
+          88.23634684085846,
+          50.06399750709534,
+          265.1445269584656
+        ]
+      ]
+    },
+    {
+      "id": "74",
+      "name": "头脸与鲨鱼帽 · 眼睛 · 深棕玻璃",
+      "kind": "shell",
+      "parent": "jaw_soft",
+      "region": "head",
+      "layer": "surface",
+      "vertices": "head_74_v",
+      "faces": "head_74_f",
+      "source_triangles": 19968,
+      "output_triangles": 19968,
+      "boolean_cutters": [
+        "head_cavity"
+      ],
+      "world_bounds_mm": [
+        [
+          24.896297603845596,
+          -85.35180240869522,
+          242.4107789993286
+        ],
+        [
+          94.39636766910553,
+          85.35180240869522,
+          309.9043667316437
+        ]
+      ]
+    },
+    {
+      "id": "76",
+      "name": "头脸与鲨鱼帽 · 嘴 · 柔桃色",
+      "kind": "shell",
+      "parent": "jaw_soft",
+      "region": "head",
+      "layer": "surface",
+      "vertices": "head_76_v",
+      "faces": "head_76_f",
+      "source_triangles": 6912,
+      "output_triangles": 6912,
+      "boolean_cutters": [],
+      "world_bounds_mm": [
+        [
+          85.44152230024338,
+          -12.284866534173489,
+          225.80096125602722
+        ],
+        [
+          122.21695482730865,
+          12.284866534173489,
+          257.78305530548096
+        ]
+      ]
+    },
+    {
+      "id": "78",
+      "name": "头脸与鲨鱼帽 · 下喙 · 杏黄",
+      "kind": "shell",
+      "parent": "jaw_soft",
+      "region": "head",
+      "layer": "surface",
+      "vertices": "head_78_v",
+      "faces": "head_78_f",
+      "source_triangles": 4992,
+      "output_triangles": 4992,
+      "boolean_cutters": [],
+      "world_bounds_mm": [
+        [
+          92.66559779644012,
+          -8.959999307990074,
+          222.07605838775635
+        ],
+        [
+          114.84159529209137,
+          8.959995582699776,
+          232.35765099525452
+        ]
+      ]
+    },
+    {
+      "id": "80",
+      "name": "头脸与鲨鱼帽 · 鲨鱼帽 · 灰绒布",
+      "kind": "shell",
+      "parent": "jaw_soft",
+      "region": "head",
+      "layer": "surface",
+      "vertices": "head_80_v",
+      "faces": "head_80_f",
+      "source_triangles": 37508,
+      "output_triangles": 37120,
+      "boolean_cutters": [
+        "head_cavity",
+        "neck_sweep",
+        "trunk_sweep"
+      ],
+      "world_bounds_mm": [
+        [
+          -125.398188829422,
+          -137.4371349811554,
+          175.20025372505188
+        ],
+        [
+          71.69885188341141,
+          137.4371349811554,
+          388.2952630519867
+        ]
+      ]
+    },
+    {
+      "id": "84",
+      "name": "头脸与鲨鱼帽 · 帽沿 · 灰米色绒边",
+      "kind": "shell",
+      "parent": "jaw_soft",
+      "region": "head",
+      "layer": "surface",
+      "vertices": "head_84_v",
+      "faces": "head_84_f",
+      "source_triangles": 51200,
+      "output_triangles": 51200,
+      "boolean_cutters": [
+        "head_cavity",
+        "neck_sweep",
+        "trunk_sweep"
+      ],
+      "world_bounds_mm": [
+        [
+          43.725915253162384,
+          -83.3849087357521,
+          175.52323639392853
+        ],
+        [
+          75.02524554729462,
+          84.36721563339233,
+          319.130003452301
+        ]
+      ]
+    },
+    {
+      "id": "86",
+      "name": "头脸与鲨鱼帽 · 牙齿 · 象牙白软布",
+      "kind": "shell",
+      "parent": "jaw_soft",
+      "region": "head",
+      "layer": "surface",
+      "vertices": "head_86_v",
+      "faces": "head_86_f",
+      "source_triangles": 6720,
+      "output_triangles": 6720,
+      "boolean_cutters": [
+        "head_cavity",
+        "neck_sweep",
+        "trunk_sweep"
+      ],
+      "world_bounds_mm": [
+        [
+          48.13382029533386,
+          -80.31787723302841,
+          178.53370308876038
+        ],
+        [
+          74.86675679683685,
+          81.39330893754959,
+          316.1025047302246
+        ]
+      ]
+    },
+    {
+      "id": "90",
+      "name": "头脸与鲨鱼帽 · 暖白",
+      "kind": "shell",
+      "parent": "jaw_soft",
+      "region": "head",
+      "layer": "surface",
+      "vertices": "head_90_v",
+      "faces": "head_90_f",
+      "source_triangles": 9984,
+      "output_triangles": 9984,
+      "boolean_cutters": [],
+      "world_bounds_mm": [
+        [
+          23.188184946775436,
+          -84.37846601009369,
+          289.0816628932953
+        ],
+        [
+          46.3336780667305,
+          84.37846601009369,
+          309.9183738231659
+        ]
+      ]
+    },
+    {
+      "id": "92",
+      "name": "头脸与鲨鱼帽 · 鳃线 · 灰色刺绣",
+      "kind": "shell",
+      "parent": "jaw_soft",
+      "region": "head",
+      "layer": "surface",
+      "vertices": "head_92_v",
+      "faces": "head_92_f",
+      "source_triangles": 21120,
+      "output_triangles": 21120,
+      "boolean_cutters": [
+        "head_cavity"
+      ],
+      "world_bounds_mm": [
+        [
+          8.157908916473389,
+          -97.58587181568146,
+          236.06818914413452
+        ],
+        [
+          30.617333948612213,
+          97.58587181568146,
+          264.8277282714844
+        ]
+      ]
+    }
+  ],
+  "method": "Blender Exact solid Boolean difference. Original material groups are preserved. Void geometry is the conservative 2mm-offset relative swept robot envelope, applied to the material solids; generated inner walls and real openings retained."
+}

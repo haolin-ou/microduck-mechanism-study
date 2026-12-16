@@ -1,0 +1,631 @@
+[
+  {
+    "id": "75537b417925b58d2323724ab251749c",
+    "name": "身体外壳 · 绒毛 · 奶黄色",
+    "kind": "mesh",
+    "parent": "trunk_base",
+    "pos_mm": [
+      -12.0000214394182,
+      -2.6822090146150224e-05,
+      0.8176404999671177
+    ],
+    "rot_deg": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "size_mm": [
+      148.20010215044022,
+      176.4000490307808,
+      159.0400052070618
+    ],
+    "mass_g": 0.0,
+    "thickness_mm": 2.0,
+    "color": "#D3AF65",
+    "collision": false,
+    "mesh_file": "../plush-shell-export/meshes/shell_00.stl"
+  },
+  {
+    "id": "d639e71b64cb84f47142b4b2d1d643ab",
+    "name": "身体外壳 · 长绒 · 奶油金色纤维",
+    "kind": "mesh",
+    "parent": "trunk_base",
+    "pos_mm": [
+      -13.278371016543971,
+      -1.8085404664328133,
+      3.2281530135135834
+    ],
+    "rot_deg": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "size_mm": [
+      196.9134869081094,
+      220.62300680034446,
+      192.62923561776634
+    ],
+    "mass_g": 0.0,
+    "thickness_mm": 2.0,
+    "color": "#FEE399",
+    "collision": false,
+    "mesh_file": "../plush-shell-export/meshes/shell_01.stl"
+  },
+  {
+    "id": "5d140cdece0e750d42ef3867911a37f2",
+    "name": "头脸与鲨鱼帽 · 绒毛 · 奶油脸颊",
+    "kind": "mesh",
+    "parent": "jaw_soft",
+    "pos_mm": [
+      13.358992478924133,
+      -1.862645149230957e-05,
+      -58.50259050909124
+    ],
+    "rot_deg": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "size_mm": [
+      116.28000006079672,
+      136.0000446438789,
+      134.20009166002274
+    ],
+    "mass_g": 0.0,
+    "thickness_mm": 2.0,
+    "color": "#F3DEAA",
+    "collision": false,
+    "mesh_file": "../plush-shell-export/meshes/shell_02.stl"
+  },
+  {
+    "id": "3bc1f58c49859a63f278d1c04ac4a61b",
+    "name": "头脸与鲨鱼帽 · 脸绒 · 淡奶油纤维",
+    "kind": "mesh",
+    "parent": "jaw_soft",
+    "pos_mm": [
+      12.087172433042983,
+      -0.47199678531562733,
+      -59.24461772012188
+    ],
+    "rot_deg": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "size_mm": [
+      126.47531205938527,
+      144.2744321478232,
+      144.14971376814012
+    ],
+    "mass_g": 0.0,
+    "thickness_mm": 2.0,
+    "color": "#FDF1C8",
+    "collision": false,
+    "mesh_file": "../plush-shell-export/meshes/shell_03.stl"
+  },
+  {
+    "id": "d068d9b88ba50c1341b266bca5e371be",
+    "name": "头脸与鲨鱼帽 · 眼眶 · 暖米色",
+    "kind": "mesh",
+    "parent": "jaw_soft",
+    "pos_mm": [
+      22.538995883541432,
+      -9.313225746154785e-07,
+      -116.14793193708799
+    ],
+    "rot_deg": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "size_mm": [
+      20.808000750839714,
+      89.39999528229235,
+      8.799998369067891
+    ],
+    "mass_g": 0.0,
+    "thickness_mm": 2.0,
+    "color": "#DAAC76",
+    "collision": false,
+    "mesh_file": "../plush-shell-export/meshes/shell_04.stl"
+  },
+  {
+    "id": "0549e5dd996e8509f94a8f783c2e6ae9",
+    "name": "头脸与鲨鱼帽 · 眼睛 · 深棕玻璃",
+    "kind": "mesh",
+    "parent": "jaw_soft",
+    "pos_mm": [
+      42.77607121962771,
+      1.4966592548626423e-07,
+      -95.02112400633925
+    ],
+    "rot_deg": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "size_mm": [
+      60.26215125582125,
+      152.4139354970973,
+      62.05362935151869
+    ],
+    "mass_g": 0.0,
+    "thickness_mm": 2.0,
+    "color": "#12181D",
+    "collision": false,
+    "mesh_file": "../plush-shell-export/meshes/shell_05.stl"
+  },
+  {
+    "id": "34c0a3f9d669e40e27b109cadef02868",
+    "name": "头脸与鲨鱼帽 · 嘴 · 柔桃色",
+    "kind": "mesh",
+    "parent": "jaw_soft",
+    "pos_mm": [
+      12.092528036909435,
+      3.469446951953614e-15,
+      -134.47015447724303
+    ],
+    "rot_deg": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "size_mm": [
+      28.555452525615692,
+      21.93726226687431,
+      32.8352116048336
+    ],
+    "mass_g": 0.0,
+    "thickness_mm": 2.0,
+    "color": "#F6B190",
+    "collision": false,
+    "mesh_file": "../plush-shell-export/meshes/shell_06.stl",
+    "mouth_tip_fraction": [
+      -0.4557286513525757,
+      -3.511705190844032e-32,
+      -0.4904021050188134
+    ]
+  },
+  {
+    "id": "1e6df233f23908b32bb4d539a3d6d600",
+    "name": "头脸与鲨鱼帽 · 下喙 · 杏黄",
+    "kind": "mesh",
+    "parent": "jaw_soft",
+    "pos_mm": [
+      -0.9210060619541799,
+      -9.313225711460316e-07,
+      -134.40261114570936
+    ],
+    "rot_deg": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "size_mm": [
+      9.179999604821214,
+      15.99999517202377,
+      19.799995049834262
+    ],
+    "mass_g": 0.0,
+    "thickness_mm": 2.0,
+    "color": "#F3C86F",
+    "collision": false,
+    "mesh_file": "../plush-shell-export/meshes/shell_07.stl"
+  },
+  {
+    "id": "a2908e7ce0bea97eb572bedfb40dc6aa",
+    "name": "身体外壳 · 绒毛 · 奶油脸颊",
+    "kind": "mesh",
+    "parent": "trunk_base",
+    "pos_mm": [
+      10.324992394633588,
+      3.2485320405895024e-06,
+      44.49764557351449
+    ],
+    "rot_deg": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "size_mm": [
+      63.65000954829156,
+      208.57960576303358,
+      73.83018669792993
+    ],
+    "mass_g": 0.0,
+    "thickness_mm": 2.0,
+    "color": "#F3DEAA",
+    "collision": false,
+    "mesh_file": "../plush-shell-export/meshes/shell_08.stl"
+  },
+  {
+    "id": "5cb1a5a649589a0b6cc6c3fb8e63905c",
+    "name": "身体外壳 · 鲨鱼帽 · 灰绒布",
+    "kind": "mesh",
+    "parent": "trunk_base",
+    "pos_mm": [
+      6.049995675310492,
+      2.6394322838463324e-06,
+      14.817639665502078
+    ],
+    "rot_deg": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "size_mm": [
+      55.10001434013248,
+      208.26369203048228,
+      38.353163950986534
+    ],
+    "mass_g": 0.0,
+    "thickness_mm": 2.0,
+    "color": "#6C6E6F",
+    "collision": false,
+    "mesh_file": "../plush-shell-export/meshes/shell_09.stl"
+  },
+  {
+    "id": "c659231b7506644f3b7de576d9dcd89f",
+    "name": "身体外壳 · 帽绒 · 杂灰短纤维",
+    "kind": "mesh",
+    "parent": "trunk_base",
+    "pos_mm": [
+      6.677163463384088,
+      0.2424628505597881,
+      13.83407902266879
+    ],
+    "rot_deg": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "size_mm": [
+      59.19904313750879,
+      212.74982126068468,
+      41.347776397819906
+    ],
+    "mass_g": 0.0,
+    "thickness_mm": 2.0,
+    "color": "#868889",
+    "collision": false,
+    "mesh_file": "../plush-shell-export/meshes/shell_10.stl"
+  },
+  {
+    "id": "2ffc769833ff81e5cd2f8252103f5d7e",
+    "name": "左脚套 · 脚底 · 软黑胶",
+    "kind": "mesh",
+    "parent": "ankle_left",
+    "pos_mm": [
+      -7.584082024063372,
+      -19.071653341375075,
+      -14.320590294496316
+    ],
+    "rot_deg": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "size_mm": [
+      67.59998686611648,
+      10.983214592372912,
+      61.86348926617172
+    ],
+    "mass_g": 0.0,
+    "thickness_mm": 2.0,
+    "color": "#2F2A28",
+    "collision": false,
+    "mesh_file": "../plush-shell-export/meshes/shell_11.stl"
+  },
+  {
+    "id": "5fb2b95d94074ad9d69a75014036a66d",
+    "name": "左脚套 · 脚套 · 蜜桃绒",
+    "kind": "mesh",
+    "parent": "ankle_left",
+    "pos_mm": [
+      -14.084088840173665,
+      -2.4558693412481905,
+      -15.436614793234567
+    ],
+    "rot_deg": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "size_mm": [
+      93.5999936945758,
+      43.686411564860386,
+      72.76633823345621
+    ],
+    "mass_g": 0.0,
+    "thickness_mm": 2.0,
+    "color": "#D4936F",
+    "collision": false,
+    "mesh_file": "../plush-shell-export/meshes/shell_12.stl"
+  },
+  {
+    "id": "fce5cd8856e693f704ceac285e6ba48b",
+    "name": "左脚套 · 脚绒 · 柔蜜桃",
+    "kind": "mesh",
+    "parent": "ankle_left",
+    "pos_mm": [
+      -13.328069498565267,
+      -2.6266787550077684,
+      -15.179106575850918
+    ],
+    "rot_deg": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "size_mm": [
+      94.05006989041308,
+      44.13341955409094,
+      73.82248514535847
+    ],
+    "mass_g": 0.0,
+    "thickness_mm": 2.0,
+    "color": "#F1B893",
+    "collision": false,
+    "mesh_file": "../plush-shell-export/meshes/shell_13.stl"
+  },
+  {
+    "id": "0edc36793e3371cc19d044549e6695d5",
+    "name": "右脚套 · 脚底 · 软黑胶",
+    "kind": "mesh",
+    "parent": "ankle_right",
+    "pos_mm": [
+      7.584082024063373,
+      -19.071653341375068,
+      -14.320585284506512
+    ],
+    "rot_deg": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "size_mm": [
+      67.59998686611642,
+      10.983214592372923,
+      61.863489266171705
+    ],
+    "mass_g": 0.0,
+    "thickness_mm": 2.0,
+    "color": "#2F2A28",
+    "collision": false,
+    "mesh_file": "../plush-shell-export/meshes/shell_14.stl"
+  },
+  {
+    "id": "71a38e62552d844a9cc42e5d178a68ea",
+    "name": "右脚套 · 脚套 · 蜜桃绒",
+    "kind": "mesh",
+    "parent": "ankle_right",
+    "pos_mm": [
+      14.084088840173672,
+      -2.4558692864373404,
+      -15.43660853074732
+    ],
+    "rot_deg": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "size_mm": [
+      93.59999369457574,
+      43.68641145523874,
+      72.76633823345618
+    ],
+    "mass_g": 0.0,
+    "thickness_mm": 2.0,
+    "color": "#D4936F",
+    "collision": false,
+    "mesh_file": "../plush-shell-export/meshes/shell_15.stl"
+  },
+  {
+    "id": "a8c04437a7b8229457511334b981299a",
+    "name": "右脚套 · 脚绒 · 柔蜜桃",
+    "kind": "mesh",
+    "parent": "ankle_right",
+    "pos_mm": [
+      15.030870720483119,
+      -1.5646992800868003,
+      -15.673180473015872
+    ],
+    "rot_deg": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "size_mm": [
+      92.743484934001,
+      45.99940532098272,
+      74.49784929819779
+    ],
+    "mass_g": 0.0,
+    "thickness_mm": 2.0,
+    "color": "#F1B893",
+    "collision": false,
+    "mesh_file": "../plush-shell-export/meshes/shell_16.stl"
+  },
+  {
+    "id": "8dd31b90a5e0432f14f45f3af65a4683",
+    "name": "头脸与鲨鱼帽 · 鲨鱼帽 · 灰绒布",
+    "kind": "mesh",
+    "parent": "jaw_soft",
+    "pos_mm": [
+      44.869333646374045,
+      0.0,
+      -17.792555449490177
+    ],
+    "rot_deg": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "size_mm": [
+      196.0592955350875,
+      245.4234659671783,
+      175.97950696945185
+    ],
+    "mass_g": 0.0,
+    "thickness_mm": 2.0,
+    "color": "#6C6E6F",
+    "collision": false,
+    "mesh_file": "../plush-shell-export/meshes/shell_17.stl"
+  },
+  {
+    "id": "c494fb28ab3bafed9b0896c02051df61",
+    "name": "头脸与鲨鱼帽 · 帽绒 · 杂灰短纤维",
+    "kind": "mesh",
+    "parent": "jaw_soft",
+    "pos_mm": [
+      44.53149355453884,
+      -0.13782525600124912,
+      -18.275481429299628
+    ],
+    "rot_deg": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "size_mm": [
+      203.22575073106813,
+      248.89857166771694,
+      183.87498712249322
+    ],
+    "mass_g": 0.0,
+    "thickness_mm": 2.0,
+    "color": "#868889",
+    "collision": false,
+    "mesh_file": "../plush-shell-export/meshes/shell_18.stl"
+  },
+  {
+    "id": "0bbe01ba552075d9af7547ce3e9919ed",
+    "name": "头脸与鲨鱼帽 · 帽沿 · 灰米色绒边",
+    "kind": "mesh",
+    "parent": "jaw_soft",
+    "pos_mm": [
+      17.034140071945522,
+      0.43852999806404114,
+      -94.77938948381387
+    ],
+    "rot_deg": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "size_mm": [
+      128.2203197479248,
+      149.77868646383283,
+      27.945832908153516
+    ],
+    "mass_g": 0.0,
+    "thickness_mm": 2.0,
+    "color": "#7E7E80",
+    "collision": false,
+    "mesh_file": "../plush-shell-export/meshes/shell_19.stl"
+  },
+  {
+    "id": "38710085e719e227ebf574a062b0f7eb",
+    "name": "头脸与鲨鱼帽 · 牙齿 · 象牙白软布",
+    "kind": "mesh",
+    "parent": "jaw_soft",
+    "pos_mm": [
+      17.026540479736642,
+      0.4801042377948761,
+      -96.67644420820915
+    ],
+    "rot_deg": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "size_mm": [
+      122.8292906284332,
+      144.38498765230176,
+      23.868695273995392
+    ],
+    "mass_g": 0.0,
+    "thickness_mm": 2.0,
+    "color": "#F6F3EA",
+    "collision": false,
+    "mesh_file": "../plush-shell-export/meshes/shell_20.stl"
+  },
+  {
+    "id": "6d863ed1cbaad7261c57adf5754e401f",
+    "name": "头脸与鲨鱼帽 · 软牙 · 象牙白纤维",
+    "kind": "mesh",
+    "parent": "jaw_soft",
+    "pos_mm": [
+      17.608467808457647,
+      0.274707778048576,
+      -96.62851291565555
+    ],
+    "rot_deg": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "size_mm": [
+      121.59555027646604,
+      144.31173693353577,
+      24.86176616078438
+    ],
+    "mass_g": 0.0,
+    "thickness_mm": 2.0,
+    "color": "#FEFCF1",
+    "collision": false,
+    "mesh_file": "../plush-shell-export/meshes/shell_21.stl"
+  },
+  {
+    "id": "8974ddf6a9f1477edd9a2227d7636747",
+    "name": "头脸与鲨鱼帽 · 暖白",
+    "kind": "mesh",
+    "parent": "jaw_soft",
+    "pos_mm": [
+      63.617543243586304,
+      -1.052964868075712e-07,
+      -72.80202043499601
+    ],
+    "rot_deg": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "size_mm": [
+      18.604220112386606,
+      150.67583758768117,
+      20.66562223512051
+    ],
+    "mass_g": 0.0,
+    "thickness_mm": 2.0,
+    "color": "#FEFDF6",
+    "collision": false,
+    "mesh_file": "../plush-shell-export/meshes/shell_22.stl"
+  },
+  {
+    "id": "f01f2002db78c03f36732c58a479f5a5",
+    "name": "头脸与鲨鱼帽 · 鳃线 · 灰色刺绣",
+    "kind": "mesh",
+    "parent": "jaw_soft",
+    "pos_mm": [
+      19.821054927187273,
+      0.0,
+      -59.07585161454671
+    ],
+    "rot_deg": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "size_mm": [
+      25.678155720233903,
+      174.26048219203946,
+      20.053056394681334
+    ],
+    "mass_g": 0.0,
+    "thickness_mm": 2.0,
+    "color": "#454848",
+    "collision": false,
+    "mesh_file": "../plush-shell-export/meshes/shell_23.stl"
+  }
+]

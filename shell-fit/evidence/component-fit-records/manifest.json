@@ -1,0 +1,526 @@
+[
+  {
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/feet_aperture.json",
+    "path": "feet_aperture.json",
+    "source_sha256": "365ee7188d7b2e819ce58a581245d5da128d2292c661c0b7a1cc30bf5ef3d9ad",
+    "published_sha256": "19c1abed9f042815f1dd134fd169adb607142525b1b49fc6e721d99a98721678",
+    "bytes": 632,
+    "changes": [],
+    "duplicate_of_same_prepared_content": false,
+    "numeric_boolean_null_and_structure_preserved": true
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/feet_clearance.json",
+    "path": "feet_clearance.json",
+    "source_sha256": "bbf958d3d3e58748133eadb7aefc5c73cdd3ea38456abf81841d45f5864f1d68",
+    "published_sha256": "74aa4d63e2a6a8d2c5644acc8989c9f91cfd92140cb82748162c4e2a20fb8a7d",
+    "bytes": 1000,
+    "changes": [],
+    "duplicate_of_same_prepared_content": false,
+    "numeric_boolean_null_and_structure_preserved": true
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/feet_delivery.json",
+    "path": "feet_delivery.json",
+    "source_sha256": "c4b8e29b11c8283273e38445bf0aa44d958a4970e60ab17ba8eac3c7f253618a",
+    "published_sha256": "84d9ced181afff0c817a0f3072fafa5e8cbe2af1a90442ee06dc22dcb498897b",
+    "bytes": 5360,
+    "changes": [],
+    "duplicate_of_same_prepared_content": false,
+    "numeric_boolean_null_and_structure_preserved": true
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/feet_fitted.json",
+    "path": "feet_fitted.json",
+    "source_sha256": "514c72496c854b0d9c7f967f060ad03f8fb2bd389e65a6e713ff6419c7b093e6",
+    "published_sha256": "43cace8d63d6ebe0e24313d6a8ca3826c8ba9ffb26fb43162fc74bb19826ee94",
+    "bytes": 4533,
+    "changes": [
+      {
+        "field": "$.meshes[0].stl",
+        "change": "absolute local path replaced with basename"
+      },
+      {
+        "field": "$.meshes[1].stl",
+        "change": "absolute local path replaced with basename"
+      },
+      {
+        "field": "$.meshes[2].stl",
+        "change": "absolute local path replaced with basename"
+      },
+      {
+        "field": "$.meshes[3].stl",
+        "change": "absolute local path replaced with basename"
+      },
+      {
+        "field": "$.meshes[4].stl",
+        "change": "absolute local path replaced with basename"
+      },
+      {
+        "field": "$.meshes[5].stl",
+        "change": "absolute local path replaced with basename"
+      }
+    ],
+    "duplicate_of_same_prepared_content": false,
+    "numeric_boolean_null_and_structure_preserved": true
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/feet_keepout.json",
+    "path": "feet_keepout.json",
+    "source_sha256": "071b81ac1e56e15acb7216cdb1d31815b1753409f9138ad6cab3e89597114b2b",
+    "published_sha256": "05e51b99fc592695ac20706d3a6000cb64afeae0d54703a8ae1456890e85fc61",
+    "bytes": 1145,
+    "changes": [],
+    "duplicate_of_same_prepared_content": false,
+    "numeric_boolean_null_and_structure_preserved": true
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/feet_outer_coverage_final.json",
+    "path": "feet_outer_coverage_final.json",
+    "source_sha256": "d4e938dc41f1a29b56f6e9b18a7204a4432237d5032cfd04272333f0a691bfa3",
+    "published_sha256": "a9c9f940f3a149e8457e31dc9ca459616b24cdd3ca069240072fd1459fe72d24",
+    "bytes": 15276,
+    "changes": [],
+    "duplicate_of_same_prepared_content": false,
+    "numeric_boolean_null_and_structure_preserved": true
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/feet_outer_coverage_scan.json",
+    "path": "feet_outer_coverage_scan.json",
+    "source_sha256": "bc3ab5274041bda5530df87725b03ff5dba1a94a36f297525c5381c5178ed674",
+    "published_sha256": "ff6d5afc2e718a70bc2c88e2909d1b362c700491611ab315f61863782fcd246f",
+    "bytes": 23191,
+    "changes": [],
+    "duplicate_of_same_prepared_content": false,
+    "numeric_boolean_null_and_structure_preserved": true
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/feet_outer_coverage_scan2.json",
+    "path": "feet_outer_coverage_scan2.json",
+    "source_sha256": "7d93345bd48844f0c07108985f6938d183534cbcffde5b5326df201ed72db293",
+    "published_sha256": "333f7b9a0d1990d082185aa7d0134c96ae46fded9ef32683dd63c76cc93172b7",
+    "bytes": 16201,
+    "changes": [],
+    "duplicate_of_same_prepared_content": false,
+    "numeric_boolean_null_and_structure_preserved": true
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/feet_outer_proof.json",
+    "path": "feet_outer_proof.json",
+    "source_sha256": "951111ad3805ce21e3316f60808fd2539795f89b751b4d728a9ff3169ca4fa74",
+    "published_sha256": "a1a56d31f85bd772b172e90927dd466ecf9657db86c2c609272bae887346c269",
+    "bytes": 234,
+    "changes": [],
+    "duplicate_of_same_prepared_content": false,
+    "numeric_boolean_null_and_structure_preserved": true
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/feet_scan.json",
+    "path": "feet_scan.json",
+    "source_sha256": "7ed19cb53efc82639fd8ea7c4b2049b64e7907976313bd538beb67d5e4452f59",
+    "published_sha256": "f1d2cdfe62f621c8bd3f4fd5dcf8ca54b4bc9756aeb293a909c9dc555551a907",
+    "bytes": 62845,
+    "changes": [],
+    "duplicate_of_same_prepared_content": false,
+    "numeric_boolean_null_and_structure_preserved": true
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/fur_fitted.json",
+    "path": "fur_fitted.json",
+    "source_sha256": "5441e201cb2bb9aef1c1bd9b1a137c0e7973b674c218ffddd31a4681b1316b8a",
+    "published_sha256": "b0b59b17f29f8fa56a8c60142248585a14e2e0e1fe1f2345d58139d3d3be9ef2",
+    "bytes": 1837,
+    "changes": [],
+    "duplicate_of_same_prepared_content": false,
+    "numeric_boolean_null_and_structure_preserved": true
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/head_candidate_initial.json",
+    "path": "head_candidate_initial.json",
+    "source_sha256": "101320593619d3e318dbb4a3dba526f261b2b08fa302fa74358dd97c74f6df05",
+    "published_sha256": "dca99efed21ba882a51fda9a195f36f11928fc747a2cd96b29304af5c90b3ed9",
+    "bytes": 200,
+    "changes": [],
+    "duplicate_of_same_prepared_content": false,
+    "numeric_boolean_null_and_structure_preserved": true
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/head_candidates_up.json",
+    "path": "head_candidates_up.json",
+    "source_sha256": "f559dfdea94d714d4675368126adb8d0dc0218e79311347dd3a4758898d9d16f",
+    "published_sha256": "fb8673337e19970b647d5c2a6314f57f2fca010568d6bf592d93aa7452ac6686",
+    "bytes": 1580,
+    "changes": [],
+    "duplicate_of_same_prepared_content": false,
+    "numeric_boolean_null_and_structure_preserved": true
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/head_cutters.json",
+    "path": "head_cutters.json",
+    "source_sha256": "f65299a2d0b3cbccf89c13f125a4690264de7438aa4ded23183f257a12a5e7da",
+    "published_sha256": "9e7f2f5b1e89d975e2587a2165928edd0b28761d65840f06aa8cb78302b7168a",
+    "bytes": 1524,
+    "changes": [],
+    "duplicate_of_same_prepared_content": false,
+    "numeric_boolean_null_and_structure_preserved": true
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/head_final_meshes.json",
+    "path": "head_final_meshes.json",
+    "source_sha256": "050b57f8fe2c98b15d042b8caa7a38e00a7bf8dbb3c7b0931f7017481ee2c152",
+    "published_sha256": "2094e7d8970eb58acbd8c265e60411ebedc8bf3d4da47cbc2c6fed3fbdbc0bb7",
+    "bytes": 6796,
+    "changes": [],
+    "duplicate_of_same_prepared_content": false,
+    "numeric_boolean_null_and_structure_preserved": true
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/head_final_transform.json",
+    "path": "head_final_transform.json",
+    "source_sha256": "b3a9dfef70a85b0dc5938736f571c59f33602542ad5126945e3d085bc466d3af",
+    "published_sha256": "81e94ecb604fc67709356ff6a1a05c41763dd28fd255e95d2da6818d3197da42",
+    "bytes": 101,
+    "changes": [],
+    "duplicate_of_same_prepared_content": false,
+    "numeric_boolean_null_and_structure_preserved": true
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/head_final_validation.json",
+    "path": "head_final_validation.json",
+    "source_sha256": "db731614a4b8571fb69742b87c00b215faefac31b95f912ccbb1b1242dbc8b5a",
+    "published_sha256": "d2853ca90085645e3a3b2653641ca6379fd52b89696665683c51cb153a2d03ad",
+    "bytes": 88231,
+    "changes": [],
+    "duplicate_of_same_prepared_content": false,
+    "numeric_boolean_null_and_structure_preserved": true
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/head_final_validation_config.json",
+    "path": "head_final_validation_config.json",
+    "source_sha256": "f8e0de54248b6e35356ad5a9bb6feefb210367416af618293b2e9b90716ed221",
+    "published_sha256": "a40370feac0e5c6b1818e90a4b88ff6b300c42459b98eade9a0cc81c78f84703",
+    "bytes": 135,
+    "changes": [],
+    "duplicate_of_same_prepared_content": false,
+    "numeric_boolean_null_and_structure_preserved": true
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/head_fit_summary.json",
+    "path": "head_fit_summary.json",
+    "source_sha256": "be0f7df2c6d680efc69d5cee4c6f6dd5a84ca1dcdd9febd3a51da3cba8d9f541",
+    "published_sha256": "0a26e13b21f98c013bf6ed926463ac6cabddfbc8831281f3ccae556361e28725",
+    "bytes": 4706,
+    "changes": [],
+    "duplicate_of_same_prepared_content": false,
+    "numeric_boolean_null_and_structure_preserved": true
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/head_initial_result.json",
+    "path": "head_initial_result.json",
+    "source_sha256": "68fab64f5fe50141a17dde83989b1cb09a371744860e9998ffae879873acfe06",
+    "published_sha256": "d296c07acc7415a059214ed486541563b4e18f0154730cf67a4fe62c5b15d3a3",
+    "bytes": 279559,
+    "changes": [],
+    "duplicate_of_same_prepared_content": false,
+    "numeric_boolean_null_and_structure_preserved": true
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/head_mesh_integrity.json",
+    "path": "head_mesh_integrity.json",
+    "source_sha256": "ddfb38310d2d6dbbed5ad70bbd0828d08c0bda22a14f2bfbf0b1a99780a31030",
+    "published_sha256": "5224d1dcf4e85ae35fc43d327294975ddd7634fdac80c28050da0ad59fc7f853",
+    "bytes": 2200,
+    "changes": [],
+    "duplicate_of_same_prepared_content": false,
+    "numeric_boolean_null_and_structure_preserved": true
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/head_outer_envelope_validation.json",
+    "path": "head_outer_envelope_validation.json",
+    "source_sha256": "558c35069b2a3b2f165821b6f5756664d973fee78f9e476b0803825057849575",
+    "published_sha256": "7505d6a5d067a0d75217c9da157a1d96c5a39aa06ac8acdadb0ba0c57a1b1c7d",
+    "bytes": 539936,
+    "changes": [],
+    "duplicate_of_same_prepared_content": false,
+    "numeric_boolean_null_and_structure_preserved": true
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/integrated-config.json",
+    "path": "integrated-config.json",
+    "source_sha256": "6127b04b5c4f7b3b99ce647f91c2c31d5b6baccbdbc80bd64b0c08e353921b1a",
+    "published_sha256": "0b68bae95ce23b23ebee32e5159a26178e3b76d456eab6fd831a3e3aea0d9ddf",
+    "bytes": 1096,
+    "changes": [
+      {
+        "field": "$.preset",
+        "change": "absolute local path replaced with basename"
+      }
+    ],
+    "duplicate_of_same_prepared_content": false,
+    "numeric_boolean_null_and_structure_preserved": true
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/integrated-fast-report.json",
+    "path": "integrated-fast-report.json",
+    "source_sha256": "039fedd02053c75025ff3e76f6344388e928b3fd56e472ba6c64840c4b9c9722",
+    "published_sha256": "b3dfa572a1fd264a5b0bc52d4bf5e5cea7f80ee7c9112f45705719b1f1eac5b6",
+    "bytes": 2075,
+    "changes": [],
+    "duplicate_of_same_prepared_content": false,
+    "numeric_boolean_null_and_structure_preserved": true
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/leg_sleeves.json",
+    "path": "leg_sleeves.json",
+    "source_sha256": "fbbee5f1957a33769741cda828da0506d62f4c7644345f9688d606d1610167c9",
+    "published_sha256": "916c061a3244882dba8ae7186e39e3d1c9dfb73cd80bfa3ac7c3aed03d8fbebf",
+    "bytes": 1482,
+    "changes": [
+      {
+        "field": "$.meshes[0].stl",
+        "change": "absolute local path replaced with basename"
+      },
+      {
+        "field": "$.meshes[1].stl",
+        "change": "absolute local path replaced with basename"
+      }
+    ],
+    "duplicate_of_same_prepared_content": false,
+    "numeric_boolean_null_and_structure_preserved": true
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/leg_sleeves_coverage.json",
+    "path": "leg_sleeves_coverage.json",
+    "source_sha256": "eb8e25ce6ceb280552e9aa9190034bf50cce3125bbaa6b279e228cb29ee8cf76",
+    "published_sha256": "c4595b697b1d25f148d0824f708f1857ed03c9edd70aed58f1c8446268f492da",
+    "bytes": 106917,
+    "changes": [],
+    "duplicate_of_same_prepared_content": false,
+    "numeric_boolean_null_and_structure_preserved": true
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/leg_sleeves_cutters.json",
+    "path": "leg_sleeves_cutters.json",
+    "source_sha256": "386fd9bf427a9126822cc161316978ad4740389590c10c4840370b46971230c2",
+    "published_sha256": "8581b7aa887260ec6d199ce98897c52a9efac7b12cb162927370aa5caf7a743b",
+    "bytes": 5093,
+    "changes": [],
+    "duplicate_of_same_prepared_content": false,
+    "numeric_boolean_null_and_structure_preserved": true
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/leg_sleeves_delivery.json",
+    "path": "leg_sleeves_delivery.json",
+    "source_sha256": "b938eb0998bd3a83506c2176f47fc7f0839d9966b1e9001e4447e278bf14d2ef",
+    "published_sha256": "74a8e2cb7104e93e83f6611ceac60249c1e25e555704eed2ce3feeab4b2818f7",
+    "bytes": 2844,
+    "changes": [],
+    "duplicate_of_same_prepared_content": false,
+    "numeric_boolean_null_and_structure_preserved": true
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/leg_sleeves_frames.json",
+    "path": "leg_sleeves_frames.json",
+    "source_sha256": "b52bf000b43c80c66e2fa9903e1648db8b789720a50d8d62ac18259848d20809",
+    "published_sha256": "b04a39b01c0657c8485f066cd8945a66b618a599221f40e73fa1459dda3a0079",
+    "bytes": 21903,
+    "changes": [],
+    "duplicate_of_same_prepared_content": false,
+    "numeric_boolean_null_and_structure_preserved": true
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/leg_sleeves_known_gap_rays.json",
+    "path": "leg_sleeves_known_gap_rays.json",
+    "source_sha256": "f0229a50c079eac6309b8a6e51fca9a39de87ca0b7726d5d1af84bcec1952a86",
+    "published_sha256": "f4b185639e50d9dae5601d31897fd9b00bcac4e8c50baf63ad93e69e09aa409a",
+    "bytes": 1444,
+    "changes": [],
+    "duplicate_of_same_prepared_content": false,
+    "numeric_boolean_null_and_structure_preserved": true
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/leg_sleeves_known_gap_regions.json",
+    "path": "leg_sleeves_known_gap_regions.json",
+    "source_sha256": "b560c02291f3423db5835224cab8d54e3b6c82e7194dc2c9ffaaedc6e61283c7",
+    "published_sha256": "5f0805a5d28eb73020525dc2ead9ba73260048dcb6faf1547bb447dc662346ee",
+    "bytes": 454,
+    "changes": [],
+    "duplicate_of_same_prepared_content": false,
+    "numeric_boolean_null_and_structure_preserved": true
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/leg_sleeves_validation.json",
+    "path": "leg_sleeves_validation.json",
+    "source_sha256": "15796a05f84ecb9f01825ec9f9acc3e4e4afec42a55c4d69381e44b79b306fd9",
+    "published_sha256": "3de0eaabdb570625cf13a0f4d07292b9e457d537685aa5ea7b9372eafb91bc9c",
+    "bytes": 18240,
+    "changes": [],
+    "duplicate_of_same_prepared_content": false,
+    "numeric_boolean_null_and_structure_preserved": true
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/native-final-verification.json",
+    "path": "native-final-verification.json",
+    "source_sha256": "20c8c0962020cdf95d43fce6540d687310502a6305576c45e494853f63d47e42",
+    "published_sha256": "97a01c0545b688fed9167254ce2466ad675568a2ffd1744e77eacb7ba99f9b92",
+    "bytes": 235,
+    "changes": [],
+    "duplicate_of_same_prepared_content": false,
+    "numeric_boolean_null_and_structure_preserved": true
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/native-verification.json",
+    "path": "native-verification.json",
+    "source_sha256": "7ceb53be6a6212a92c8695488bbb2ac3b10083d709a6acb805a8c361c8a8fd12",
+    "published_sha256": "d5f8ad6423c750a7c0d464003f72e20d8ccd5079c28e7bfc314b54f0404becba",
+    "bytes": 5816,
+    "changes": [
+      {
+        "field": "$.file",
+        "change": "absolute local path replaced with basename"
+      }
+    ],
+    "duplicate_of_same_prepared_content": false,
+    "numeric_boolean_null_and_structure_preserved": true
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/neck_sleeve.json",
+    "path": "neck_sleeve.json",
+    "source_sha256": "575c4482b4eacd1d570dd2ed378b3ad8eef7f1b226c4e699910f13214270cbbd",
+    "published_sha256": "64367f7f8566a042edbcb4156644856c816a7733f4256cacaf9a118d8dc2f51d",
+    "bytes": 1655,
+    "changes": [],
+    "duplicate_of_same_prepared_content": false,
+    "numeric_boolean_null_and_structure_preserved": true
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/neck_sleeve_compact.json",
+    "path": "neck_sleeve_compact.json",
+    "source_sha256": "b8f7126791a1c6d7357a3ec8f34347d1cd4d98a18eb6a91141697d04497fd3a5",
+    "published_sha256": "9a9e0f5565d6d28aee9880d967a186c0776e184dcb2e9efd5c0867fc54ce5c84",
+    "bytes": 1665,
+    "changes": [],
+    "duplicate_of_same_prepared_content": false,
+    "numeric_boolean_null_and_structure_preserved": true
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/neck_sleeve_compact_meshes.json",
+    "path": "neck_sleeve_compact.json",
+    "source_sha256": "b8f7126791a1c6d7357a3ec8f34347d1cd4d98a18eb6a91141697d04497fd3a5",
+    "published_sha256": "9a9e0f5565d6d28aee9880d967a186c0776e184dcb2e9efd5c0867fc54ce5c84",
+    "bytes": 1665,
+    "changes": [],
+    "duplicate_of_same_prepared_content": true,
+    "numeric_boolean_null_and_structure_preserved": true
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/neck_sleeve_compact_validation.json",
+    "path": "neck_sleeve_compact_validation.json",
+    "source_sha256": "375a4f56045f5550623f08bcfd4f3813c32c8686e499d6ef43d992936269a56d",
+    "published_sha256": "2506812807f6ef2ff1e898de254cd96086702ff3f89bf71d4f6520913c6e7c23",
+    "bytes": 59419,
+    "changes": [],
+    "duplicate_of_same_prepared_content": false,
+    "numeric_boolean_null_and_structure_preserved": true
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/neck_sleeve_comparison.json",
+    "path": "neck_sleeve_comparison.json",
+    "source_sha256": "c216d84bc6fa1f2303ff93d546b7f8765ac1eecb7e969dde46f897611e233408",
+    "published_sha256": "3dc4278b41431f5740e3581cfbbd45fcdb47a4b86711135a7c13c5425dc9338e",
+    "bytes": 3730,
+    "changes": [],
+    "duplicate_of_same_prepared_content": false,
+    "numeric_boolean_null_and_structure_preserved": true
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/neck_sleeve_meshes.json",
+    "path": "neck_sleeve.json",
+    "source_sha256": "575c4482b4eacd1d570dd2ed378b3ad8eef7f1b226c4e699910f13214270cbbd",
+    "published_sha256": "64367f7f8566a042edbcb4156644856c816a7733f4256cacaf9a118d8dc2f51d",
+    "bytes": 1655,
+    "changes": [],
+    "duplicate_of_same_prepared_content": true,
+    "numeric_boolean_null_and_structure_preserved": true
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/neck_sleeve_mount_transforms.json",
+    "path": "neck_sleeve_mount_transforms.json",
+    "source_sha256": "d6afcd19471cb7c31c935861bff7b06216d3a0656fbfff76a30da1c4c34a7539",
+    "published_sha256": "1362d4402ecbb1fcd1be279367f394b4f24435c677224955544b0ea16329796e",
+    "bytes": 9427,
+    "changes": [],
+    "duplicate_of_same_prepared_content": false,
+    "numeric_boolean_null_and_structure_preserved": true
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/neck_sleeve_validation.json",
+    "path": "neck_sleeve_validation.json",
+    "source_sha256": "c95706cd6d8404e37187cdbf77b8d60da09fedd2d683b55d28a8d00a5abab2ea",
+    "published_sha256": "3197db8705d90eddbf8cfda261b6e797b08f3bea4da00d0df93fc18af93097a6",
+    "bytes": 37173,
+    "changes": [],
+    "duplicate_of_same_prepared_content": false,
+    "numeric_boolean_null_and_structure_preserved": true
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/torso_before_seams.json",
+    "path": "torso_before_seams.json",
+    "source_sha256": "129cec56bae5487a6d185aad6ba614206d742639148ec071d210963d0c47c906",
+    "published_sha256": "3d36d3beaf83aadd47685abc255f7452cb7ee2d4e1b76c0b53cf8db2776e37a4",
+    "bytes": 2916,
+    "changes": [],
+    "duplicate_of_same_prepared_content": false,
+    "numeric_boolean_null_and_structure_preserved": true
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/torso_cutters.json",
+    "path": "torso_cutters.json",
+    "source_sha256": "1f15284472cf3bd02cfafd6063f4de234ffe0ed4adfe4a2778dd6c397d4945a3",
+    "published_sha256": "81bc40ef5a2ef5ffffe2ef3d74d8b6cff34dcc9bbb7607041c1b88d3fbd9727d",
+    "bytes": 538,
+    "changes": [],
+    "duplicate_of_same_prepared_content": false,
+    "numeric_boolean_null_and_structure_preserved": true
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/torso_final_meshes.json",
+    "path": "torso_before_seams.json",
+    "source_sha256": "129cec56bae5487a6d185aad6ba614206d742639148ec071d210963d0c47c906",
+    "published_sha256": "3d36d3beaf83aadd47685abc255f7452cb7ee2d4e1b76c0b53cf8db2776e37a4",
+    "bytes": 2916,
+    "changes": [],
+    "duplicate_of_same_prepared_content": true,
+    "numeric_boolean_null_and_structure_preserved": true
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/torso_final_transform.json",
+    "path": "torso_final_transform.json",
+    "source_sha256": "3d0cbd9d3d9d21c75f0d36cd91c39cfab6c8e748dc6d39f400ad167c66264bd0",
+    "published_sha256": "b81db91c588b854f3684d1b430b99bc2f75bb783e904e126763db10a99553133",
+    "bytes": 472,
+    "changes": [],
+    "duplicate_of_same_prepared_content": false,
+    "numeric_boolean_null_and_structure_preserved": true
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/torso_joint_cutters.json",
+    "path": "torso_joint_cutters.json",
+    "source_sha256": "62a0655d3edda73f9d48fd07d4f14fcfb5ca1e849ec4ef0fe15ac153c488eb23",
+    "published_sha256": "750236cd59b74d9e23062ba98ffd4ae25d0ea75359c19ec4d394eb7be9875482",
+    "bytes": 1270,
+    "changes": [],
+    "duplicate_of_same_prepared_content": false,
+    "numeric_boolean_null_and_structure_preserved": true
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/artifacts/shell-fit/torso_transform.json",
+    "path": "torso_transform.json",
+    "source_sha256": "f91c406d7f06411864def153617c2e950d9e4c6e26d9d3479553237c167ae2e7",
+    "published_sha256": "cc02f37b3cfd6ddbe1ac203244c36336f488e6ecf85fdad159e5d0b4fd5f1d8b",
+    "bytes": 473,
+    "changes": [],
+    "duplicate_of_same_prepared_content": false,
+    "numeric_boolean_null_and_structure_preserved": true
+  }
+]

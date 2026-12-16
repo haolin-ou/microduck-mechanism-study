@@ -1,0 +1,18 @@
+test_absolute_scaling_preserves_other_fields_and_non_shell_parts (test_shell_geometry.ShellGeometryTests.test_absolute_scaling_preserves_other_fields_and_non_shell_parts) ... ok
+test_actual_shell_preset_supports_all_control_extremes (test_shell_geometry.ShellGeometryTests.test_actual_shell_preset_supports_all_control_extremes) ... ok
+test_bounds_use_transformed_mesh_vertices_and_rotated_primitives (test_shell_geometry.ShellGeometryTests.test_bounds_use_transformed_mesh_vertices_and_rotated_primitives) ... ok
+test_decoration_records_world_origin_in_rotated_parent_coordinates (test_shell_geometry.ShellGeometryTests.test_decoration_records_world_origin_in_rotated_parent_coordinates) ... ok
+test_enlarged_size_limit_cannot_be_used_without_valid_visual_shell_metadata (test_shell_geometry.ShellGeometryTests.test_enlarged_size_limit_cannot_be_used_without_valid_visual_shell_metadata) ... ok
+test_global_scale_scales_world_positions_but_region_scale_uses_attachment (test_shell_geometry.ShellGeometryTests.test_global_scale_scales_world_positions_but_region_scale_uses_attachment) ... ok
+test_invalid_shell_metadata_and_percentages_are_rejected (test_shell_geometry.ShellGeometryTests.test_invalid_shell_metadata_and_percentages_are_rejected) ... ok
+test_metadata_survives_preset_save_load_without_aliasing (test_shell_geometry.ShellGeometryTests.test_metadata_survives_preset_save_load_without_aliasing) ... ok
+test_redecorating_preserves_original_reference_and_settings (test_shell_geometry.ShellGeometryTests.test_redecorating_preserves_original_reference_and_settings) ... ok
+test_robot_regions_follow_head_and_leg_ancestry (test_shell_geometry.ShellGeometryTests.test_robot_regions_follow_head_and_leg_ancestry) ... ok
+test_scaled_shell_rebuild_preserves_real_robot_geometry_and_actuators (test_shell_geometry.ShellGeometryTests.test_scaled_shell_rebuild_preserves_real_robot_geometry_and_actuators) ... ok
+test_visual_geom_lookup_excludes_collision_and_unrelated_accessories (test_shell_geometry.ShellGeometryTests.test_visual_geom_lookup_excludes_collision_and_unrelated_accessories) ... ok
+test_visual_shell_supports_maximum_proportions_with_bounded_references (test_shell_geometry.ShellGeometryTests.test_visual_shell_supports_maximum_proportions_with_bounded_references) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 1.145s
+
+OK

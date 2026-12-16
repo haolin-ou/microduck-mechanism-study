@@ -1,0 +1,35 @@
+{
+  "repository": "https://github.com/haolin-ou/duck-shell-fit-study",
+  "url": "https://github.com/haolin-ou/duck-shell-fit-study/releases/tag/shell-assembly-subsets-2026-12-04",
+  "release_id": 468585730,
+  "assets": [
+    {
+      "name": "microduck_shell_wrapped-shell-only.blend",
+      "size": 73858122,
+      "digest": "sha256:286824b9269fc1873a5c9c6f5fc543a8d851c4c7131dd5522c46699e60680fa2",
+      "url": "https://github.com/haolin-ou/duck-shell-fit-study/releases/download/shell-assembly-subsets-2026-12-04/microduck_shell_wrapped-shell-only.blend"
+    },
+    {
+      "name": "microduck_with_shark_shell-shell-only.blend",
+      "size": 68053023,
+      "digest": "sha256:cb0c6b3d6481991cd26b4dfb8a075bf981918b1d86bcda9c42be4ab06e68e56c",
+      "url": "https://github.com/haolin-ou/duck-shell-fit-study/releases/download/shell-assembly-subsets-2026-12-04/microduck_with_shark_shell-shell-only.blend"
+    },
+    {
+      "name": "provenance.json",
+      "size": 1301,
+      "digest": "sha256:c4a7ba83aae3af173b744fc656108b761a8fc3e4ff8ccdb92d4470009050401b",
+      "url": "https://github.com/haolin-ou/duck-shell-fit-study/releases/download/shell-assembly-subsets-2026-12-04/provenance.json"
+    },
+    {
+      "name": "dependency-audit.json",
+      "size": 760,
+      "digest": "sha256:0e150f218b7869b427fadbfbed68300fd90f687003f34dd3a6f4c9f96f250cf0",
+      "url": "https://github.com/haolin-ou/duck-shell-fit-study/releases/download/shell-assembly-subsets-2026-12-04/dependency-audit.json"
+    }
+  ],
+  "published": true,
+  "published_at": "2026-12-04T02:27:05Z",
+  "verified_at_utc": "2026-12-04T02:27:06.990537+00:00",
+  "source_commit": "c84ad3e51fdeb358b24f7a66cce5fcad05aa802c"
+}

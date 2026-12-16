@@ -1,0 +1,10 @@
+{
+  "mesh_files": 27,
+  "triangles": 413664,
+  "hashes_verified": true,
+  "finite_coordinates": true,
+  "preset_bounds_match_within_mm": 0.001,
+  "shell_mass_assigned_g": 0,
+  "collision_enabled": false,
+  "new_geometry_or_physics_run": false
+}

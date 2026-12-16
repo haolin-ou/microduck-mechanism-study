@@ -1,0 +1,9 @@
+120 faces 12096 -> 12054 cutters ['torso', 'left_leg', 'right_leg', 'neck', 'head_shell_clearance', 'left_shoe_clearance', 'right_shoe_clearance']
+124 faces 27840 -> 10088 cutters ['torso', 'left_leg', 'right_leg', 'neck', 'head_shell_clearance']
+126 faces 17856 -> 17856 cutters ['torso', 'left_leg', 'right_leg']
+Blender 4.5.4 LTS (hash b3efe983cc58 built 2025-10-28 14:22:47)
+Warning: Path 'E:\4.5\datafiles\assets\brushes\essentials_brushes-gp_draw.blend' cannot be made relative for Material 'Dots Stroke'
+Warning: Path 'E:\4.5\datafiles\assets\brushes\essentials_brushes-gp_draw.blend' cannot be made relative for Material 'Material'
+Info: Saved as "torso_final_geometry.blend"
+
+Blender quit

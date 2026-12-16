@@ -1,0 +1,4 @@
+{"output": "<project-root>/artifacts\\shell-inspection\\shell-check-20261014-181202-02140c\\report.json", "status": "crossing", "poses_checked": 22, "worst_pose": "\u62ac\u5934\u5e76\u53f3\u8f6c", "worst_pose_index": 11, "crossing_pairs": 1994, "near_pairs": 322, "stats": {"bvh_builds": 1958, "bvh_cache_hits": 0, "pair_cache_hits": 1430, "elapsed_seconds": 70.869}}
+Blender 4.5.4 LTS (hash b3efe983cc58 built 2025-10-28 14:22:47)
+
+Blender quit
