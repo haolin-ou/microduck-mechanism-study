@@ -2,42 +2,30 @@
 
 [外观 · Design](visual-design/) · [外壳适配 · Fit](shell-fit/) · [机械 · CAD](cad/) · [参数编辑器 · Editor](model_editor/README.en.md) · [步态与负重 · Gait](gait/) · [English](README.en.md)
 
-## 实机行走测试
+## 实机录像
 
-[![Microduck walking on carpet beside a laptop](media/physical-tests/walk.gif)](media/physical-tests/carpet-wide.mp4)
+<p align="center"><a href="media/physical-tests/carpet-wide.mp4"><img src="media/physical-tests/walk.gif" width="640" alt="地毯行走全景 (0:59)"></a><br><a href="media/physical-tests/carpet-wide.mp4">地毯行走全景 (0:59)</a></p>
 
-横屏视频第 5–13 秒，实机在地毯上行走。点击动图查看完整录像。
+| [近距离动作与扶正 (0:56)](media/physical-tests/carpet-close.mp4) | [地毯移动与转向 (0:46)](media/physical-tests/carpet-turn.mp4) | [桌面短距离移动 (0:08)](media/physical-tests/desktop.mp4) |
+| :---: | :---: | :---: |
+| [![近距离动作与扶正 (0:56)](media/physical-tests/carpet-close.gif)](media/physical-tests/carpet-close.mp4) | [![地毯移动与转向 (0:46)](media/physical-tests/carpet-turn.gif)](media/physical-tests/carpet-turn.mp4) | [![桌面短距离移动 (0:08)](media/physical-tests/desktop.gif)](media/physical-tests/desktop.mp4) |
 
-[地毯行走全景 (0:59)](media/physical-tests/carpet-wide.mp4) · [近距离动作与扶正 (0:56)](media/physical-tests/carpet-close.mp4) · [地毯移动与转向 (0:46)](media/physical-tests/carpet-turn.mp4) · [桌面短距离移动 (0:08)](media/physical-tests/desktop.mp4)
+点击任一动图观看完整原声录像。部分片段拍到了跌倒和人工扶正。录像未确认控制策略版本或实机负重。
 
-四段原片均保留现场声音。部分片段拍到了跌倒和人工扶正。录像未确认控制策略版本或实机负重。
-
-## 加上 20 克外壳，还能走吗？
-
-**能。在 MuJoCo 中，原装和带壳各通过 3 次基线试验。** 左侧是原装机，右侧加装了参与碰撞的 20 g 测试壳。这个壳是简化的盒形模型，与下方 V5 外壳的形状不同。
-
-<p align="center"><a href="gait/experiments/gait-validation/replay/paired_seed_0_1x.gif"><img src="gait/experiments/gait-validation/replay/paired_seed_0_1x.gif" width="800" alt="MuJoCo replay of the stock robot on the left and the 20 g test shell on the right"></a></p>
-
-[实验报告 · Report](gait/experiments/gait-validation/REPORT.md) · [步态分解 · Frames](gait/experiments/gait-validation/replay/contact_sheet_seed_0.png) · [仿真复现 · Run the simulation](gait/experiments/gait-validation/README.md) · [署名与许可 · CC BY-NC-SA 4.0](gait/experiments/gait-validation/THIRD_PARTY.md)
-
-### 带壳起步对比
-
-上排使用航向反馈，下排在起步首秒发送 0.40 m/s 的速度指令。采用新指令的 14 次仿真中，原装和带壳各 7 次，都在起步后 0.40 秒首次达到抬脚标准，但侧向漂移通常更大。点击下图查看带壳回放。
-
-[![Heading feedback and one-second launch pulse, with left and right foot lifts](gait/experiments/gait-validation/replay/contact_sheet_seed_0_startup_shell.png)](gait/experiments/gait-validation/replay/paired_seed_0_1x_startup_shell.gif)
-
-### 实机组装与另外两组仿真
+## 实机组装与另外两组仿真
 
 | 实机组装 | 嘴部负重仿真 | 外观行走仿真 |
 | :---: | :---: | :---: |
 | <a href="media/physical-prototype.jpg"><img src="media/physical-prototype.jpg" height="190" alt="White head shell and orange bill on the physical prototype"></a> | <a href="gait/experiments/mass-payload/"><img src="gait/experiments/mass-payload/evidence/holding-scene.png" height="190" alt="Simulated mouth payload"></a> | <a href="gait/experiments/costume-visual/"><img src="gait/media/costume-preview.gif" height="190" alt="Costume walking in MuJoCo"></a> |
 | 已装头壳和鸭嘴，可见颈部舵机与腿部连杆。 | 嘴部用可释放的固定约束夹持 20 g 物体，实机负重能力待测。 | 外观模型随机器人行走，不增加质量或碰撞。 |
 
-[企鹅步态 · Penguin gait](gait/experiments/penguin/) · [更多实验 · Experiment archive](gait/) · [编辑器 · Editor](model_editor/)
+## 加上 20 克外壳，还能走吗？
 
-Use [model_editor](model_editor/) for editor development. The copy under gait/experiments/mass-payload is a frozen snapshot for historical checks. Run `python -B audit_evidence.py` at the repository root and `python -B tools/audit.py` inside `gait/`. For physics runs follow the [standalone validation guide](gait/experiments/gait-validation/).
+<p align="center"><a href="gait/experiments/gait-validation/replay/paired_seed_0_1x.gif"><img src="gait/experiments/gait-validation/replay/paired_seed_0_1x.gif" width="800" alt="MuJoCo replay of the stock robot on the left and the 20 g test shell on the right"></a></p>
 
-[弯腿双足机器人 · Curved-leg Walking Lab](https://github.com/haolin-ou/curved-leg-walking-lab) explores a different leg joint layout in MuJoCo.
+**能。在 MuJoCo 中，原装和带壳各通过 3 次基线试验。** 左侧是原装机，右侧加装了参与碰撞的 20 g 测试壳。这个壳是简化的盒形模型，与下方 V5 外壳的形状不同。
+
+[实验报告 · Report](gait/experiments/gait-validation/REPORT.md) · [步态分解 · Frames](gait/experiments/gait-validation/replay/contact_sheet_seed_0.png) · [仿真复现 · Run the simulation](gait/experiments/gait-validation/README.md) · [署名与许可 · CC BY-NC-SA 4.0](gait/experiments/gait-validation/THIRD_PARTY.md)
 
 ## 从外观设计到外壳适配
 
@@ -49,13 +37,25 @@ Use [model_editor](model_editor/) for editor development. The copy under gait/ex
 
 [设计迭代 · Design history](visual-design/EARLY_ITERATIONS.md) · [Blender 下载 · Original releases](https://github.com/haolin-ou/duck-visual-design-study/releases/tag/recovered-blender-scenes-2026-12-03) · [干涉记录 · Intersection counts](shell-fit/figures/historical-crossing-records.png)
 
-## MicroDuck V5 · 貼身收翼 / Folded wings
+### MicroDuck V5 · 貼身收翼 / Folded wings
+
+![V5 front, side and rear](cad/folded-wings-v5/fit.png)
 
 [下載整機、四件零件和姿態記錄 / Download CAD and pose checks](cad/folded-wings-v5/)
 
 外觀研究版，171 組延伸姿態有 62 組接觸。 / Static design study with contact in 62 of 171 extended poses.
 
-![V5 front, side and rear](cad/folded-wings-v5/fit.png)
+## 带壳起步对比
+
+上排使用航向反馈，下排在起步首秒发送 0.40 m/s 的速度指令。采用新指令的 14 次仿真中，原装和带壳各 7 次，都在起步后 0.40 秒首次达到抬脚标准，但侧向漂移通常更大。点击下图查看带壳回放。
+
+[![Heading feedback and one-second launch pulse, with left and right foot lifts](gait/experiments/gait-validation/replay/contact_sheet_seed_0_startup_shell.png)](gait/experiments/gait-validation/replay/paired_seed_0_1x_startup_shell.gif)
+
+[企鹅步态 · Penguin gait](gait/experiments/penguin/) · [更多实验 · Experiment archive](gait/) · [编辑器 · Editor](model_editor/)
+
+Use [model_editor](model_editor/) for editor development. The copy under gait/experiments/mass-payload is a frozen snapshot for historical checks. Run `python -B audit_evidence.py` at the repository root and `python -B tools/audit.py` inside `gait/`. For physics runs follow the [standalone validation guide](gait/experiments/gait-validation/).
+
+[弯腿双足机器人 · Curved-leg Walking Lab](https://github.com/haolin-ou/curved-leg-walking-lab) explores a different leg joint layout in MuJoCo.
 
 ## 抬翼與可拆胸甲 · Raised wings and removable breast cover
 

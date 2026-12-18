@@ -2,42 +2,30 @@
 
 [外观 · Design](visual-design/) · [外壳适配 · Fit](shell-fit/) · [机械 · CAD](cad/) · [参数编辑器 · Editor](model_editor/README.en.md) · [步态与负重 · Gait](gait/) · [English](README.en.md)
 
-## Physical walking trials
+## Physical robot videos
 
-[![Microduck walking on carpet beside a laptop](media/physical-tests/walk.gif)](media/physical-tests/carpet-wide.mp4)
+<p align="center"><a href="media/physical-tests/carpet-wide.mp4"><img src="media/physical-tests/walk.gif" width="640" alt="Wide view on carpet (0:59)"></a><br><a href="media/physical-tests/carpet-wide.mp4">Wide view on carpet (0:59)</a></p>
 
-Microduck walking on carpet, 0:05–0:13 of the wide shot. Select the preview for the full recording.
+| [Close-up and assisted reset (0:56)](media/physical-tests/carpet-close.mp4) | [Walking and turning on carpet (0:46)](media/physical-tests/carpet-turn.mp4) | [Short tabletop trial (0:08)](media/physical-tests/desktop.mp4) |
+| :---: | :---: | :---: |
+| [![Close-up and assisted reset (0:56)](media/physical-tests/carpet-close.gif)](media/physical-tests/carpet-close.mp4) | [![Walking and turning on carpet (0:46)](media/physical-tests/carpet-turn.gif)](media/physical-tests/carpet-turn.mp4) | [![Short tabletop trial (0:08)](media/physical-tests/desktop.gif)](media/physical-tests/desktop.mp4) |
 
-[Wide view on carpet (0:59)](media/physical-tests/carpet-wide.mp4) · [Close-up and assisted reset (0:56)](media/physical-tests/carpet-close.mp4) · [Walking and turning on carpet (0:46)](media/physical-tests/carpet-turn.mp4) · [Short tabletop trial (0:08)](media/physical-tests/desktop.mp4)
+Select any preview to open the full recording with sound. Some show falls and manual resets. The footage does not establish the controller version or physical payload.
 
-All four recordings retain their original sound. Some show falls and manual resets. The footage does not establish the controller version or physical payload.
-
-## Can Microduck walk with a 20 g shell?
-
-**Both configurations passed all three baseline trials in MuJoCo.** The left side shows the stock robot. The right side adds a 20 g box shell with contact geometry and inertia. The V5 design below has a different shape.
-
-<p align="center"><a href="gait/experiments/gait-validation/replay/paired_seed_0_1x.gif"><img src="gait/experiments/gait-validation/replay/paired_seed_0_1x.gif" width="800" alt="MuJoCo replay of the stock robot on the left and the 20 g test shell on the right"></a></p>
-
-[实验报告 · Report](gait/experiments/gait-validation/REPORT.en.md) · [步态分解 · Frames](gait/experiments/gait-validation/replay/contact_sheet_seed_0.png) · [仿真复现 · Run the simulation](gait/experiments/gait-validation/README.en.md) · [署名与许可 · CC BY-NC-SA 4.0](gait/experiments/gait-validation/THIRD_PARTY.md)
-
-### Starting with the shell attached
-
-The top row shows heading feedback alone. The bottom row adds a 0.40 m/s command for the first second. Across seven stock and seven shell trials, the first qualifying foot lift occurred 0.40 s after command onset. Lateral drift generally increased. Select the image for the shell replay.
-
-[![Heading feedback and one-second launch pulse, with left and right foot lifts](gait/experiments/gait-validation/replay/contact_sheet_seed_0_startup_shell.png)](gait/experiments/gait-validation/replay/paired_seed_0_1x_startup_shell.gif)
-
-### Physical build and two separate simulations
+## Physical build and two separate simulations
 
 | Physical prototype | Mouth payload | Costume replay |
 | :---: | :---: | :---: |
 | <a href="media/physical-prototype.jpg"><img src="media/physical-prototype.jpg" height="190" alt="White head shell and orange bill on the physical prototype"></a> | <a href="gait/experiments/mass-payload/"><img src="gait/experiments/mass-payload/evidence/holding-scene.png" height="190" alt="Simulated mouth payload"></a> | <a href="gait/experiments/costume-visual/"><img src="gait/media/costume-preview.gif" height="190" alt="Costume walking in MuJoCo"></a> |
 | The head shell and bill are installed. Neck servos and leg linkages are visible. | A releasable weld holds a 20 g object. Physical capacity remains unmeasured. | The visual costume moves with the robot without adding mass or contact. |
 
-[企鹅步态 · Penguin gait](gait/experiments/penguin/) · [更多实验 · Experiment archive](gait/) · [编辑器 · Editor](model_editor/)
+## Can Microduck walk with a 20 g shell?
 
-Use [model_editor](model_editor/) for editor development. The copy under gait/experiments/mass-payload is a frozen snapshot for historical checks. Run `python -B audit_evidence.py` at the repository root and `python -B tools/audit.py` inside `gait/`. For physics runs follow the [standalone validation guide](gait/experiments/gait-validation/).
+<p align="center"><a href="gait/experiments/gait-validation/replay/paired_seed_0_1x.gif"><img src="gait/experiments/gait-validation/replay/paired_seed_0_1x.gif" width="800" alt="MuJoCo replay of the stock robot on the left and the 20 g test shell on the right"></a></p>
 
-[弯腿双足机器人 · Curved-leg Walking Lab](https://github.com/haolin-ou/curved-leg-walking-lab) explores a different leg joint layout in MuJoCo.
+**Both configurations passed all three baseline trials in MuJoCo.** The left side shows the stock robot. The right side adds a 20 g box shell with contact geometry and inertia. The V5 design below has a different shape.
+
+[实验报告 · Report](gait/experiments/gait-validation/REPORT.en.md) · [步态分解 · Frames](gait/experiments/gait-validation/replay/contact_sheet_seed_0.png) · [仿真复现 · Run the simulation](gait/experiments/gait-validation/README.en.md) · [署名与许可 · CC BY-NC-SA 4.0](gait/experiments/gait-validation/THIRD_PARTY.md)
 
 ## From Blender concepts to shell fit
 
@@ -49,13 +37,25 @@ The Blender concept at left is shown alongside an archived assembly and a cleara
 
 [设计迭代 · Design history](visual-design/EARLY_ITERATIONS.md) · [Blender 下载 · Original releases](https://github.com/haolin-ou/duck-visual-design-study/releases/tag/recovered-blender-scenes-2026-12-03) · [干涉记录 · Intersection counts](shell-fit/figures/historical-crossing-records.png)
 
-## MicroDuck V5 · 貼身收翼 / Folded wings
+### MicroDuck V5 · 貼身收翼 / Folded wings
+
+![V5 front, side and rear](cad/folded-wings-v5/fit.png)
 
 [下載整機、四件零件和姿態記錄 / Download CAD and pose checks](cad/folded-wings-v5/)
 
 外觀研究版，171 組延伸姿態有 62 組接觸。 / Static design study with contact in 62 of 171 extended poses.
 
-![V5 front, side and rear](cad/folded-wings-v5/fit.png)
+## Starting with the shell attached
+
+The top row shows heading feedback alone. The bottom row adds a 0.40 m/s command for the first second. Across seven stock and seven shell trials, the first qualifying foot lift occurred 0.40 s after command onset. Lateral drift generally increased. Select the image for the shell replay.
+
+[![Heading feedback and one-second launch pulse, with left and right foot lifts](gait/experiments/gait-validation/replay/contact_sheet_seed_0_startup_shell.png)](gait/experiments/gait-validation/replay/paired_seed_0_1x_startup_shell.gif)
+
+[企鹅步态 · Penguin gait](gait/experiments/penguin/) · [更多实验 · Experiment archive](gait/) · [编辑器 · Editor](model_editor/)
+
+Use [model_editor](model_editor/) for editor development. The copy under gait/experiments/mass-payload is a frozen snapshot for historical checks. Run `python -B audit_evidence.py` at the repository root and `python -B tools/audit.py` inside `gait/`. For physics runs follow the [standalone validation guide](gait/experiments/gait-validation/).
+
+[弯腿双足机器人 · Curved-leg Walking Lab](https://github.com/haolin-ou/curved-leg-walking-lab) explores a different leg joint layout in MuJoCo.
 
 ## 抬翼與可拆胸甲 · Raised wings and removable breast cover
 
