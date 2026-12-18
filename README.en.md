@@ -2,6 +2,16 @@
 
 [外观 · Design](visual-design/) · [外壳适配 · Fit](shell-fit/) · [机械 · CAD](cad/) · [参数编辑器 · Editor](model_editor/README.en.md) · [步态与负重 · Gait](gait/) · [English](README.en.md)
 
+## Physical walking trials
+
+[![Microduck walking on carpet beside a laptop](media/physical-tests/walk.gif)](media/physical-tests/carpet-wide.mp4)
+
+Microduck walking on carpet, 0:05–0:13 of the wide shot. Select the preview for the full recording.
+
+[Wide view on carpet (0:59)](media/physical-tests/carpet-wide.mp4) · [Close-up and assisted reset (0:56)](media/physical-tests/carpet-close.mp4) · [Walking and turning on carpet (0:46)](media/physical-tests/carpet-turn.mp4) · [Short tabletop trial (0:08)](media/physical-tests/desktop.mp4)
+
+All four recordings retain their original sound. Some show falls and manual resets. The footage does not establish the controller version or physical payload.
+
 ## Can Microduck walk with a 20 g shell?
 
 **Both configurations passed all three baseline trials in MuJoCo.** The left side shows the stock robot. The right side adds a 20 g box shell with contact geometry and inertia. The V5 design below has a different shape.

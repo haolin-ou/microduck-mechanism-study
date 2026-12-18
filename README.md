@@ -2,6 +2,16 @@
 
 [外观 · Design](visual-design/) · [外壳适配 · Fit](shell-fit/) · [机械 · CAD](cad/) · [参数编辑器 · Editor](model_editor/README.en.md) · [步态与负重 · Gait](gait/) · [English](README.en.md)
 
+## 实机行走测试
+
+[![Microduck walking on carpet beside a laptop](media/physical-tests/walk.gif)](media/physical-tests/carpet-wide.mp4)
+
+横屏视频第 5–13 秒，实机在地毯上行走。点击动图查看完整录像。
+
+[地毯行走全景 (0:59)](media/physical-tests/carpet-wide.mp4) · [近距离动作与扶正 (0:56)](media/physical-tests/carpet-close.mp4) · [地毯移动与转向 (0:46)](media/physical-tests/carpet-turn.mp4) · [桌面短距离移动 (0:08)](media/physical-tests/desktop.mp4)
+
+四段原片均保留现场声音。部分片段拍到了跌倒和人工扶正。录像未确认控制策略版本或实机负重。
+
 ## 加上 20 克外壳，还能走吗？
 
 **能。在 MuJoCo 中，原装和带壳各通过 3 次基线试验。** 左侧是原装机，右侧加装了参与碰撞的 20 g 测试壳。这个壳是简化的盒形模型，与下方 V5 外壳的形状不同。
