@@ -4,13 +4,17 @@
 
 ## Physical robot videos
 
-<p align="center"><a href="media/physical-tests/carpet-wide.mp4"><img src="media/physical-tests/walk.gif" width="640" alt="Wide view on carpet (0:59)"></a><br><a href="media/physical-tests/carpet-wide.mp4">Wide view on carpet (0:59)</a></p>
+| [Walking on carpet · 0:59 video](media/physical-tests/carpet-wide.mp4) | [Self-righting · 8 s replay](media/physical-tests/self-righting.gif) |
+| :---: | :---: |
+| <a href="media/physical-tests/carpet-wide.mp4"><img src="media/physical-tests/walk.gif" width="528" alt="Walking on carpet · 0:59 video"></a> | <a href="media/physical-tests/self-righting.gif"><img src="media/physical-tests/self-righting.gif" width="182" alt="Self-righting · 8 s replay"></a> |
+
+In the right clip (0:05–0:13), Microduck rolls from its back onto its feet and steadies itself. No hands are visible supporting it. The recording does not show what triggered the maneuver.
 
 | [Close-up and assisted reset (0:56)](media/physical-tests/carpet-close.mp4) | [Walking and turning on carpet (0:46)](media/physical-tests/carpet-turn.mp4) | [Short tabletop trial (0:08)](media/physical-tests/desktop.mp4) |
 | :---: | :---: | :---: |
 | [![Close-up and assisted reset (0:56)](media/physical-tests/carpet-close.gif)](media/physical-tests/carpet-close.mp4) | [![Walking and turning on carpet (0:46)](media/physical-tests/carpet-turn.gif)](media/physical-tests/carpet-turn.mp4) | [![Short tabletop trial (0:08)](media/physical-tests/desktop.gif)](media/physical-tests/desktop.mp4) |
 
-Select any preview to open the full recording with sound. Some show falls and manual resets. The footage does not establish the controller version or physical payload.
+Select the walking panorama or any of the three previews above for the original video with sound. Some show falls and manual resets. The footage does not establish the controller version or physical payload.
 
 ## Physical build and two separate simulations
 

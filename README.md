@@ -4,13 +4,17 @@
 
 ## 实机录像
 
-<p align="center"><a href="media/physical-tests/carpet-wide.mp4"><img src="media/physical-tests/walk.gif" width="640" alt="地毯行走全景 (0:59)"></a><br><a href="media/physical-tests/carpet-wide.mp4">地毯行走全景 (0:59)</a></p>
+| [地毯行走 · 原片 0:59](media/physical-tests/carpet-wide.mp4) | [翻身起立 · 8 秒回放](media/physical-tests/self-righting.gif) |
+| :---: | :---: |
+| <a href="media/physical-tests/carpet-wide.mp4"><img src="media/physical-tests/walk.gif" width="528" alt="地毯行走 · 原片 0:59"></a> | <a href="media/physical-tests/self-righting.gif"><img src="media/physical-tests/self-righting.gif" width="182" alt="翻身起立 · 8 秒回放"></a> |
+
+右图截自实机录像第 5–13 秒。机器人从仰卧翻身、双脚着地后站稳。画面中未见人工扶持，无法从录像判断动作如何触发。
 
 | [近距离动作与扶正 (0:56)](media/physical-tests/carpet-close.mp4) | [地毯移动与转向 (0:46)](media/physical-tests/carpet-turn.mp4) | [桌面短距离移动 (0:08)](media/physical-tests/desktop.mp4) |
 | :---: | :---: | :---: |
 | [![近距离动作与扶正 (0:56)](media/physical-tests/carpet-close.gif)](media/physical-tests/carpet-close.mp4) | [![地毯移动与转向 (0:46)](media/physical-tests/carpet-turn.gif)](media/physical-tests/carpet-turn.mp4) | [![桌面短距离移动 (0:08)](media/physical-tests/desktop.gif)](media/physical-tests/desktop.mp4) |
 
-点击任一动图观看完整原声录像。部分片段拍到了跌倒和人工扶正。录像未确认控制策略版本或实机负重。
+点击行走全景或下方三段预览可看原声录像。部分片段拍到了跌倒和人工扶正。录像未确认控制策略版本或实机负重。
 
 ## 实机组装与另外两组仿真
 
