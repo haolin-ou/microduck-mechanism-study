@@ -16,6 +16,16 @@ In the right clip (0:05–0:13), Microduck rolls from its back onto its feet and
 
 Select the walking panorama or any of the three previews above for the original video with sound. Some show falls and manual resets. The footage does not establish the controller version or physical payload.
 
+## English editor walkthrough
+
+The screenshots below show the English desktop editor. [See all thirteen English screenshots](gallery/english/README.md) or [open the editor](model_editor/README.en.md).
+
+| Structure and geometry | Accessory mass and contact | Appearance |
+| --- | --- | --- |
+| [![English geometry and gait controls](gallery/english/structure.png)](gallery/english/structure.png) | [![English accessory mass and collision controls](gallery/english/accessory-mass.png)](gallery/english/accessory-mass.png) | [![English color controls](gallery/english/appearance.png)](gallery/english/appearance.png) |
+
+The Physics panel sets torso mass and local center-of-mass offsets of up to ±50 mm forward/back and up/down. Accessories can change model mass and inertia with collision disabled. The preview shows parameter inputs and a static model image.
+
 ## Physical build and two separate simulations
 
 | Physical prototype | Mouth payload | Costume replay |
@@ -111,16 +121,6 @@ A recovered mechanical-redesign experiment and reproducible **offline evidence a
 **New explanatory animation, not recovered footage or a physics simulation.** All three panels use the same authored in-place leg motion. The 20 g value comes from the saved mouth-grasp preset; the +5 mm forward / −4 mm vertical torso COM example comes from an archived test. Geometry and motion are schematic, not the Microduck mesh or its policy. The pink marker represents a torso COM setting, not whole-robot COM. This does not show that either modification preserves stable walking.
 
 The loop is 3.84 seconds, 48 frames, 900 × 450 pixels, approximately 601 KiB. Regenerate with `python tools/render_motion_illustration.py` in an environment containing NumPy, Matplotlib and Pillow. [Generator](tools/render_motion_illustration.py) · [Source hashes and frame validation](media/motion-illustration.json).
-
-### English editor walkthrough
-
-The screenshots below show the English desktop editor. [See all thirteen English screenshots](gallery/english/README.md) or [open the editor](model_editor/README.en.md).
-
-| Structure and geometry | Accessory mass and contact | Appearance |
-| --- | --- | --- |
-| [![English geometry and gait controls](gallery/english/structure.png)](gallery/english/structure.png) | [![English accessory mass and collision controls](gallery/english/accessory-mass.png)](gallery/english/accessory-mass.png) | [![English color controls](gallery/english/appearance.png)](gallery/english/appearance.png) |
-
-The Physics panel sets torso mass and local center-of-mass offsets of up to ±50 mm forward/back and up/down. Accessories can change model mass and inertia with collision disabled. The preview shows parameter inputs and a static model image.
 
 ### Mouth payload: ready and holding
 
