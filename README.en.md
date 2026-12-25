@@ -1,6 +1,6 @@
 # Microduck Simulation & Design Lab
 
-[外观 · Design](visual-design/) · [外壳适配 · Fit](shell-fit/) · [机械 · CAD](cad/) · [参数编辑器 · Editor](model_editor/README.en.md) · [步态与负重 · Gait](gait/) · [English](README.en.md)
+[Design](visual-design/) · [Shell fit](shell-fit/) · [CAD](cad/) · [Editor](model_editor/README.en.md) · [Gait and payload](gait/) · [Bilingual overview](README.zh.md)
 
 ## Physical robot videos
 
@@ -39,25 +39,25 @@ The Physics panel sets torso mass and local center-of-mass offsets of up to ±50
 
 **Both configurations passed all three baseline trials in MuJoCo.** The left side shows the stock robot. The right side adds a 20 g box shell with contact geometry and inertia. The V5 design below has a different shape.
 
-[实验报告 · Report](gait/experiments/gait-validation/REPORT.en.md) · [步态分解 · Frames](gait/experiments/gait-validation/replay/contact_sheet_seed_0.png) · [仿真复现 · Run the simulation](gait/experiments/gait-validation/README.en.md) · [署名与许可 · CC BY-NC-SA 4.0](gait/experiments/gait-validation/THIRD_PARTY.md)
+[Report](gait/experiments/gait-validation/REPORT.en.md) · [Frames](gait/experiments/gait-validation/replay/contact_sheet_seed_0.png) · [Run the simulation](gait/experiments/gait-validation/README.en.md) · [CC BY-NC-SA 4.0](gait/experiments/gait-validation/THIRD_PARTY.md)
 
 ## From Blender concepts to shell fit
 
-| [毛绒造型 · Plush concept](visual-design/) | [装配预览 · Assembly](shell-fit/assets/plush-shell-export/) | [离地间隙 · Clearance](shell-fit/) |
+| [Plush concept](visual-design/) | [Assembly](shell-fit/assets/plush-shell-export/) | [Clearance](shell-fit/) |
 | :---: | :---: | :---: |
 | [![Shark hood concept](visual-design/shark_duck_final/output/standing.png)](visual-design/shark_duck_final/output/standing.png) | [![Historical assembly preview](shell-fit/assets/plush-shell-export/preview-historical.png)](shell-fit/assets/plush-shell-export/preview-historical.png) | [![Foot shell clearance across 22 poses](shell-fit/figures/historical-floor-clearance.png)](shell-fit/figures/historical-floor-clearance.png) |
 
 The Blender concept at left is shown alongside an archived assembly and a clearance check. Across 22 saved poses, the foot shell reached 10.77 mm below ground. Fit remains unresolved. The 20 g walking trials above used a separate simplified shell.
 
-[设计迭代 · Design history](visual-design/EARLY_ITERATIONS.md) · [Blender 下载 · Original releases](https://github.com/haolin-ou/duck-visual-design-study/releases/tag/recovered-blender-scenes-2026-12-03) · [干涉记录 · Intersection counts](shell-fit/figures/historical-crossing-records.png)
+[Design history](visual-design/EARLY_ITERATIONS.md) · [Original releases](https://github.com/haolin-ou/duck-visual-design-study/releases/tag/recovered-blender-scenes-2026-12-03) · [Intersection counts](shell-fit/figures/historical-crossing-records.png)
 
-### MicroDuck V5 · 貼身收翼 / Folded wings
+### MicroDuck V5 with folded wings
 
 ![V5 front, side and rear](cad/folded-wings-v5/fit.png)
 
-[下載整機、四件零件和姿態記錄 / Download CAD and pose checks](cad/folded-wings-v5/)
+[Download CAD and pose checks](cad/folded-wings-v5/)
 
-外觀研究版，171 組延伸姿態有 62 組接觸。 / Static design study with contact in 62 of 171 extended poses.
+The static CAD check detected contact in 62 of 171 extended poses.
 
 ## Starting with the shell attached
 
@@ -65,29 +65,39 @@ The top row shows heading feedback alone. The bottom row adds a 0.40 m/s command
 
 [![Heading feedback and one-second launch pulse, with left and right foot lifts](gait/experiments/gait-validation/replay/contact_sheet_seed_0_startup_shell.png)](gait/experiments/gait-validation/replay/paired_seed_0_1x_startup_shell.gif)
 
-[企鹅步态 · Penguin gait](gait/experiments/penguin/) · [更多实验 · Experiment archive](gait/) · [编辑器 · Editor](model_editor/)
+[Penguin gait](gait/experiments/penguin/) · [Experiment archive](gait/) · [Editor](model_editor/)
 
 Use [model_editor](model_editor/) for editor development. The copy under gait/experiments/mass-payload is a frozen snapshot for historical checks. Run `python -B audit_evidence.py` at the repository root and `python -B tools/audit.py` inside `gait/`. For physics runs follow the [standalone validation guide](gait/experiments/gait-validation/).
 
-[弯腿双足机器人 · Curved-leg Walking Lab](https://github.com/haolin-ou/curved-leg-walking-lab) explores a different leg joint layout in MuJoCo.
+[Curved-leg Walking Lab](https://github.com/haolin-ou/curved-leg-walking-lab) explores a different leg joint layout in MuJoCo.
 
-## 抬翼與可拆胸甲 · Raised wings and removable breast cover
+## Raised wings and removable breast cover
 
-[新版 FreeCAD 整機、三件 STEP 與檢查結果 · Download the assembly, three STEP parts and test results](cad/raised-wings/)
+[Download the assembly, three STEP parts and test results](cad/raised-wings/)
 
-下排為新版。每側 37 個髖俯仰取樣均未檢出翼腿接觸。 / The lower row shows the revision. No wing–leg contact was detected at the 37 sampled hip pitch angles per side.
+The lower row shows the revision. No wing–leg contact was detected at the 37 sampled hip pitch angles per side.
 
 ![Previous and revised MicroDuck CAD](cad/raised-wings/comparison.png)
 
-## 圓翼版 · Rounded wings
+## Rounded wings
 
-[下載無尾整機、左右翼 STEP 與獨立尾羽改件 · Download the FreeCAD assembly, wing parts and optional tail revisions](cad/rounded-wings/)
+[Download the FreeCAD assembly, wing parts and optional tail revisions](cad/rounded-wings/)
 
-上排為原版，下排為圓翼版。 / Previous wings above, revised wings below. High hip pitch still causes contact in CAD.
+Previous wings above, revised wings below. High hip pitch still causes contact in CAD.
 
 ![MicroDuck wing comparison](cad/rounded-wings/MicroDuck.png)
 
-[Bilingual repository overview](README.md) · [English editor launch guide](model_editor/README.en.md) · [English screenshot gallery](gallery/english/README.md)
+## Rounded base CAD
+
+The base model has no wings or tail. [Download the FreeCAD assembly and five STEP shell parts](cad/rounded-base/).
+
+| Front three-quarter view | Side profile |
+| --- | --- |
+| ![Rounded base assembly](cad/rounded-base/base.png) | ![Base side profile](cad/rounded-base/base-side.png) |
+
+## Simulation editor
+
+[English editor launch guide](model_editor/README.en.md) · [English screenshot gallery](gallery/english/README.md)
 
 The English editor opens independently of the original Chinese interface. Preview mode exposes the parameter controls and JSON presets with a static historical robot image. Live walking and physics require the complete external simulation runtime described in the launch guide.
 

@@ -1,20 +1,20 @@
 # Microduck Simulation & Design Lab
 
-[外观 · Design](visual-design/) · [外壳适配 · Fit](shell-fit/) · [机械 · CAD](cad/) · [参数编辑器 · Editor](model_editor/README.en.md) · [步态与负重 · Gait](gait/) · [English](README.en.md)
+[Design](visual-design/) · [Shell fit](shell-fit/) · [CAD](cad/) · [Editor](model_editor/README.en.md) · [Gait and payload](gait/) · [Bilingual overview](README.zh.md)
 
-## 实机录像
+## Physical robot videos
 
-| [地毯行走 · 原片 0:59](media/physical-tests/carpet-wide.mp4) | [翻身起立 · 8 秒回放](media/physical-tests/self-righting.gif) |
+| [Walking on carpet · 0:59 video](media/physical-tests/carpet-wide.mp4) | [Self-righting · 8 s replay](media/physical-tests/self-righting.gif) |
 | :---: | :---: |
-| <a href="media/physical-tests/carpet-wide.mp4"><img src="media/physical-tests/walk.gif" width="528" alt="地毯行走 · 原片 0:59"></a> | <a href="media/physical-tests/self-righting.gif"><img src="media/physical-tests/self-righting.gif" width="182" alt="翻身起立 · 8 秒回放"></a> |
+| <a href="media/physical-tests/carpet-wide.mp4"><img src="media/physical-tests/walk.gif" width="528" alt="Walking on carpet · 0:59 video"></a> | <a href="media/physical-tests/self-righting.gif"><img src="media/physical-tests/self-righting.gif" width="182" alt="Self-righting · 8 s replay"></a> |
 
-右图截自实机录像第 5–13 秒。机器人从仰卧翻身、双脚着地后站稳。画面中未见人工扶持，无法从录像判断动作如何触发。
+In the right clip (0:05–0:13), Microduck rolls from its back onto its feet and steadies itself. No hands are visible supporting it. The recording does not show what triggered the maneuver.
 
-| [近距离动作与扶正 (0:56)](media/physical-tests/carpet-close.mp4) | [地毯移动与转向 (0:46)](media/physical-tests/carpet-turn.mp4) | [桌面短距离移动 (0:08)](media/physical-tests/desktop.mp4) |
+| [Close-up and assisted reset (0:56)](media/physical-tests/carpet-close.mp4) | [Walking and turning on carpet (0:46)](media/physical-tests/carpet-turn.mp4) | [Short tabletop trial (0:08)](media/physical-tests/desktop.mp4) |
 | :---: | :---: | :---: |
-| [![近距离动作与扶正 (0:56)](media/physical-tests/carpet-close.gif)](media/physical-tests/carpet-close.mp4) | [![地毯移动与转向 (0:46)](media/physical-tests/carpet-turn.gif)](media/physical-tests/carpet-turn.mp4) | [![桌面短距离移动 (0:08)](media/physical-tests/desktop.gif)](media/physical-tests/desktop.mp4) |
+| [![Close-up and assisted reset (0:56)](media/physical-tests/carpet-close.gif)](media/physical-tests/carpet-close.mp4) | [![Walking and turning on carpet (0:46)](media/physical-tests/carpet-turn.gif)](media/physical-tests/carpet-turn.mp4) | [![Short tabletop trial (0:08)](media/physical-tests/desktop.gif)](media/physical-tests/desktop.mp4) |
 
-点击行走全景或下方三段预览可看原声录像。部分片段拍到了跌倒和人工扶正。录像未确认控制策略版本或实机负重。
+Select the walking panorama or any of the three previews above for the original video with sound. Some show falls and manual resets. The footage does not establish the controller version or physical payload.
 
 ## English editor walkthrough
 
@@ -26,80 +26,78 @@ The screenshots below show the English desktop editor. [See all thirteen English
 
 The Physics panel sets torso mass and local center-of-mass offsets of up to ±50 mm forward/back and up/down. Accessories can change model mass and inertia with collision disabled. The preview shows parameter inputs and a static model image.
 
-## 实机组装与另外两组仿真
+## Physical build and two separate simulations
 
-| 实机组装 | 嘴部负重仿真 | 外观行走仿真 |
+| Physical prototype | Mouth payload | Costume replay |
 | :---: | :---: | :---: |
 | <a href="media/physical-prototype.jpg"><img src="media/physical-prototype.jpg" height="190" alt="White head shell and orange bill on the physical prototype"></a> | <a href="gait/experiments/mass-payload/"><img src="gait/experiments/mass-payload/evidence/holding-scene.png" height="190" alt="Simulated mouth payload"></a> | <a href="gait/experiments/costume-visual/"><img src="gait/media/costume-preview.gif" height="190" alt="Costume walking in MuJoCo"></a> |
-| 已装头壳和鸭嘴，可见颈部舵机与腿部连杆。 | 嘴部用可释放的固定约束夹持 20 g 物体，实机负重能力待测。 | 外观模型随机器人行走，不增加质量或碰撞。 |
+| The head shell and bill are installed. Neck servos and leg linkages are visible. | A releasable weld holds a 20 g object. Physical capacity remains unmeasured. | The visual costume moves with the robot without adding mass or contact. |
 
-## 加上 20 克外壳，还能走吗？
+## Can Microduck walk with a 20 g shell?
 
 <p align="center"><a href="gait/experiments/gait-validation/replay/paired_seed_0_1x.gif"><img src="gait/experiments/gait-validation/replay/paired_seed_0_1x.gif" width="800" alt="MuJoCo replay of the stock robot on the left and the 20 g test shell on the right"></a></p>
 
-**能。在 MuJoCo 中，原装和带壳各通过 3 次基线试验。** 左侧是原装机，右侧加装了参与碰撞的 20 g 测试壳。这个壳是简化的盒形模型，与下方 V5 外壳的形状不同。
+**Both configurations passed all three baseline trials in MuJoCo.** The left side shows the stock robot. The right side adds a 20 g box shell with contact geometry and inertia. The V5 design below has a different shape.
 
-[实验报告 · Report](gait/experiments/gait-validation/REPORT.md) · [步态分解 · Frames](gait/experiments/gait-validation/replay/contact_sheet_seed_0.png) · [仿真复现 · Run the simulation](gait/experiments/gait-validation/README.md) · [署名与许可 · CC BY-NC-SA 4.0](gait/experiments/gait-validation/THIRD_PARTY.md)
+[Report](gait/experiments/gait-validation/REPORT.en.md) · [Frames](gait/experiments/gait-validation/replay/contact_sheet_seed_0.png) · [Run the simulation](gait/experiments/gait-validation/README.en.md) · [CC BY-NC-SA 4.0](gait/experiments/gait-validation/THIRD_PARTY.md)
 
-## 从外观设计到外壳适配
+## From Blender concepts to shell fit
 
-| [毛绒造型 · Plush concept](visual-design/) | [装配预览 · Assembly](shell-fit/assets/plush-shell-export/) | [离地间隙 · Clearance](shell-fit/) |
+| [Plush concept](visual-design/) | [Assembly](shell-fit/assets/plush-shell-export/) | [Clearance](shell-fit/) |
 | :---: | :---: | :---: |
 | [![Shark hood concept](visual-design/shark_duck_final/output/standing.png)](visual-design/shark_duck_final/output/standing.png) | [![Historical assembly preview](shell-fit/assets/plush-shell-export/preview-historical.png)](shell-fit/assets/plush-shell-export/preview-historical.png) | [![Foot shell clearance across 22 poses](shell-fit/figures/historical-floor-clearance.png)](shell-fit/figures/historical-floor-clearance.png) |
 
-左图是 Blender 外观概念。中图和右图来自外壳适配研究。在 22 个保存姿态中，脚壳最低点曾低于地面 10.77 mm，仍需调整。上面的 20 g 行走实验使用另一套简化测试壳。
+The Blender concept at left is shown alongside an archived assembly and a clearance check. Across 22 saved poses, the foot shell reached 10.77 mm below ground. Fit remains unresolved. The 20 g walking trials above used a separate simplified shell.
 
-[设计迭代 · Design history](visual-design/EARLY_ITERATIONS.md) · [Blender 下载 · Original releases](https://github.com/haolin-ou/duck-visual-design-study/releases/tag/recovered-blender-scenes-2026-12-03) · [干涉记录 · Intersection counts](shell-fit/figures/historical-crossing-records.png)
+[Design history](visual-design/EARLY_ITERATIONS.md) · [Original releases](https://github.com/haolin-ou/duck-visual-design-study/releases/tag/recovered-blender-scenes-2026-12-03) · [Intersection counts](shell-fit/figures/historical-crossing-records.png)
 
-### MicroDuck V5 · 貼身收翼 / Folded wings
+### MicroDuck V5 with folded wings
 
 ![V5 front, side and rear](cad/folded-wings-v5/fit.png)
 
-[下載整機、四件零件和姿態記錄 / Download CAD and pose checks](cad/folded-wings-v5/)
+[Download CAD and pose checks](cad/folded-wings-v5/)
 
-外觀研究版，171 組延伸姿態有 62 組接觸。 / Static design study with contact in 62 of 171 extended poses.
+The static CAD check detected contact in 62 of 171 extended poses.
 
-## 带壳起步对比
+## Starting with the shell attached
 
-上排使用航向反馈，下排在起步首秒发送 0.40 m/s 的速度指令。采用新指令的 14 次仿真中，原装和带壳各 7 次，都在起步后 0.40 秒首次达到抬脚标准，但侧向漂移通常更大。点击下图查看带壳回放。
+The top row shows heading feedback alone. The bottom row adds a 0.40 m/s command for the first second. Across seven stock and seven shell trials, the first qualifying foot lift occurred 0.40 s after command onset. Lateral drift generally increased. Select the image for the shell replay.
 
 [![Heading feedback and one-second launch pulse, with left and right foot lifts](gait/experiments/gait-validation/replay/contact_sheet_seed_0_startup_shell.png)](gait/experiments/gait-validation/replay/paired_seed_0_1x_startup_shell.gif)
 
-[企鹅步态 · Penguin gait](gait/experiments/penguin/) · [更多实验 · Experiment archive](gait/) · [编辑器 · Editor](model_editor/)
+[Penguin gait](gait/experiments/penguin/) · [Experiment archive](gait/) · [Editor](model_editor/)
 
 Use [model_editor](model_editor/) for editor development. The copy under gait/experiments/mass-payload is a frozen snapshot for historical checks. Run `python -B audit_evidence.py` at the repository root and `python -B tools/audit.py` inside `gait/`. For physics runs follow the [standalone validation guide](gait/experiments/gait-validation/).
 
-[弯腿双足机器人 · Curved-leg Walking Lab](https://github.com/haolin-ou/curved-leg-walking-lab) explores a different leg joint layout in MuJoCo.
+[Curved-leg Walking Lab](https://github.com/haolin-ou/curved-leg-walking-lab) explores a different leg joint layout in MuJoCo.
 
-## 抬翼與可拆胸甲 · Raised wings and removable breast cover
+## Raised wings and removable breast cover
 
-[新版 FreeCAD 整機、三件 STEP 與檢查結果 · Download the assembly, three STEP parts and test results](cad/raised-wings/)
+[Download the assembly, three STEP parts and test results](cad/raised-wings/)
 
-下排為新版。每側 37 個髖俯仰取樣均未檢出翼腿接觸。 / The lower row shows the revision. No wing–leg contact was detected at the 37 sampled hip pitch angles per side.
+The lower row shows the revision. No wing–leg contact was detected at the 37 sampled hip pitch angles per side.
 
 ![Previous and revised MicroDuck CAD](cad/raised-wings/comparison.png)
 
-## 圓翼版 · Rounded wings
+## Rounded wings
 
-[下載無尾整機、左右翼 STEP 與獨立尾羽改件 · Download the FreeCAD assembly, wing parts and optional tail revisions](cad/rounded-wings/)
+[Download the FreeCAD assembly, wing parts and optional tail revisions](cad/rounded-wings/)
 
-上排為原版，下排為圓翼版。 / Previous wings above, revised wings below. High hip pitch still causes contact in CAD.
+Previous wings above, revised wings below. High hip pitch still causes contact in CAD.
 
 ![MicroDuck wing comparison](cad/rounded-wings/MicroDuck.png)
 
-## 圓潤基礎版 CAD · Rounded base CAD
+## Rounded base CAD
 
-與上方實機外形相對應的無翼、無尾配置。 / The wingless, tailless configuration shown alongside the physical build.
+The base model has no wings or tail. [Download the FreeCAD assembly and five STEP shell parts](cad/rounded-base/).
 
-[下載 FreeCAD 整機與五件外殼 STEP · Download the assembly and shell parts](cad/rounded-base/)
-
-| 整機斜前方 · Front quarter | 側面輪廓 · Side profile |
+| Front three-quarter view | Side profile |
 | --- | --- |
-| ![圓潤基礎版 · Rounded base assembly](cad/rounded-base/base.png) | ![基礎版側面 · Base side profile](cad/rounded-base/base-side.png) |
+| ![Rounded base assembly](cad/rounded-base/base.png) | ![Base side profile](cad/rounded-base/base-side.png) |
 
-## 模擬編輯器 · Simulation editor
+## Simulation editor
 
-[English README](README.en.md) · [English editor launch guide](model_editor/README.en.md) · [English screenshot gallery](gallery/english/README.md)
+[English editor launch guide](model_editor/README.en.md) · [English screenshot gallery](gallery/english/README.md)
 
 The English editor opens independently of the original Chinese interface. Preview mode exposes the parameter controls and JSON presets with a static historical robot image. Live walking and physics require the complete external simulation runtime described in the launch guide.
 
@@ -107,19 +105,17 @@ The English editor opens independently of the original Chinese interface. Previe
 | --- | --- |
 | [![English physics panel with torso mass and COM settings](gallery/english/mass-and-center-of-mass.png)](gallery/english/mass-and-center-of-mass.png) | [![English grasp panel with payload mass and target speed](gallery/english/gait-and-payload.png)](gallery/english/gait-and-payload.png) |
 
-## Rev B 維修模組草案 · Modular maintenance CAD draft
+## Rev B modular maintenance CAD draft
 
-這一版將頭部、軀幹、頸部和腿部的維修件拆成獨立零件。請從[繁體中文說明與開源社群參考資料](cad/rev-b/#zh)下載模型。下圖為零位 CAD 裝配與分解視圖，列印及實機測試仍待完成。
 
 [Download the FreeCAD and STEP parts, assembly guide and community references](cad/rev-b/). The 36 maintenance-module instances fit around the original MicroDuck joint layout in the source zero pose. The images below show the CAD design. Printing and motion tests are still pending.
 
 ![Rev B in its static reference assembly](cad/rev-b/views/assembly.png)
 
-金色為維修模組，灰色為參考硬體。下方兩圖分別展示頭部檢修件與軀幹板卡托架。
 
 **Static assembly.** Gold shows the maintenance modules. Grey shows the retained reference hardware. The downloadable assembly STEP contains the maintenance modules. [Assembly guide](cad/rev-b/ASSEMBLY_SEQUENCE.md)
 
-| 頭部檢修件 · Head service parts | 軀幹與板卡托架 · Trunk and board carriers |
+| Head service parts | Trunk and board carriers |
 |---|---|
 | [![Head shell, front frame and camera cartridge in an exploded view](cad/rev-b/views/head.png)](cad/rev-b/head/) | [![Trunk with displaced side covers and board guards](cad/rev-b/views/trunk.png)](cad/rev-b/trunk/) |
 | The roof lifts away to expose the camera bridge and speaker cradle. | The side covers and front guards are offset to show how the carriers sit in the frame. |
