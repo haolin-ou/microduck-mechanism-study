@@ -26,6 +26,16 @@ The screenshots below show the English desktop editor. [See all thirteen English
 
 The Physics panel sets torso mass and local center-of-mass offsets of up to ±50 mm forward/back and up/down. Accessories can change model mass and inertia with collision disabled. The preview shows parameter inputs and a static model image.
 
+## Field footage with Duck Remote 3.6
+
+| Fall and manual reset | Leg incident |
+| :---: | :---: |
+| [![Robot tips over and is lifted by hand](media/field-36/fall.gif)](media/field-36/fall.mp4) | [![Later fall and leg inspection](media/field-36/leg.gif)](media/field-36/leg.mp4) |
+
+[Leg check · 16 s](media/field-36/check.mp4) · [Driving with the phone · 23 s](media/field-36/drive.mp4) · [All four clips](media/field-36/) · [SharkDuck controls](https://github.com/haolin-ou/sharkduck)
+
+The builder reports that a leg broke during a fall and was reattached. The recording ends during inspection. It does not establish the failure mechanism or show a complete post-repair walking test.
+
 ## Physical build and two separate simulations
 
 | Physical prototype | Mouth payload | Costume replay |
