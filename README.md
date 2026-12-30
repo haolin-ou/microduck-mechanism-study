@@ -34,7 +34,7 @@ The Physics panel sets torso mass and local center-of-mass offsets of up to ±50
 
 [Leg check · 16 s](media/field-36/check.mp4) · [Driving with the phone · 23 s](media/field-36/drive.mp4) · [All four clips](media/field-36/) · [SharkDuck controls](https://github.com/haolin-ou/sharkduck)
 
-The builder reports that a leg broke during a fall and was reattached. The recording ends during inspection. It does not establish the failure mechanism or show a complete post-repair walking test.
+These four clips show the operator’s first-person view. The [phone screen recording](https://github.com/haolin-ou/sharkduck/blob/main/demo/live.mp4) shows the same trial from the controller. The two recordings have separate timelines. The builder reports that a leg broke during a fall and was later reattached. Neither recording shows the subsequent post-repair test.
 
 ## Physical build and two separate simulations
 
